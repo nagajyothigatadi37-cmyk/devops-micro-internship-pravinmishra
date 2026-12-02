@@ -210,7 +210,7 @@ Add your screenshot here.
 
 Paste your public endpoint URL here:
 
-`Add your URL here`
+http://20.219.145.87/
 
 ---
 
@@ -218,7 +218,27 @@ Paste your public endpoint URL here:
 
 Summarize what worked, issues encountered and how they were fixed, and the availability/security/secrets/monitoring/backup choices made.
 
-Write your answer here.
+The deployment was completed successfully, and the application was accessible through the public endpoint.
+
+**What worked:**
+- Created the required cloud resources.
+- Configured networking and security rules.
+- Deployed the application on the virtual machine.
+- Verified application access through the public IP.
+
+**Issues encountered and fixes:**
+- Resolved SSH connectivity issues by checking the NSG rules.
+- Fixed application access issues by allowing HTTP traffic on port 80.
+- Verified the application service and web server configuration.
+
+**Availability, Security, Secrets, Monitoring and Backup:**
+- Used network security rules to restrict unnecessary access.
+- Kept SSH access restricted to my IP address.
+- Avoided storing passwords and sensitive credentials in public repositories.
+- Monitored VM health and application availability.
+- Considered regular backups to protect important application data.
+
+This assignment helped me understand cloud deployment, networking, security configuration, and application availability.
 
 ---
 
