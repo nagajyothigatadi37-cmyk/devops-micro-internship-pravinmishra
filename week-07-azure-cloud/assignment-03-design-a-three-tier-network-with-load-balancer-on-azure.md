@@ -20,7 +20,8 @@ Create `eb-demo-vnet` (10.0.0.0/16) with `web-subnet` (10.0.1.0/24), `app-subnet
 
 #### Screenshot 1 — Subnet configuration screen showing the three subnets and Bastion subnet (if enabled)
 
-Add your screenshot here.
+<img width="1386" height="886" alt="Screenshot 2026-12-02 182443" src="https://github.com/user-attachments/assets/233992aa-92ea-4bbc-9a8d-91e8ea5bbc55" />
+
 
 ---
 
