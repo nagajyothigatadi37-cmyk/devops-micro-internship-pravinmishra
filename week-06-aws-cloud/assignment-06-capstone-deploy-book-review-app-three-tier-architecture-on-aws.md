@@ -166,13 +166,13 @@ Publish a LinkedIn post sharing the capstone deployment, including the public AL
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/eHDe2UGy
 
 ---
 
 #### Screenshot of LinkedIn post
 
-Add your screenshot here.
+<img width="1862" height="838" alt="Screenshot 2026-12-02 114907" src="https://github.com/user-attachments/assets/d26c70bd-7ce1-42ff-921b-1637c9b9c5cd" />
 
 ---
 
