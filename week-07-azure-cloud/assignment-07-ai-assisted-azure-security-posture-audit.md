@@ -20,7 +20,7 @@ Confirm your Azure CLI is authenticated and can see the VM, network, storage acc
 
 #### Screenshot 1 — `az account show` and `az vm list -d -o table` confirming your subscription and running VM (subscription ID partially blurred)
 
-Add your screenshot here.
+<img width="1300" height="663" alt="Screenshot 2026-12-02 190921" src="https://github.com/user-attachments/assets/495b4516-cb20-43a1-8175-4eb5e484b4b3" />
 
 ---
 
@@ -34,7 +34,7 @@ Create a `CLAUDE.md` for this workspace that tells Claude what the audit covers 
 
 #### Screenshot 2 — `CLAUDE.md` open in your editor showing the project overview, audit workflow, and safety rules
 
-Add your screenshot here.
+<img width="1260" height="920" alt="Screenshot 2026-12-02 191047" src="https://github.com/user-attachments/assets/e90b519c-4b63-4ba1-a4b0-131a994ca401" />
 
 ---
 
@@ -48,7 +48,7 @@ Ask Claude Code to read `CLAUDE.md` and propose a read-only, four-check audit pl
 
 #### Screenshot 3 — Claude Code showing the four-check plan, with no files created or modified
 
-Add your screenshot here.
+<img width="1367" height="663" alt="Screenshot 2026-12-02 191204" src="https://github.com/user-attachments/assets/7c15a9cc-3b40-4326-9031-7d6df5683541" />
 
 ---
 
@@ -62,13 +62,13 @@ Write a Bash script that runs the four checks from Task 3 using read-only `az` c
 
 #### Screenshot 4 — Your script open in your editor, showing the check functions and the `az` commands they call
 
-Add your screenshot here.
+<img width="1243" height="854" alt="Screenshot 2026-12-02 191327" src="https://github.com/user-attachments/assets/edc17d6f-0b6d-4637-8bf6-e52535b7e4c3" />
 
 ---
 
 #### Screenshot 5 — Output of `bash -n` (no syntax errors) and `ls -l` showing the script is executable
 
-Add your screenshot here.
+<img width="1154" height="694" alt="Screenshot 2026-12-02 191405" src="https://github.com/user-attachments/assets/351fc926-4759-4f9e-80d7-55bad041f967" />
 
 ---
 
@@ -82,7 +82,7 @@ Run the script against your live resources and read the report honestly, even if
 
 #### Screenshot 6 — Script output showing your Full Name and all four checks with a PASS, WARN, or FAIL result
 
-Add your screenshot here.
+<img width="1289" height="770" alt="Screenshot 2026-12-02 191512" src="https://github.com/user-attachments/assets/641ed5b0-4838-4587-869e-f7e4a625ae88" />
 
 ---
 
@@ -96,13 +96,13 @@ Create a Claude Code skill restricted to read-only tools (no `Write`) that runs 
 
 #### Screenshot 7 — Your skill file's frontmatter showing `allowed-tools` without `Write`
 
-Add your screenshot here.
+<img width="1386" height="688" alt="Screenshot 2026-12-02 191612" src="https://github.com/user-attachments/assets/856b3a32-ebb6-45ae-95b7-ec2b0079f106" />
 
 ---
 
 #### Screenshot 8 — `/azure-audit` output showing the baseline findings and Claude's explanation
 
-Add your screenshot here.
+<img width="1234" height="650" alt="Screenshot 2026-12-02 191650" src="https://github.com/user-attachments/assets/edb36b53-b1e6-4f09-91a0-2c77a0cfb8a6" />
 
 ---
 
@@ -116,19 +116,19 @@ Pick one WARN or FAIL finding (or deliberately open an NSG rule to port 22 from 
 
 #### Screenshot 9 — Saved report showing the original finding before the fix
 
-Add your screenshot here.
+<img width="1327" height="776" alt="Screenshot 2026-12-02 192026" src="https://github.com/user-attachments/assets/ddbd569c-b4a0-4e6b-9c8d-2741c4a7c92c" />
 
 ---
 
 #### Screenshot 10 — Terminal output of the remediation command you ran yourself
 
-Add your screenshot here.
+<img width="1240" height="517" alt="Screenshot 2026-12-02 191922" src="https://github.com/user-attachments/assets/29cdc7d7-0ba2-4caa-9973-b52c2336e945" />
 
 ---
 
 #### Screenshot 11 — Second `/azure-audit` run (or report) showing the finding resolved
 
-Add your screenshot here.
+<img width="1199" height="460" alt="Screenshot 2026-12-02 191959" src="https://github.com/user-attachments/assets/08ee5fc7-b5fc-4604-9fda-383f44815a19" />
 
 ---
 
