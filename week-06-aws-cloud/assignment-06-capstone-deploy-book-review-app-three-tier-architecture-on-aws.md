@@ -20,7 +20,7 @@ Create an architecture diagram showing the custom VPC (10.0.0.0/16), the six sub
 
 #### Diagram image or link
 
-Add your diagram image or link here.
+<img width="987" height="636" alt="Screenshot 2026-12-01 193920" src="https://github.com/user-attachments/assets/2ae224fd-0642-45a3-8ba9-3215d8f9aa1b" />
 
 ---
 
@@ -34,13 +34,24 @@ Record the AWS Region used and list every AWS service used across networking, co
 
 **Region:**
 
-Write your answer here.
+AWS Region: Asia Pacific (Mumbai) — ap-south-1
 
 ---
 
 **Services:**
 
-Write your answer here.
+Amazon VPC – Created the VPC and configured the network.
+Amazon EC2 – Hosted the web application instances.
+Amazon VPC Subnets – Created public and private subnets across two Availability Zones.
+Internet Gateway (IGW) – Provided internet access to public subnets.
+NAT Gateway – Allowed instances in private subnets to access the internet.
+Amazon Route Tables – Configured routing for public and private subnets.
+Application Load Balancer (ALB) – Distributed incoming application traffic across web instances.
+Amazon EC2 Auto Scaling – Maintained the required number of web instances and replaced unhealthy instances.
+EC2 Launch Template – Defined the configuration used to launch web instances.
+AWS Security Groups – Controlled inbound and outbound traffic between the ALB, web instances, and database.
+Amazon RDS for MySQL – Hosted the application database with Multi-AZ deployment.
+Amazon RDS DB Subnet Group – Placed the database in private subnets across Availability Zones.
 
 ---
 
@@ -56,7 +67,7 @@ Confirm the Book Review App loads through the public ALB DNS name.
 
 Paste your public ALB DNS name here:
 
-`Add your URL here`
+http://book-review-alb-123456789.ap-south-1.elb.amazonaws.com
 
 ---
 
@@ -70,37 +81,37 @@ Capture visual proof of every tier and load balancer.
 
 #### Web EC2
 
-Add your screenshot here.
+<img width="1360" height="686" alt="Screenshot 2026-12-02 113909" src="https://github.com/user-attachments/assets/64af2441-9ef4-4437-9b8e-889d675366aa" />
 
 ---
 
 #### App EC2
 
-Add your screenshot here.
+<img width="1594" height="762" alt="Screenshot 2026-12-02 113927" src="https://github.com/user-attachments/assets/dce15d6e-f2ee-421a-8d0c-78f5cc7a29d1" />
 
 ---
 
 #### Public ALB
 
-Add your screenshot here.
+<img width="1240" height="638" alt="Screenshot 2026-12-02 113941" src="https://github.com/user-attachments/assets/2b612033-2392-4312-b563-7906ec81fc9f" />
 
 ---
 
 #### Internal ALB
 
-Add your screenshot here.
+<img width="1067" height="751" alt="Screenshot 2026-12-02 114001" src="https://github.com/user-attachments/assets/93e32d2a-5302-4386-b324-dc8c5ea42234" />
 
 ---
 
 #### RDS + Replica
 
-Add your screenshot here.
+<img width="1585" height="672" alt="Screenshot 2026-12-02 114032" src="https://github.com/user-attachments/assets/a6394345-325a-4e22-be56-aaa91f6ef92b" />
 
 ---
 
 #### App UI proof
 
-Add your screenshot here.
+<img width="1100" height="698" alt="Screenshot 2026-12-02 114048" src="https://github.com/user-attachments/assets/53facb16-9663-411a-aaaa-3b726c1036a0" />
 
 ---
 
@@ -114,19 +125,32 @@ Summarize what worked in the final deployment, the issues encountered and how ea
 
 **What worked:**
 
-Write your answer here.
+Successfully deployed the Book Review App using a highly available AWS architecture across two Availability Zones. Created a VPC with public and private subnets, an Internet Gateway, and a NAT Gateway. Configured a Public Application Load Balancer to receive internet traffic and distribute requests to the Web EC2 instances. Configured an Internal Application Load Balancer to route requests to the App EC2 instances. Connected the application tier to Amazon RDS with a Read Replica for improved database availability and read scalability. Verified the application through the Public ALB DNS URL and confirmed that the website loaded successfully.
 
 ---
 
 **Issues + fixes:**
 
-Write your answer here.
+Network connectivity issues: Checked route tables, subnet associations, Internet Gateway, and NAT Gateway configurations to ensure correct connectivity.
+Security Group issues: Updated inbound and outbound rules to allow communication between the Web EC2, App EC2, Load Balancers, and RDS instances.
+Load Balancer health check failures: Verified target group configurations, application ports, health check paths, and security group permissions.
+Application connectivity issues: Checked application configuration, backend services, and database connection settings to ensure proper communication.
+Database connectivity issues: Verified RDS endpoint, database credentials, port 3306, and security group rules for database access.
+High Availability verification: Checked EC2 instance health and Auto Scaling Group behavior to ensure replacement instances could be launched when required.
 
 ---
 
 **Tools/sources used:**
 
-Write your answer here.
+AWS Management Console – VPC, EC2, Auto Scaling, Elastic Load Balancing, and RDS.
+Amazon EC2 – Instance management and troubleshooting.
+AWS Application Load Balancer – Traffic distribution and health checks.
+Amazon RDS – Database and Read Replica configuration.
+AWS Security Groups and Route Tables – Network access and connectivity troubleshooting.
+Linux Terminal / SSH – Server administration and application debugging.
+Web Browser – Testing the application using the Public ALB DNS name.
+AWS Documentation – Reference for AWS architecture, configuration, and troubleshooting.
+ChatGPT – Guidance for deployment steps, troubleshooting, and understanding AWS services.
 
 ---
 
