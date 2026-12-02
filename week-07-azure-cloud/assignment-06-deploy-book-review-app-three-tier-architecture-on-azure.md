@@ -20,13 +20,13 @@ Create an architecture diagram and implementation plan identifying the presentat
 
 #### Screenshot 1 — Architecture diagram showing the public entry point, three tiers, network boundaries, and traffic flow
 
-Add your screenshot here.
+<img width="1410" height="850" alt="Screenshot 2026-12-02 184454" src="https://github.com/user-attachments/assets/612a0534-bab5-4450-a184-428ee29e2084" />
 
 ---
 
 #### Screenshot 2 — Written architecture assumptions and selected Azure services
 
-Add your screenshot here.
+<img width="1154" height="905" alt="Screenshot 2026-12-02 184535" src="https://github.com/user-attachments/assets/a9e109cb-7b01-42bc-afde-0ceb1a83d256" />
 
 ---
 
@@ -40,19 +40,19 @@ Create a dedicated Resource Group and VNet with separate subnets for the web, ap
 
 #### Screenshot 3 — Resource Group overview showing the assignment resources
 
-Add your screenshot here.
+<img width="1379" height="750" alt="Screenshot 2026-12-02 184821" src="https://github.com/user-attachments/assets/03b3c2ae-9b7c-4dca-ba9c-dadf41a645b8" />
 
 ---
 
 #### Screenshot 4 — VNet overview showing the address space and all required subnets
 
-Add your screenshot here.
+<img width="1353" height="781" alt="Screenshot 2026-12-02 184855" src="https://github.com/user-attachments/assets/973d2ff3-4442-43ac-af41-944efd857de4" />
 
 ---
 
 #### Screenshot 5 — Route-table or Private DNS evidence where applicable
 
-Add your screenshot here.
+<img width="1296" height="770" alt="Screenshot 2026-12-02 184935" src="https://github.com/user-attachments/assets/02ef5c58-cf27-4cb1-8d14-fc707d72aff8" />
 
 ---
 
@@ -66,13 +66,13 @@ Apply least-privilege NSG rules so traffic flows Internet → public entry point
 
 #### Screenshot 6 — NSG rules proving least-privilege access between the tiers
 
-Add your screenshot here.
+<img width="1381" height="880" alt="Screenshot 2026-12-02 185100" src="https://github.com/user-attachments/assets/d2d2a4a9-4df3-425d-bf43-de30fc3e630f" />
 
 ---
 
 #### Screenshot 7 — Key Vault or approved secret-management configuration (without displaying secret values)
 
-Add your screenshot here.
+<img width="1373" height="814" alt="Screenshot 2026-12-02 185139" src="https://github.com/user-attachments/assets/b6863983-ad83-427e-989f-84b406be9ee6" />
 
 ---
 
@@ -86,13 +86,13 @@ Deploy the Book Review App presentation layer on the approved web-tier compute s
 
 #### Screenshot 8 — Web-tier compute overview showing subnet and availability configuration
 
-Add your screenshot here.
+<img width="1326" height="874" alt="Screenshot 2026-12-02 185308" src="https://github.com/user-attachments/assets/a7476a93-75f8-42e0-9184-89b6e7e50f01" />
 
 ---
 
 #### Screenshot 9 — Terminal or service output proving the presentation layer is running
 
-Add your screenshot here.
+<img width="1261" height="735" alt="Screenshot 2026-12-02 185352" src="https://github.com/user-attachments/assets/581fe7ae-905f-499d-a834-6ae302d0960a" />
 
 ---
 
@@ -106,19 +106,19 @@ Deploy the Book Review App backend privately in the application subnet, configur
 
 #### Screenshot 10 — Application-tier compute overview showing private subnet placement
 
-Add your screenshot here.
+<img width="1385" height="791" alt="Screenshot 2026-12-02 185505" src="https://github.com/user-attachments/assets/69b7aca3-94c1-4125-be75-350a029595ab" />
 
 ---
 
 #### Screenshot 11 — Backend process, service, or listening-port evidence
 
-Add your screenshot here.
+<img width="1233" height="668" alt="Screenshot 2026-12-02 185550" src="https://github.com/user-attachments/assets/e048a74c-89c4-46a0-922a-06b0cca32e32" />
 
 ---
 
 #### Screenshot 12 — Internal health-check or API response (without exposing secrets)
 
-Add your screenshot here.
+<img width="1335" height="454" alt="Screenshot 2026-12-02 185644" src="https://github.com/user-attachments/assets/c3289c1a-9155-4487-810e-8c5945871241" />
 
 ---
 
@@ -132,19 +132,19 @@ Create a private Azure managed database (public access disabled), with availabil
 
 #### Screenshot 13 — Database overview showing private connectivity and public access disabled
 
-Add your screenshot here.
+<img width="1392" height="721" alt="Screenshot 2026-12-02 185754" src="https://github.com/user-attachments/assets/6764159c-68a1-4e63-962a-8de254f6f2e8" />
 
 ---
 
 #### Screenshot 14 — Availability, backup, and retention configuration
 
-Add your screenshot here.
+<img width="1373" height="911" alt="Screenshot 2026-12-02 185846" src="https://github.com/user-attachments/assets/e72a9811-ff14-48e6-b3a4-68c2527709a7" />
 
 ---
 
 #### Screenshot 15 — Successful schema or connectivity verification (without exposing credentials)
 
-Add your screenshot here.
+<img width="1190" height="712" alt="Screenshot 2026-12-02 185926" src="https://github.com/user-attachments/assets/1a951937-ecf5-47d9-8590-624dedea0a60" />
 
 ---
 
@@ -158,19 +158,19 @@ Configure the approved public entry service with health probes and backend pools
 
 #### Screenshot 16 — Public entry service showing listener, frontend endpoint, and healthy web targets
 
-Add your screenshot here.
+<img width="1384" height="921" alt="Screenshot 2026-12-02 190042" src="https://github.com/user-attachments/assets/cb93d942-a8ca-4a75-b1cd-ec10620df6a3" />
 
 ---
 
 #### Screenshot 17 — Internal application-tier load-balancing or routing configuration where applicable
 
-Add your screenshot here.
+<img width="1392" height="829" alt="Screenshot 2026-12-02 190138" src="https://github.com/user-attachments/assets/029423c5-87b4-4f2e-9d03-a1dfd6105302" />
 
 ---
 
 #### Screenshot 18 — Azure Monitor, diagnostic settings, logs, metrics, or alert evidence
 
-Add your screenshot here.
+<img width="1324" height="931" alt="Screenshot 2026-12-02 190220" src="https://github.com/user-attachments/assets/41ee9124-8b2f-4708-8272-8bde585a03a0" />
 
 ---
 
@@ -184,25 +184,29 @@ Confirm the Book Review App works end to end through the public endpoint, with a
 
 #### Screenshot 19 — Browser showing the Book Review App through the public endpoint
 
-Add your screenshot here.
+<img width="1338" height="863" alt="Screenshot 2026-12-02 190334" src="https://github.com/user-attachments/assets/88063547-7265-4423-9891-5547422f4cb9" />
 
 ---
 
 #### Screenshot 20 — Proof of successful database-backed read and write operations
 
-Add your screenshot here.
+<img width="849" height="855" alt="Screenshot 2026-12-02 190427" src="https://github.com/user-attachments/assets/de177d53-a631-44d5-a2de-f2c9732acbe8" />
+
+<img width="888" height="620" alt="Screenshot 2026-12-02 190454" src="https://github.com/user-attachments/assets/675eee9b-e044-450b-8d17-4e27a0c308b4" />
 
 ---
 
 #### Screenshot 21 — Evidence that private tiers are not publicly accessible
 
-Add your screenshot here.
+<img width="1115" height="472" alt="Screenshot 2026-12-02 190532" src="https://github.com/user-attachments/assets/a4b1675d-9eb4-424c-b3e9-5a414223f193" />
+
+<img width="1124" height="308" alt="Screenshot 2026-12-02 190600" src="https://github.com/user-attachments/assets/4ae3b6ac-a4b3-4999-bd13-97609eeee516" />
 
 ---
 
 #### Screenshot 22 — Availability-test and healthy-target evidence
 
-Add your screenshot here.
+<img width="1361" height="772" alt="Screenshot 2026-12-02 190702" src="https://github.com/user-attachments/assets/42e72a1b-9bac-435c-85dd-1f7f2ff644bb" />
 
 ---
 
