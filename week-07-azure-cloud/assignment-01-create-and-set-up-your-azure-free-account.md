@@ -30,13 +30,13 @@ Confirm successful Azure Portal access and Locate the required services and subs
 
 #### Screenshot 1 — Azure Portal homepage after successful login
 
-Add your screenshot here.
+<img width="1909" height="952" alt="Screenshot 2026-12-02 140144" src="https://github.com/user-attachments/assets/c07e15b4-73bc-43af-ba57-8d5fa5fb7ab5" />
 
 ---
 
 #### Screenshot 2 — "Subscriptions" section showing the "Free Trial" subscription
 
-Add your screenshot here.
+<img width="1906" height="921" alt="Screenshot 2026-12-02 140105" src="https://github.com/user-attachments/assets/369dfa4c-33dd-4e8d-a210-32e353625eeb" />
 
 ---
 
@@ -44,7 +44,7 @@ Add your screenshot here.
 
 Write a three-to-four-line paragraph explaining which Azure services you plan to explore first and why.
 
-Write your answer here.
+I plan to explore Azure Virtual Machines, Azure Storage, and Azure Virtual Networks first. Virtual Machines will help me understand cloud computing and server management, while Azure Storage will teach me how to store and manage data securely. I also want to explore Virtual Networks to understand cloud networking, connectivity, and security. These services will help me build a strong foundation in Azure and DevOps.
 
 ---
 
