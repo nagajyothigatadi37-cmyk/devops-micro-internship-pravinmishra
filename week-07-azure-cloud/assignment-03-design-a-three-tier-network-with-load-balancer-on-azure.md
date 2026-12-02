@@ -60,7 +60,7 @@ Confirm the NGINX default page is reachable through the Load Balancer's public I
 
 #### Screenshot 3 — Browser showing the NGINX welcome page through the Load Balancer Public IP
 
-Add your screenshot here.
+<img width="1156" height="785" alt="Screenshot 2026-12-02 182851" src="https://github.com/user-attachments/assets/86f31fa8-7c3b-4f47-a5a4-60a882c80905" />
 
 ---
 
