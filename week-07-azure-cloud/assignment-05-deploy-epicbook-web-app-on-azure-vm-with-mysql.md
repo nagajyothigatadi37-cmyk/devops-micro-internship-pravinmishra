@@ -20,19 +20,20 @@ Create a VNet (10.0.0.0/16) with a public subnet (10.0.1.0/24) for the VM and a 
 
 #### Screenshot 1 — Virtual Network overview showing the 10.0.0.0/16 address space and both subnets
 
-Add your screenshot here.
+<img width="1298" height="926" alt="Screenshot 2026-12-02 183053" src="https://github.com/user-attachments/assets/b11759ff-0446-4ca3-83dd-5e2467baf9e8" />
+
 
 ---
 
 #### Screenshot 2 — Public and private NSG inbound rules showing ports 80, 22, and restricted 3306 access
 
-Add your screenshot here.
+<img width="1321" height="905" alt="Screenshot 2026-12-02 183158" src="https://github.com/user-attachments/assets/b21206fc-6704-4a65-9282-89c6be026f94" />
 
 ---
 
 #### Screenshot 3 — Public IP and Network Interface association for the Virtual Machine
 
-Add your screenshot here.
+<img width="1336" height="907" alt="Screenshot 2026-12-02 183233" src="https://github.com/user-attachments/assets/da6ae0d4-4ff2-4e76-bb04-67f23af9386d" />
 
 ---
 
@@ -46,13 +47,13 @@ Launch an Ubuntu 22.04 LTS VM (Standard B1s or equivalent) in the public subnet,
 
 #### Screenshot 4 — Virtual Machine overview showing Ubuntu, size, public IP, and subnet
 
-Add your screenshot here.
+<img width="1322" height="881" alt="Screenshot 2026-12-02 183348" src="https://github.com/user-attachments/assets/de162736-e041-49f7-9fde-33518c86c47a" />
 
 ---
 
 #### Screenshot 5 — Terminal showing successful software installation or installed-version checks
 
-Add your screenshot here.
+<img width="1292" height="747" alt="Screenshot 2026-12-02 183619" src="https://github.com/user-attachments/assets/0042beb8-3b3b-4a83-962e-2bf86a43bc2d" />
 
 ---
 
@@ -66,19 +67,19 @@ Clone the EpicBook repository, install dependencies, build the frontend, configu
 
 #### Screenshot 6 — Terminal showing the EpicBook repository cloned and dependencies installed
 
-Add your screenshot here.
+<img width="1220" height="557" alt="Screenshot 2026-12-02 183732" src="https://github.com/user-attachments/assets/bb6dfee1-0692-4e4f-9033-7436cfca1489" />
 
 ---
 
 #### Screenshot 7 — Nginx configuration or service status proving the frontend is configured to be served
 
-Add your screenshot here.
+<img width="1268" height="716" alt="Screenshot 2026-12-02 183805" src="https://github.com/user-attachments/assets/94ceada6-e4bc-427e-b952-13f0da2b9bf6" />
 
 ---
 
 #### Screenshot 8 — Backend process or listening-port evidence (without exposing environment-variable secrets)
 
-Add your screenshot here.
+<img width="1182" height="521" alt="Screenshot 2026-12-02 183837" src="https://github.com/user-attachments/assets/f7179da6-5280-4548-8eaa-647f906f2df5" />
 
 ---
 
@@ -92,19 +93,19 @@ Create a private Azure Database for MySQL Flexible Server (VNet Integration) in 
 
 #### Screenshot 9 — MySQL Flexible Server overview showing Private access (VNet Integration)
 
-Add your screenshot here.
+<img width="1328" height="923" alt="Screenshot 2026-12-02 183948" src="https://github.com/user-attachments/assets/ee88da2c-57d6-41c0-93c0-f3a181ce5ed5" />
 
 ---
 
 #### Screenshot 10 — Networking configuration showing the private subnet and restricted access
 
-Add your screenshot here.
+<img width="1296" height="928" alt="Screenshot 2026-12-02 184027" src="https://github.com/user-attachments/assets/43aba98b-e841-45e0-9e9f-0c943c78e033" />
 
 ---
 
 #### Screenshot 11 — MySQL Client output showing the EpicBook database or imported tables (no password visible)
 
-Add your screenshot here.
+<img width="1246" height="781" alt="Screenshot 2026-12-02 184054" src="https://github.com/user-attachments/assets/6160935a-859c-4247-a85c-35d7e71ae192" />
 
 ---
 
@@ -118,13 +119,13 @@ Confirm the EpicBook application loads through the VM's public IP and that viewi
 
 #### Screenshot 12 — Browser showing the EpicBook application with the Virtual Machine public IP visible
 
-Add your screenshot here.
+<img width="1257" height="793" alt="Screenshot 2026-12-02 184205" src="https://github.com/user-attachments/assets/3ea54ed5-1e08-4c6e-a5bc-4c5778d12135" />
 
 ---
 
 #### Screenshot 13 — Proof of a successful database-backed action (viewing products, adding to cart, or placing an order)
 
-Add your screenshot here.
+<img width="1299" height="847" alt="Screenshot 2026-12-02 184301" src="https://github.com/user-attachments/assets/7f88d9d6-bbc5-4d40-b7a9-71cb5f0b6c98" />
 
 ---
 
