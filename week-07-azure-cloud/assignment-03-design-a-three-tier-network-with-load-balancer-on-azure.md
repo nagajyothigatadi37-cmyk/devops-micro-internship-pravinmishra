@@ -45,7 +45,8 @@ Create Standard Public Load Balancer `web-public-elb` with frontend IP `web-elb-
 
 #### Screenshot 2 — Load Balancer frontend IP configuration
 
-Add your screenshot here.
+<img width="1380" height="894" alt="Screenshot 2026-12-02 182708" src="https://github.com/user-attachments/assets/eecb1cee-2afd-4d2d-bc16-2887383510fa" />
+
 
 ---
 
