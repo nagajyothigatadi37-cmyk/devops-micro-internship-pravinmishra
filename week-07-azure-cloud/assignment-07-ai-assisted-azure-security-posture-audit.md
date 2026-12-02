@@ -136,7 +136,25 @@ Add your screenshot here.
 
 Compare this assignment to the AWS audit you built in Week 6: which finding categories map to each other across the two clouds, and what stayed exactly the same about the workflow even though the `az`/`aws` commands are completely different?
 
-Add your answer here
+The Azure assignment and the Week 6 AWS Security and Cost Audit covered similar cloud security and management concepts.
+
+Finding categories that map across both clouds:
+1. Network Security: AWS Security Groups map to Azure Network Security Groups (NSGs). Both control inbound and outbound traffic.
+2. Storage Security: AWS S3 bucket permissions map to Azure Storage account access settings. Both require proper access restrictions.
+3. Compute Security: AWS EC2 instance security maps to Azure Virtual Machine security, including SSH access and exposed ports.
+4. Cost Management: AWS resource and usage checks map to Azure Cost Management and budget monitoring.
+5. Availability: AWS availability configurations map to Azure VM availability options and network architecture.
+6. Secrets Management: Both clouds require secure handling of passwords, API keys, and credentials.
+What stayed exactly the same about the workflow:
+
+Even though AWS CLI uses aws commands and Azure CLI uses az commands, the audit workflow remained the same:
+- Identify the cloud resources.
+- Collect configuration details using CLI commands.
+- Check security and cost-related settings.
+- Compare configurations against best practices.
+- Classify findings as HEALTHY, WARN, or FAIL.
+- Generate a clear audit report.
+- Recommend corrective actions without making unauthorized changes.
 
 ---
 
