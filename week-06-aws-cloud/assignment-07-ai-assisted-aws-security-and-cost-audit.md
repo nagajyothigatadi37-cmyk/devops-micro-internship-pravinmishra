@@ -282,13 +282,13 @@ Suggested tags:
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/euRcTBVr
 
 ---
 
 #### Screenshot of Published LinkedIn Post
 
-Add your screenshot here.
+<img width="1865" height="742" alt="Screenshot 2026-12-02 122304" src="https://github.com/user-attachments/assets/607b65a1-c4be-45fc-b6a2-71e6ec3e4ec5" />
 
 ---
 
