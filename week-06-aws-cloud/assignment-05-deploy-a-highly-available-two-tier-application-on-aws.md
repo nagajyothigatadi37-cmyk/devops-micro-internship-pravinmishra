@@ -282,13 +282,14 @@ Publish a LinkedIn post about the high-availability build, including the ALB URL
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/etu-mksQ
 
 ---
 
 #### Screenshot of LinkedIn post
 
-Add your screenshot here.
+<img width="1465" height="846" alt="Screenshot 2026-12-02 111403" src="https://github.com/user-attachments/assets/c3072c8e-a477-4d8d-9e8d-cfc99310ac56" />
+
 
 ---
 
