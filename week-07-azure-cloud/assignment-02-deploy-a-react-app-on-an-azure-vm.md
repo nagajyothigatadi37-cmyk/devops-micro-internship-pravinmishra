@@ -136,7 +136,7 @@ Restrict the SSH Network Security Group rule to your IP if not already restricte
 
 #### Screenshot 10 (optional) — Network Security Group rule showing SSH restricted to your IP
 
-Add your screenshot here.
+<img width="1915" height="910" alt="Screenshot 2026-12-02 175835" src="https://github.com/user-attachments/assets/c321fd52-1496-4e7b-b5e7-fde6da1e4add" />
 
 ---
 
