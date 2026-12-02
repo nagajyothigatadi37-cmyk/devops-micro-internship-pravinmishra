@@ -50,7 +50,7 @@ Open the primary endpoint URL and confirm the Mini Finance application, styling,
 
 #### Screenshot 1 — Mini Finance website running in the browser
 
-Add your screenshot here.
+<img width="1087" height="739" alt="Screenshot 2026-12-02 180419" src="https://github.com/user-attachments/assets/c05a113b-c6fa-4a37-ab6d-a240af250a4d" />
 
 ---
 
