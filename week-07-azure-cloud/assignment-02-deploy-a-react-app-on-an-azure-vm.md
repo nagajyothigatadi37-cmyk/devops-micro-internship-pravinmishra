@@ -122,7 +122,7 @@ Confirm the React app loads through the VM's public IP, navigation works, and a 
 
 #### Screenshot 9 — Browser showing the React app with the public IP visible in the address bar
 
-Add your screenshot here.
+<img width="1727" height="854" alt="Screenshot 2026-12-02 175429" src="https://github.com/user-attachments/assets/f9e01ec3-1f8a-49c7-bd0e-f3fe71883427" />
 
 ---
 
