@@ -20,7 +20,7 @@ Create the Azure Resource Group `react-app-rg` in a region close to you.
 
 #### Screenshot 1 — Resource Group overview showing the name and region
 
-Add your screenshot here.
+<img width="1906" height="921" alt="Screenshot 2026-12-02 140105" src="https://github.com/user-attachments/assets/565ba2aa-40e9-4f10-aef8-633e111f0764" />
 
 ---
 
@@ -34,13 +34,16 @@ Create an Ubuntu 20.04 LTS VM (size B1s) with a Network Security Group allowing 
 
 #### Screenshot 2 — Azure VM overview page showing the VM name, Resource Group, and region
 
-Add your screenshot here.
+<img width="1153" height="478" alt="Screenshot 2026-12-02 142419" src="https://github.com/user-attachments/assets/59c5a251-c59a-4fab-9214-b644d076fd01" />
+
+<img width="563" height="282" alt="Screenshot 2026-12-02 142502" src="https://github.com/user-attachments/assets/3405c3f2-7237-4434-8ed6-fb49040cf1c8" />
 
 ---
 
 #### Screenshot 3 — Network Security Group inbound rules showing ports 22 and 80 allowed
 
-Add your screenshot here.
+<img width="559" height="286" alt="Screenshot 2026-12-02 142550" src="https://github.com/user-attachments/assets/cc571cd2-1845-4db1-80ea-cc4929cdd85b" />
+
 
 ---
 
@@ -54,7 +57,8 @@ Connect to the VM over SSH and confirm the Linux prompt is visible.
 
 #### Screenshot 4 — Terminal showing a successful SSH login with the prompt visible
 
-Add your screenshot here.
+<img width="1202" height="865" alt="Screenshot 2026-12-02 143202" src="https://github.com/user-attachments/assets/0895d268-9c1b-4662-b093-4fff24ab6f33" />
+
 
 ---
 
@@ -68,7 +72,7 @@ Update Ubuntu and install Git, Node.js, and npm.
 
 #### Screenshot 5 — Terminal output showing `node -v` and `npm -v`
 
-Add your screenshot here.
+<img width="1244" height="805" alt="Screenshot 2026-12-02 143439" src="https://github.com/user-attachments/assets/7939060a-be7e-40bb-8531-5d629ada1a9a" />
 
 ---
 
@@ -82,7 +86,7 @@ Clone `my-react-app`, install dependencies, and run `npm run build` to produce t
 
 #### Screenshot 6 — Terminal showing successful `npm run build` completion and `ls -la build` output
 
-Add your screenshot here.
+<img width="1257" height="833" alt="Screenshot 2026-12-02 143641" src="https://github.com/user-attachments/assets/15ea4865-b198-4aee-bdde-5df86c01a82f" />
 
 ---
 
@@ -96,13 +100,15 @@ Install Nginx and configure it to serve the `build/` directory with `try_files $
 
 #### Screenshot 7 — Successful `sudo nginx -t` output
 
-Add your screenshot here.
+<img width="1137" height="225" alt="Screenshot 2026-12-02 143914" src="https://github.com/user-attachments/assets/96a4bb2b-3d0a-4a89-8d46-13e2bd03b37c" />
+
 
 ---
 
 #### Screenshot 8 — Nginx configuration snippet showing the build root and `try_files` directive
 
-Add your screenshot here.
+<img width="1080" height="609" alt="Screenshot 2026-12-02 144026" src="https://github.com/user-attachments/assets/56cf0c5b-6d5e-40f7-b325-d21742754d12" />
+
 
 ---
 
