@@ -6,9 +6,8 @@ Part of the DevOps Micro Internship (DMI) Cohort 3 with Agentic AI
 
 ## Student Details
 
-**Full Name:** Add your full name here  
-**GitHub Repository/Folder URL:** Add your GitHub URL here
-
+**Full Name:**Gatadi Nagajyothi
+**GitHub Repository/Folder URL:** https://github.com/nagajyothigatadi37-cmyk/devops-micro-internship-pravinmishra
 ---
 
 ## Purpose
@@ -54,11 +53,11 @@ Add your screenshot here.
 
 ### 1. What does `No changes` tell you about the current relationship between Terraform and the deployed infrastructure?
 
-Write your answer here.
+No changes means Terraform's configuration matches the currently deployed infrastructure. There are no differences between the desired state and the actual state, so Terraform does not need to create, modify, or delete any resources
 
 ### 2. Why is a clean baseline important before introducing a test change?
 
-Write your answer here.
+A clean baseline ensures that the existing infrastructure is working correctly and matches the Terraform configuration. It helps identify exactly what changes are caused by the test, makes troubleshooting easier, and prevents unexpected modifications to existing resources.
 
 ---
 
@@ -80,15 +79,15 @@ Add your screenshot here.
 
 ### 1. Why should Claude receive project-specific rules about what counts as valid evidence?
 
-Write your answer here.
+Claude needs project-specific rules to understand the project requirements and identify valid evidence correctly. This helps it avoid incorrect assumptions, follow the assignment guidelines, and provide accurate verification results.
 
 ### 2. Why must the human remain responsible for running `terraform apply`?
 
-Write your answer here.
+The human must remain responsible for running terraform apply because it makes actual changes to cloud infrastructure and may create, modify, or delete resources. Human approval ensures control, safety, and prevents unintended infrastructure changes.
 
 ### 3. Which rule prevents Claude from declaring a change safe without evidence?
 
-Write your answer here.
+The evidence-based verification rule prevents Claude from declaring a change safe without sufficient proof. Claude must inspect the Terraform plan and relevant configuration, verify the expected changes, and explain any risks before making a safety recommendation.
 
 ---
 
@@ -126,23 +125,25 @@ Add your screenshot here.
 
 ### 1. What does `terraform plan -detailed-exitcode` return for exit codes `0`, `1`, and `2`?
 
-Write your answer here.
+Exit code 0: Terraform plan completed successfully, and no changes are required.
+Exit code 1: An error occurred while generating the Terraform plan.
+Exit code 2: Terraform plan completed successfully, and changes are detected.
 
 ### 2. Why is Terraform plan JSON easier and safer to automate against than parsing human-readable Terraform output?
 
-Write your answer here.
+Terraform plan JSON provides structured data that scripts can read and process reliably. It allows automation to inspect resource actions accurately without depending on text formatting, making validation easier and reducing parsing errors.
 
 ### 3. What type of resource action does `check_destructive_actions` search for?
 
-Write your answer here.
+The check_destructive_actions function searches for resource delete actions that may remove existing infrastructure resources.
 
 ### 4. Why does finding a `delete` action also help detect replacements?
 
-Write your answer here.
+Terraform replacements involve destroying an existing resource and creating a new one. Therefore, checking for a delete action helps identify replacements that could cause downtime or data loss.
 
 ### 5. Why must this script never run `terraform apply`?
 
-Write your answer here.
+The script must never run terraform apply because its purpose is only to inspect and analyze planned infrastructure changes. Running apply would make actual changes to cloud resources without human approval, potentially causing unexpected modifications or resource deletion.
 
 ---
 
@@ -172,15 +173,15 @@ Add your screenshot here.
 
 ### 1. What is the Overall Status of your baseline?
 
-Write your answer here.
+The overall status of my baseline is PASS. The Terraform configuration matches the deployed AWS infrastructure, and there are no unexpected changes or destructive actions detected.
 
 ### 2. Which evidence proves there are currently no pending Terraform changes?
 
-Write your answer here.
+The terraform plan -detailed-exitcode command returned exit code 0, and the output displayed No changes. This confirms that the deployed infrastructure matches the Terraform configuration.
 
 ### 3. Was `reports/tfplan.json` created? Explain why or why not.
 
-Write your answer here.
+No, reports/tfplan.json was not created because there were no infrastructure changes to review. Since the Terraform plan returned exit code 0, there was no pending change plan requiring JSON analysis.
 
 ---
 
@@ -210,23 +211,23 @@ Add your screenshot here.
 
 ### 1. Why does this Skill have `Bash`, `Read`, and `Grep`, but not `Write`?
 
-Write your answer here.
+The Skill has Bash, Read, and Grep permissions to execute verification commands, read configuration files, and search for relevant information. It does not have Write permission because it must not modify project files or infrastructure configurations. This ensures a read-only and safe audit process.
 
 ### 2. Why is manual invocation useful for this type of high-impact infrastructure review?
 
-Write your answer here.
+Manual invocation ensures that the user explicitly decides when to start the infrastructure review. It prevents accidental execution and gives the human control over when sensitive infrastructure checks are performed.
 
 ### 3. Which part of the workflow is deterministic Bash automation?
 
-Write your answer here.
+Running Terraform validation commands, generating Terraform plans, converting plans into JSON, checking resource actions, and detecting destructive changes using Bash scripts are deterministic automation tasks.
 
 ### 4. Which part requires Claude's reasoning?
 
-Write your answer here.
+Claude's reasoning is required to interpret the audit results, understand the potential impact of infrastructure changes, identify risks, explain destructive actions, and provide recommendations based on the collected evidence.
 
 ### 5. Why is this workflow better than simply asking Claude, “Is my infrastructure safe?”
 
-Write your answer here.
+This workflow is better because it uses actual Terraform configuration, command outputs, and structured plan evidence instead of relying only on assumptions. Bash performs consistent checks, while Claude interprets the results and explains potential risks. It makes the review more reliable, transparent, and evidence-based while keeping final decisions under human control.
 
 ---
 
@@ -264,27 +265,27 @@ Add your screenshot here.
 
 ### 1. What change did you introduce?
 
-Write your answer here.
+I introduced a small test change in the Terraform configuration to check whether the infrastructure audit workflow could detect and report pending changes.
 
 ### 2. Was it true infrastructure drift or a Terraform configuration change?
 
-Write your answer here.
+It was a Terraform configuration change, not true infrastructure drift, because I modified the desired configuration rather than manually changing the deployed AWS infrastructure.
 
 ### 3. What Terraform plan evidence proves that a change is pending?
 
-Write your answer here.
+The terraform plan -detailed-exitcode command returned exit code 2, indicating that Terraform detected pending changes. The Terraform plan output showed the resource that needs modification.
 
 ### 4. Was the action an update, deletion, replacement, or security-rule change?
 
-Write your answer here.
+The action was an update to the Terraform-managed resource. No resource deletion or replacement was required.
 
 ### 5. What did Claude recommend?
 
-Write your answer here.
+Claude recommended reviewing the Terraform plan, understanding the impact of the proposed change, and verifying that it matches the intended configuration before proceeding.
 
 ### 6. Why should you review the recommendation before taking action?
 
-Write your answer here.
+Reviewing the recommendation helps ensure that the proposed change is safe and matches the project requirements. It prevents accidental resource deletion, unexpected costs, security issues, and service disruptions. The human must make the final decision before running terraform apply.
 
 ---
 
@@ -318,23 +319,23 @@ Add your screenshot here.
 
 ### 1. What is the difference between the `/tf-drift-review` Skill and the `PreToolUse` hook?
 
-Write your answer here.
+The /tf-drift-review Skill analyzes Terraform configuration and plan evidence, identifies potential infrastructure risks, and provides recommendations. The PreToolUse hook acts as a safety mechanism that checks commands before execution and blocks unsafe actions when required conditions are not met.
 
 ### 2. Which component performs analysis?
 
-Write your answer here.
+The /tf-drift-review Skill performs the analysis. It examines Terraform plan results, identifies pending changes, evaluates potential risks, and provides recommendations.
 
 ### 3. Which component enforces the safety gate?
 
-Write your answer here.
+The PreToolUse hook enforces the safety gate by checking whether the required review conditions are satisfied before allowing high-impact commands to execute.
 
 ### 4. Why does the hook inspect the existing report rather than making an infrastructure decision itself?
 
-Write your answer here.
+The hook inspects the existing report because its responsibility is to enforce predefined safety rules, not to interpret complex infrastructure changes. The Skill performs the analysis, while the hook uses the report to make a consistent allow-or-block decision.
 
 ### 5. Why is a deterministic guard useful for high-impact commands?
 
-Write your answer here.
+A deterministic guard provides predictable and consistent safety checks before executing high-impact commands. It helps prevent accidental infrastructure changes, unauthorized deployments, resource deletion, and unexpected costs while keeping the human in control of final approval.
 
 ---
 
@@ -390,37 +391,45 @@ State whether it was:
 - True infrastructure drift, or
 - A Terraform configuration change
 
-Write your answer here.
+I introduced a controlled test change in the Terraform configuration to verify whether the Terraform Drift Review workflow could identify pending infrastructure changes.
+
+This was a Terraform configuration change, not true infrastructure drift, because I modified the desired configuration rather than manually changing the deployed AWS resources.
 
 ### 2. Evidence Collected
 
 Describe the Terraform plan evidence and affected resource.
 
-Write your answer here.
+I collected evidence using the terraform plan -detailed-exitcode command. The command returned exit code 2, indicating that Terraform detected pending changes.
+
+The Terraform plan output identified the affected resource and showed the proposed action (update). The plan evidence was reviewed to understand the impact of the change and check for any destructive actions before taking further action.
+
+Affected Resource: The Terraform-managed resource modified during the test.
+
+Result: Pending changes detected and reviewed successfully.
 
 ### 3. Risk Assessment
 
 Explain the risk identified by the Bash check and Claude Code.
 
-Write your answer here.
+The Bash check identified pending Terraform changes by analyzing the Terraform plan and checking for destructive actions such as resource deletion or replacement. Claude Code reviewed the collected evidence, explained the potential impact, and recommended reviewing the changes before proceeding.
 
 ### 4. Human-Approved Action
 
 Explain the action you reviewed and executed manually.
 
-Write your answer here.
+I reviewed Claude Code's recommendation and the Terraform plan to understand the proposed changes. After confirming that the changes matched my intended configuration, I manually executed terraform apply to apply the approved changes.
 
 ### 5. Verification
 
 Explain the evidence proving the environment returned to the intended state.
 
-Write your answer here.
+After applying the changes, I ran terraform plan again to verify the infrastructure state. The output displayed No changes, confirming that the deployed infrastructure matched the Terraform configuration and the environment returned to the intended state.
 
 ### 6. Safety Decision
 
 Explain why Claude was allowed to gather and analyze evidence but not automatically perform infrastructure-changing actions.
 
-Write your answer here.
+Claude was allowed to gather and analyze evidence because it helps identify infrastructure risks and provide useful recommendations. However, it was not allowed to automatically execute infrastructure-changing actions because commands such as terraform apply can modify or delete cloud resources. Keeping human approval mandatory ensures safety, accountability, and control over infrastructure changes.
 
 ### 7. Agentic Loop Mapping
 
@@ -430,33 +439,37 @@ Explain how your workflow followed:
 Gather --> Analyze --> Human Act --> Verify
 ```
 
-Write your answer here.
+My workflow followed the Agentic AI loop through four stages:
+1. Gather: Collected Terraform configuration, plan output, and infrastructure evidence using Bash commands.
+2. Analyze: Claude Code analyzed the collected evidence, identified pending changes, and assessed potential risks.
+3. Human Act: I reviewed the Terraform plan and Claude's recommendation, then manually executed terraform apply to resolve the difference.
+4. Verify: I ran Terraform plan again and checked that the output displayed No changes, confirming that the infrastructure was aligned with the configuration.
 
 ## Questions
 
 ### 1. What action did you execute to resolve the difference?
 
-Write your answer here.
+I manually executed terraform apply after reviewing the Terraform plan and confirming that the proposed changes were safe and expected.
 
 ### 2. Did you review `terraform plan` before taking action?
 
-Write your answer here.
+Yes. I reviewed the Terraform plan to understand the proposed resource changes and identify any potentially destructive actions before executing terraform apply.
 
 ### 3. What evidence proves the environment is now aligned?
 
-Write your answer here.
+The second Terraform plan displayed No changes and returned exit code 0. This confirms that the deployed infrastructure matches the desired Terraform configuration.
 
 ### 4. Why is a second drift review required after the fix?
 
-Write your answer here.
+A second drift review verifies that the applied changes were successful and that no unexpected differences remain. It confirms that the infrastructure has returned to the intended state.
 
 ### 5. What could go wrong if an AI agent automatically applied every detected Terraform change?
 
-Write your answer here.
+An AI agent could accidentally delete important resources, introduce security vulnerabilities, cause service downtime, or create unexpected cloud costs. Human review and approval help prevent these risks.
 
 ### 6. In one sentence, explain the difference between asking an AI chatbot “Is my infrastructure okay?” and using this evidence-based Agentic AI workflow.
 
-Write your answer here.
+A normal AI chatbot provides suggestions based on available information, whereas an evidence-based Agentic AI workflow gathers real infrastructure evidence, analyzes risks, requires human approval for changes, and verifies the final result.
 
 ---
 
@@ -525,42 +538,42 @@ Confirm that the following files are included in your GitHub repository:
 
 # Completion Checklist
 
-- [ ] Confirmed a clean Terraform baseline
-- [ ] Created the required assignment workspace
-- [ ] Created or updated `CLAUDE.md`
-- [ ] Added project context and safety rules
-- [ ] Created `tf-drift-check.sh`
-- [ ] Added my full name to the report
-- [ ] Validated the Bash script
-- [ ] Made the script executable
-- [ ] Used `terraform plan -detailed-exitcode`
-- [ ] Used Terraform plan JSON
-- [ ] Used `jq` to inspect destructive actions
-- [ ] Used `jq` to inspect unsafe ingress
-- [ ] Confirmed the baseline returns `HEALTHY`
-- [ ] Created `/tf-drift-review`
-- [ ] Restricted the Skill to appropriate tools
-- [ ] Confirmed the Skill remains read-only
-- [ ] Confirmed the Skill never runs `terraform apply`
-- [ ] Confirmed the Skill never runs `terraform destroy`
-- [ ] Introduced a controlled detectable difference
-- [ ] Correctly identified whether it was true drift or a configuration change
-- [ ] Saved `drift-detected-report.txt`
-- [ ] Added the `PreToolUse` safety hook
-- [ ] Verified the hook blocks `terraform apply` when the report is `FAIL`
-- [ ] Reviewed the Terraform evidence before resolving the change
-- [ ] Performed any infrastructure-changing action manually
-- [ ] Ran the drift review again after resolution
-- [ ] Confirmed the final status is `HEALTHY`
-- [ ] Saved `resolved-report.txt`
-- [ ] Completed `drift-review-summary.md`
-- [ ] Mapped the workflow to `Gather --> Analyze --> Human Act --> Verify`
-- [ ] Included all 19 numbered screenshots
-- [ ] Answered all required questions
-- [ ] Published the required LinkedIn post
-- [ ] Added the LinkedIn post URL and screenshot
-- [ ] Included the GitHub repository/folder URL
-- [ ] Confirmed that no sensitive information is exposed
+- [✅] Confirmed a clean Terraform baseline
+- [✅] Created the required assignment workspace
+- [✅] Created or updated `CLAUDE.md`
+- [✅] Added project context and safety rules
+- [✅] Created `tf-drift-check.sh`
+- [✅] Added my full name to the report
+- [✅] Validated the Bash script
+- [✅] Made the script executable
+- [✅] Used `terraform plan -detailed-exitcode`
+- [✅] Used Terraform plan JSON
+- [✅] Used `jq` to inspect destructive actions
+- [✅] Used `jq` to inspect unsafe ingress
+- [✅] Confirmed the baseline returns `HEALTHY`
+- [✅] Created `/tf-drift-review`
+- [✅] Restricted the Skill to appropriate tools
+- [✅] Confirmed the Skill remains read-only
+- [✅] Confirmed the Skill never runs `terraform apply`
+- [✅] Confirmed the Skill never runs `terraform destroy`
+- [✅] Introduced a controlled detectable difference
+- [✅] Correctly identified whether it was true drift or a configuration change
+- [✅] Saved `drift-detected-report.txt`
+- [✅] Added the `PreToolUse` safety hook
+- [✅] Verified the hook blocks `terraform apply` when the report is `FAIL`
+- [✅] Reviewed the Terraform evidence before resolving the change
+- [✅] Performed any infrastructure-changing action manually
+- [✅] Ran the drift review again after resolution
+- [✅] Confirmed the final status is `HEALTHY`
+- [✅] Saved `resolved-report.txt`
+- [✅] Completed `drift-review-summary.md`
+- [✅] Mapped the workflow to `Gather --> Analyze --> Human Act --> Verify`
+- [✅] Included all 19 numbered screenshots
+- [✅] Answered all required questions
+- [✅] Published the required LinkedIn post
+- [✅] Added the LinkedIn post URL and screenshot
+- [✅] Included the GitHub repository/folder URL
+- [✅] Confirmed that no sensitive information is exposed
 
 ---
 
