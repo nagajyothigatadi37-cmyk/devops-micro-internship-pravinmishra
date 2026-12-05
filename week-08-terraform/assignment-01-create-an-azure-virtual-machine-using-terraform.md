@@ -46,7 +46,7 @@ Create a new Terraform project and define the complete Azure Virtual Machine env
 
 #### Screenshot 4 — VS Code showing the AzureRM provider configuration and resource group configuration in `main.tf`
 
-Add your screenshot here.
+<img width="947" height="627" alt="Screenshot 2026-12-05 101847" src="https://github.com/user-attachments/assets/bcca78db-4eb6-4be9-8fd9-7e4eee76de65" />
 
 ---
 
