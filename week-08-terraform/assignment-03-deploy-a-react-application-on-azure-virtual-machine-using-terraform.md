@@ -136,7 +136,7 @@ Initialize the Terraform working directory and download the required provider co
 
 Add a screenshot of the terminal showing successful `terraform init` output.
 
-Add your screenshot here.
+<img width="1787" height="1000" alt="Screenshot 2026-12-05 122340" src="https://github.com/user-attachments/assets/8ca3bf7d-8b9a-41f4-b9c4-8b936d77c22c" />
 
 ---
 
@@ -152,7 +152,7 @@ Review the Terraform execution plan and provision the Azure infrastructure.
 
 Add a screenshot showing the Terraform plan summary and the proposed resources.
 
-Add your screenshot here.
+<img width="1135" height="423" alt="Screenshot 2026-12-05 122550" src="https://github.com/user-attachments/assets/4af08909-a5e9-4471-a1c7-24a77c59ff9e" />
 
 ---
 
@@ -160,7 +160,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful `terraform apply` completion.
 
-Add your screenshot here.
+<img width="1162" height="338" alt="Screenshot 2026-12-05 122706" src="https://github.com/user-attachments/assets/b824bdc8-18c8-433a-8046-436ab289f8b6" />
 
 ---
 
