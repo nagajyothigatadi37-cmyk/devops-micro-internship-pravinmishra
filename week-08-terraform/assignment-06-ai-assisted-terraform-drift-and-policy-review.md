@@ -7,7 +7,9 @@ Part of the DevOps Micro Internship (DMI) Cohort 3 with Agentic AI
 ## Student Details
 
 **Full Name:**Gatadi Nagajyothi
+
 **GitHub Repository/Folder URL:** https://github.com/nagajyothigatadi37-cmyk/devops-micro-internship-pravinmishra
+
 ---
 
 ## Purpose
