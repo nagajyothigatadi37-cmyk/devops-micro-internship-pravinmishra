@@ -106,7 +106,13 @@ Add a screenshot of VS Code showing the completed `cloud-init.sh` deployment scr
 
 Ensure that no passwords, Azure credentials, access tokens, SSH private keys, or other sensitive information are visible.
 
-Add your screenshot here.
+<img width="1908" height="950" alt="Screenshot 2026-12-05 194455" src="https://github.com/user-attachments/assets/9a9a1742-c0ca-4d0b-94bc-40832772ffb6" />
+
+<img width="1902" height="948" alt="Screenshot 2026-12-05 194551" src="https://github.com/user-attachments/assets/6ed6f94a-789c-4bff-b1bf-81c3f9378932" />
+
+<img width="1918" height="925" alt="Screenshot 2026-12-05 194623" src="https://github.com/user-attachments/assets/85fb20a7-74ae-4313-a882-558b12c20937" />
+
+<img width="1901" height="940" alt="Screenshot 2026-12-05 194702" src="https://github.com/user-attachments/assets/d58ca882-f51d-4f09-a8c7-7631be33b48d" />
 
 ---
 
