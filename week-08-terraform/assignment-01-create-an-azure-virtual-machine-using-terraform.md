@@ -32,7 +32,7 @@ Prepare your local environment for Terraform deployment by installing Terraform,
 
 #### Screenshot 3 — VS Code Extensions panel showing the HashiCorp Terraform extension installed and enabled
 
-
+<img width="1918" height="1013" alt="Screenshot 2026-12-05 100840" src="https://github.com/user-attachments/assets/ac2e39ed-1a1c-4ffd-b7d9-74405ca594c0" />
 
 ---
 
