@@ -66,7 +66,7 @@ Initialize the Terraform working directory and download the required provider co
 
 #### Screenshot 6 — Terminal showing the successful `terraform init` output
 
-Add your screenshot here.
+<img width="1897" height="1007" alt="Screenshot 2026-12-05 111030" src="https://github.com/user-attachments/assets/50838efc-b064-4ff8-a7ce-b55acc81bd3b" />
 
 ---
 
@@ -80,24 +80,23 @@ Review the Terraform execution plan and provision the Azure resources.
 
 #### Screenshot 7 — Terraform plan summary showing the proposed resources
 
-Add your screenshot here.
-
+<img width="1146" height="391" alt="Screenshot 2026-12-05 111426" src="https://github.com/user-attachments/assets/3c23b533-a640-49e6-91dc-b84e995be3e6" />
+ 
 ---
 
 #### Screenshot 8 — Terraform apply output showing successful completion
 
-Add your screenshot here.
+<img width="1122" height="342" alt="Screenshot 2026-12-05 111446" src="https://github.com/user-attachments/assets/212cc804-e23f-4e07-bb19-ae94ae83ff6a" />
 
 ---
 
 #### Screenshot 9 — Terraform output showing the public IP address of the VM
 
-Add your screenshot here.
+<img width="1095" height="650" alt="Screenshot 2026-12-05 111628" src="https://github.com/user-attachments/assets/d0c3e1ef-e853-43a9-bd0a-a54e8bda28c7" />
 
 ### Question
 
-VM Public IP Address: [Enter the public IP shown by terraform output]
-
+VM Public IP Address: "20.197.62.45"
 ---
 
 # Task 4 — Verify the Deployment
@@ -110,7 +109,6 @@ Confirm through Azure CLI that the virtual machine was created successfully and 
 
 #### Screenshot 10 — Azure CLI output showing the deployed VM name and `VM running` status
 
-Add your screenshot here.
 
 ---
 
