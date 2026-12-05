@@ -52,7 +52,7 @@ Create a new Terraform project and define the complete Azure Virtual Machine env
 
 #### Screenshot 5 — VS Code showing the Linux virtual machine configuration and public IP `output` block in `main.tf`. Ensure that the VM password is hidden or redacted
 
-Add your screenshot here.
+<img width="1918" height="707" alt="Screenshot 2026-12-05 105554" src="https://github.com/user-attachments/assets/a2ba1bd7-e46c-4116-b968-84706eab33e2" />
 
 ---
 
