@@ -120,7 +120,7 @@ Ensure that no passwords, Azure credentials, access tokens, SSH private keys, or
 
 Add a screenshot of VS Code showing the public IP `output` block in `main.tf`.
 
-Add your screenshot here.
+<img width="1888" height="516" alt="Screenshot 2026-12-05 195306" src="https://github.com/user-attachments/assets/91428ea4-5b13-405c-bff6-0e8657fc0fe4" />
 
 ---
 
