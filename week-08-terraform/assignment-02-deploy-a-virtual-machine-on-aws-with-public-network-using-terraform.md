@@ -76,7 +76,7 @@ Initialize the Terraform working directory and download the required provider co
 
 #### Screenshot 4 — Terminal showing the successful `terraform init` output
 
-Add your screenshot here.
+<img width="1845" height="788" alt="Screenshot 2026-12-05 122324" src="https://github.com/user-attachments/assets/3a5873a3-99f3-4a01-adb0-6c92c2694d5b" />
 
 ---
 
