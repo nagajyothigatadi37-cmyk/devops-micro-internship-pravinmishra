@@ -172,33 +172,33 @@ Add your screenshot here.
 
 # Completion Checklist
 
-* [ ] Installed Terraform and verified it using `terraform version`
-* [ ] Installed AWS CLI and verified it using `aws --version`
-* [ ] Configured AWS CLI and verified account access
-* [ ] Confirmed the correct AWS Region
-* [ ] Installed and enabled the HashiCorp Terraform extension in VS Code
-* [ ] Created the `terraform-aws-vm` project directory and `main.tf`
-* [ ] Added the Terraform and AWS provider configuration
-* [ ] Defined the custom VPC, public subnet, and private subnet
-* [ ] Configured the Internet Gateway and public route table
-* [ ] Associated the public route table with the public subnet
-* [ ] Defined the security group for SSH and HTTP access
-* [ ] Restricted SSH access to my public IP whenever possible
-* [ ] Defined the EC2 instance inside the public subnet
-* [ ] Configured SSH authentication without exposing the private key
-* [ ] Added the Terraform output for the EC2 public IP address
-* [ ] Completed `terraform init` successfully
-* [ ] Reviewed the Terraform execution plan using `terraform plan`
-* [ ] Completed `terraform apply` successfully
-* [ ] Captured and recorded the EC2 public IP using `terraform output`
-* [ ] Verified that the EC2 instance is running using AWS CLI
-* [ ] Verified that the AWS public IP matches the Terraform output
-* [ ] Verified Nginx access through the EC2 public IP
-* [ ] Completed `terraform destroy` successfully
-* [ ] Captured all 10 required screenshots
-* [ ] Confirmed that my full name is visible in the required screenshots
-* [ ] Checked that no AWS credentials, private keys, passwords, account IDs, or other sensitive information are visible
-* [ ] Confirmed that no `.pem` private key file has been uploaded to the GitHub repository
+* [✅] Installed Terraform and verified it using `terraform version`
+* [✅] Installed AWS CLI and verified it using `aws --version`
+* [✅] Configured AWS CLI and verified account access
+* [✅] Confirmed the correct AWS Region
+* [✅] Installed and enabled the HashiCorp Terraform extension in VS Code
+* [✅] Created the `terraform-aws-vm` project directory and `main.tf`
+* [✅] Added the Terraform and AWS provider configuration
+* [✅] Defined the custom VPC, public subnet, and private subnet
+* [✅] Configured the Internet Gateway and public route table
+* [✅] Associated the public route table with the public subnet
+* [✅] Defined the security group for SSH and HTTP access
+* [✅] Restricted SSH access to my public IP whenever possible
+* [✅] Defined the EC2 instance inside the public subnet
+* [✅] Configured SSH authentication without exposing the private key
+* [✅] Added the Terraform output for the EC2 public IP address
+* [✅] Completed `terraform init` successfully
+* [✅] Reviewed the Terraform execution plan using `terraform plan`
+* [✅] Completed `terraform apply` successfully
+* [✅] Captured and recorded the EC2 public IP using `terraform output`
+* [✅] Verified that the EC2 instance is running using AWS CLI
+* [✅] Verified that the AWS public IP matches the Terraform output
+* [✅] Verified Nginx access through the EC2 public IP
+* [✅] Completed `terraform destroy` successfully
+* [✅] Captured all 10 required screenshots
+* [✅] Confirmed that my full name is visible in the required screenshots
+* [✅] Checked that no AWS credentials, private keys, passwords, account IDs, or other sensitive information are visible
+* [✅] Confirmed that no `.pem` private key file has been uploaded to the GitHub repository
 
 ---
 
