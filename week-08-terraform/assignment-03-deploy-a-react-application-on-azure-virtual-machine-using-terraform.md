@@ -80,7 +80,7 @@ The `cloud-init.sh` file must contain the complete automated React application d
 
 Add a screenshot of VS Code showing the AzureRM provider, resource group, and Network Security Group configuration in `main.tf`.
 
-Add your screenshot here.
+<img width="1601" height="820" alt="Screenshot 2026-12-05 190001" src="https://github.com/user-attachments/assets/5dd69267-9025-48fb-9326-fd07dbfc1362" />
 
 ---
 
@@ -90,7 +90,6 @@ Add a screenshot of VS Code showing the Linux virtual machine configuration, inc
 
 Ensure that passwords, private keys, account IDs, access tokens, and other sensitive information are hidden.
 
-Add your screenshot here.
 
 ---
 
