@@ -54,7 +54,7 @@ The configuration must include:
 
 #### Screenshot 2 — VS Code showing the AWS provider configuration and VPC configuration in `main.tf`
 
-Add your screenshot here.
+<img width="777" height="553" alt="Screenshot 2026-12-05 121547" src="https://github.com/user-attachments/assets/29711715-1d81-4cb0-9762-2634d7780150" />
 
 ---
 
@@ -62,7 +62,7 @@ Add your screenshot here.
 
 Ensure that no AWS credentials, private keys, account IDs, or other sensitive information are visible.
 
-Add your screenshot here.
+<img width="1037" height="557" alt="Screenshot 2026-12-05 122116" src="https://github.com/user-attachments/assets/cd5bbdde-a67b-4f08-b800-0a562a1eb2c5" />
 
 ---
 
