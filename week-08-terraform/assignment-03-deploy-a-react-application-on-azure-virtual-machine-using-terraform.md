@@ -94,6 +94,9 @@ Add a screenshot of VS Code showing the Linux virtual machine configuration, inc
 
 Ensure that passwords, private keys, account IDs, access tokens, and other sensitive information are hidden.
 
+<img width="1918" height="671" alt="Screenshot 2026-12-05 193559" src="https://github.com/user-attachments/assets/30f5177a-f250-4eb7-ba6c-e01a37ea89cd" />
+
+<img width="1202" height="605" alt="Screenshot 2026-12-05 193608" src="https://github.com/user-attachments/assets/33c164e3-9640-42d4-8665-73b6418c9b7c" />
 
 ---
 
