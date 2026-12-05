@@ -136,24 +136,24 @@ Remove all Azure resources created by Terraform after completing the deployment 
 
 # Completion Checklist
 
-[✅] Installed Terraform and verified it using `terraform version`
-[✅] Installed Azure CLI and verified it using `az version`
-[✅] Signed in to Azure using `az login`
-[✅] Confirmed the correct Azure subscription
-[✅] Installed and enabled the HashiCorp Terraform extension in VS Code
-[✅] Created the `terraform-azure-vm` project directory and `main.tf`
-[✅] Added the Terraform and AzureRM provider configuration
-[✅] Defined the resource group, virtual network, subnet, public IP, and network interface
-[✅] Defined the Linux virtual machine with username and password-based authentication
-[✅] Added the Terraform output for the VM public IP address
-[✅] Completed `terraform init` successfully
-[✅] Reviewed the Terraform execution plan using `terraform plan`
-[✅] Completed `terraform apply` successfully
-[✅] Captured and recorded the VM public IP using `terraform output`
-[✅] Verified that the VM is running using Azure CLI
-[✅] Completed `terraform destroy` successfully
-[✅]Captured all required screenshots
-[✅] Checked that no passwords, keys, account IDs, or other sensitive information are visible in the screenshots
+- Installed Terraform and verified it using `terraform version`
+- Installed Azure CLI and verified it using `az version`
+- Signed in to Azure using `az login`
+- Confirmed the correct Azure subscription
+- Installed and enabled the HashiCorp Terraform extension in VS Code
+- Created the `terraform-azure-vm` project directory and `main.tf`
+- Added the Terraform and AzureRM provider configuration
+- Defined the resource group, virtual network, subnet, public IP, and network interface
+- Defined the Linux virtual machine with username and password-based authentication
+- Added the Terraform output for the VM public IP address
+- Completed `terraform init` successfully
+- Reviewed the Terraform execution plan using `terraform plan`
+- Completed `terraform apply` successfully
+- Captured and recorded the VM public IP using `terraform output`
+- Verified that the VM is running using Azure CLI
+- Completed `terraform destroy` successfully
+- Captured all required screenshots
+- Checked that no passwords, keys, account IDs, or other sensitive information are visible in the screenshots
 
 ---
 
