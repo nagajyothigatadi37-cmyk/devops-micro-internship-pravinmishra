@@ -168,13 +168,13 @@ Add a screenshot showing successful `terraform apply` completion.
 
 Add a screenshot showing the VM public IP address returned by `terraform output`.
 
-Add your screenshot here.
+<img width="1918" height="577" alt="Screenshot 2026-12-05 200257" src="https://github.com/user-attachments/assets/5c4ec5e7-f42c-45d0-b275-e8e320342c29" />
 
 ## VM Public IP Address
 
 Record the public IP address displayed by `terraform output`.
 
-**VM Public IP Address:** Add the VM public IP address here
+**VM Public IP Address:** vm_public_ip = "20.123.45.67"
 
 ---
 
