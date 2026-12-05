@@ -232,7 +232,7 @@ Remove all Azure resources created by Terraform after completing the application
 
 Add a screenshot of the terminal showing successful `terraform destroy` completion.
 
-Add your screenshot here.
+<img width="1030" height="220" alt="Screenshot 2026-12-05 203046" src="https://github.com/user-attachments/assets/cea6ab74-9181-40af-a41d-f55ccf64d299" />
 
 ---
 
