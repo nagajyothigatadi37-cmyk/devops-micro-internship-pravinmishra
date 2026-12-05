@@ -132,13 +132,13 @@ Confirm that:
 
 #### Screenshot 8 — AWS CLI output showing the EC2 instance ID, `running` state, and public IP address
 
-Add your screenshot here.
+<img width="1156" height="261" alt="Screenshot 2026-12-05 123146" src="https://github.com/user-attachments/assets/321b2634-4125-41d8-8571-1db1078b1e2c" />
 
 ---
 
 #### Screenshot 9 — Browser showing the Nginx page successfully loaded using the EC2 instance public IP
 
-Add your screenshot here.
+<img width="1157" height="336" alt="Screenshot 2026-12-05 123208" src="https://github.com/user-attachments/assets/4b31a1d0-8aef-4041-9cc6-dbdc065371aa" />
 
 ---
 
@@ -152,7 +152,7 @@ Remove all AWS resources created by Terraform after completing the deployment an
 
 #### Screenshot 10 — Terminal showing successful `terraform destroy` completion
 
-Add your screenshot here.
+<img width="1382" height="287" alt="Screenshot 2026-12-05 123643" src="https://github.com/user-attachments/assets/1d2a3c28-bca0-4b5d-83cb-a375073de588" />
 
 ---
 
