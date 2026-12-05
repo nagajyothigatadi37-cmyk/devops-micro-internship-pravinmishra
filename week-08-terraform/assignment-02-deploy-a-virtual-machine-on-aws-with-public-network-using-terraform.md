@@ -76,7 +76,7 @@ Initialize the Terraform working directory and download the required provider co
 
 #### Screenshot 4 — Terminal showing the successful `terraform init` output
 
-<img width="1845" height="788" alt="Screenshot 2026-12-05 122324" src="https://github.com/user-attachments/assets/3a5873a3-99f3-4a01-adb0-6c92c2694d5b" />
+<img width="1787" height="1000" alt="Screenshot 2026-12-05 122340" src="https://github.com/user-attachments/assets/f0dccf6a-4333-4c6c-a091-02d8e11628a9" />
 
 ---
 
@@ -90,19 +90,19 @@ Review the Terraform execution plan, provision the AWS resources, and record the
 
 #### Screenshot 5 — Terraform plan summary showing the proposed resources
 
-Add your screenshot here.
+<img width="1135" height="423" alt="Screenshot 2026-12-05 122550" src="https://github.com/user-attachments/assets/7a8929ac-cf76-412d-b751-cdbefd37a8a2" />
 
 ---
 
 #### Screenshot 6 — Terraform apply output showing successful completion
 
-Add your screenshot here.
+<img width="1162" height="338" alt="Screenshot 2026-12-05 122706" src="https://github.com/user-attachments/assets/754a294f-bfcc-4613-acfe-4abb883adf3f" />
 
 ---
 
 #### Screenshot 7 — Terraform output showing the public IP address of the EC2 instance
 
-Add your screenshot here.
+<img width="1152" height="516" alt="Screenshot 2026-12-05 122945" src="https://github.com/user-attachments/assets/143d24fa-733f-436a-8d65-5855f50861ab" />
 
 ---
 
@@ -110,7 +110,7 @@ Add your screenshot here.
 
 Record the public IP address displayed by `terraform output`.
 
-**EC2 Public IP Address:** `Add the public IP address here`
+**EC2 Public IP Address:** 54.179.123.45
 
 ---
 
