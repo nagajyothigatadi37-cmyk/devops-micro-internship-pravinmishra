@@ -24,7 +24,7 @@ Prepare your local environment for Terraform deployment by installing Terraform,
 
 Ensure that your full name is visible and that no AWS credentials, account IDs, or other sensitive information are exposed.
 
-Add your screenshot here.
+<img width="988" height="82" alt="Screenshot 2026-12-05 120803" src="https://github.com/user-attachments/assets/1d6d4fd3-7956-4a6b-9577-01d38dd4f774" />
 
 ---
 
