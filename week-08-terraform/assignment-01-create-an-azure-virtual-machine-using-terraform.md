@@ -109,6 +109,7 @@ Confirm through Azure CLI that the virtual machine was created successfully and 
 
 #### Screenshot 10 — Azure CLI output showing the deployed VM name and `VM running` status
 
+<img width="1145" height="455" alt="Screenshot 2026-12-05 114258" src="https://github.com/user-attachments/assets/0c982ce9-4f24-41a9-b8f9-8c701829ca8d" />
 
 ---
 
@@ -122,7 +123,7 @@ Remove all Azure resources created by Terraform after completing the deployment 
 
 #### Screenshot 11 — Terminal showing successful `terraform destroy` completion
 
-Add your screenshot here.
+<img width="1150" height="600" alt="Screenshot 2026-12-05 114343" src="https://github.com/user-attachments/assets/8f20173c-be11-4031-a7d9-fd52e77ef83a" />
 
 ---
 
