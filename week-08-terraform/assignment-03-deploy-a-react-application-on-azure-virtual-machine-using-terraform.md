@@ -190,7 +190,7 @@ Connect to the Azure Linux virtual machine and confirm that the cloud-init/user 
 
 Add a screenshot of the SSH terminal showing a successful connection to the Azure VM and evidence that the React application deployment completed.
 
-Add your screenshot here.
+<img width="1386" height="676" alt="Screenshot 2026-12-05 203727" src="https://github.com/user-attachments/assets/7ef04265-5123-492e-bda2-337e020a7dd9" />
 
 ---
 
@@ -198,7 +198,7 @@ Add your screenshot here.
 
 Add a screenshot of the terminal showing that the Nginx service is running successfully.
 
-Add your screenshot here.
+<img width="1417" height="591" alt="Screenshot 2026-12-05 203854" src="https://github.com/user-attachments/assets/999e9369-cf20-426a-b9d2-e17b74cc12ce" />
 
 ---
 
@@ -216,7 +216,7 @@ Add a screenshot of the browser showing the deployed React application successfu
 
 Ensure that the Azure VM public IP is visible in the browser address bar.
 
-Add your screenshot here.
+<img width="1392" height="917" alt="Screenshot 2026-12-05 204030" src="https://github.com/user-attachments/assets/f286a3c6-efb4-4c00-ace4-f77d9f53393b" />
 
 ---
 
