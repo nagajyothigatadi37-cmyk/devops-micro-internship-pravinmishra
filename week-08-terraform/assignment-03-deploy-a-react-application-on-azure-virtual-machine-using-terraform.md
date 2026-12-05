@@ -80,7 +80,11 @@ The `cloud-init.sh` file must contain the complete automated React application d
 
 Add a screenshot of VS Code showing the AzureRM provider, resource group, and Network Security Group configuration in `main.tf`.
 
-<img width="1601" height="820" alt="Screenshot 2026-12-05 190001" src="https://github.com/user-attachments/assets/5dd69267-9025-48fb-9326-fd07dbfc1362" />
+<img width="1918" height="962" alt="Screenshot 2026-12-05 192500" src="https://github.com/user-attachments/assets/0c083b0b-0883-4d10-9be6-b04eb38c28ff" />
+
+<img width="1917" height="770" alt="Screenshot 2026-12-05 192517" src="https://github.com/user-attachments/assets/d9e6ff57-18a0-4b34-a426-913d6333e107" />
+
+<img width="1613" height="636" alt="Screenshot 2026-12-05 192528" src="https://github.com/user-attachments/assets/376e8695-1ae3-4650-89b7-8b753ba7a2ed" />
 
 ---
 
