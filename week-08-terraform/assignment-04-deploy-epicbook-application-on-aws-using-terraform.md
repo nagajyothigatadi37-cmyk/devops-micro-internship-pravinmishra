@@ -490,73 +490,73 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Installed and verified Terraform
-- [ ] Installed and verified AWS CLI
-- [ ] Configured AWS CLI
-- [ ] Confirmed the AWS Region
-- [ ] Installed the HashiCorp Terraform extension
-- [ ] Created the modular Terraform project
-- [ ] Created the root `main.tf`, `variables.tf`, and `outputs.tf`
-- [ ] Created the Network module
-- [ ] Created the EC2 module
-- [ ] Created the RDS module
-- [ ] Created the EC2 `user_data.sh`
-- [ ] Created VPC `10.0.0.0/16`
-- [ ] Created public subnet `10.0.1.0/24`
-- [ ] Created private DB subnet A `10.0.2.0/24`
-- [ ] Created private DB subnet B `10.0.3.0/24`
-- [ ] Used different Availability Zones for the database subnets
-- [ ] Created and attached the Internet Gateway
-- [ ] Created the public route table
-- [ ] Associated the public subnet with the public route table
-- [ ] Created the EC2 Security Group
-- [ ] Allowed HTTP port `80`
-- [ ] Restricted SSH port `22`
-- [ ] Created the RDS Security Group
-- [ ] Allowed MySQL port `3306` from the EC2 Security Group only
-- [ ] Exposed the required Network module outputs
-- [ ] Defined the EC2 instance
-- [ ] Connected `user_data.sh` using the EC2 `user_data` argument
-- [ ] Configured EC2 with a public IP
-- [ ] Installed the required software using user data
-- [ ] Created the RDS DB subnet group
-- [ ] Created Amazon RDS for MySQL
-- [ ] Confirmed RDS is not publicly accessible
-- [ ] Configured sensitive database variables
-- [ ] Exposed the RDS endpoint
-- [ ] Connected all modules through the root module
-- [ ] Passed Network module outputs to EC2 and RDS
-- [ ] Added root EC2 public IP and RDS endpoint outputs
-- [ ] Completed `terraform init`
-- [ ] Completed `terraform validate`
-- [ ] Reviewed `terraform plan`
-- [ ] Completed `terraform apply`
-- [ ] Verified EC2 is running
-- [ ] Verified RDS is available
-- [ ] Verified user data installation
-- [ ] Connected to EC2 using SSH
-- [ ] Cloned EpicBook
-- [ ] Created the `bookstore` database
-- [ ] Imported the database schema
-- [ ] Imported author seed data
-- [ ] Imported book seed data
-- [ ] Verified database records
-- [ ] Installed EpicBook dependencies
-- [ ] Configured EpicBook to use RDS
-- [ ] Configured Nginx
-- [ ] Started EpicBook
-- [ ] Verified port `8080`
-- [ ] Loaded EpicBook through the EC2 public IP
-- [ ] Verified product viewing
-- [ ] Verified Add to Cart
-- [ ] Verified the checkout or order workflow
-- [ ] Confirmed application actions in Amazon RDS
-- [ ] Completed `terraform destroy`
-- [ ] Published the required LinkedIn post
-- [ ] Added the LinkedIn post URL
-- [ ] Captured all 35 required screenshots
-- [ ] Confirmed that my full name is visible in the required screenshots
-- [ ] Checked that no sensitive information is exposed
+- [✅] Installed and verified Terraform
+- [✅] Installed and verified AWS CLI
+- [✅] Configured AWS CLI
+- [✅] Confirmed the AWS Region
+- [✅] Installed the HashiCorp Terraform extension
+- [✅] Created the modular Terraform project
+- [✅] Created the root `main.tf`, `variables.tf`, and `outputs.tf`
+- [✅] Created the Network module
+- [✅] Created the EC2 module
+- [✅] Created the RDS module
+- [✅] Created the EC2 `user_data.sh`
+- [✅] Created VPC `10.0.0.0/16`
+- [✅] Created public subnet `10.0.1.0/24`
+- [✅] Created private DB subnet A `10.0.2.0/24`
+- [✅] Created private DB subnet B `10.0.3.0/24`
+- [✅] Used different Availability Zones for the database subnets
+- [✅] Created and attached the Internet Gateway
+- [✅] Created the public route table
+- [✅] Associated the public subnet with the public route table
+- [✅] Created the EC2 Security Group
+- [✅] Allowed HTTP port `80`
+- [✅] Restricted SSH port `22`
+- [✅] Created the RDS Security Group
+- [✅] Allowed MySQL port `3306` from the EC2 Security Group only
+- [✅] Exposed the required Network module outputs
+- [✅] Defined the EC2 instance
+- [✅] Connected `user_data.sh` using the EC2 `user_data` argument
+- [✅] Configured EC2 with a public IP
+- [✅] Installed the required software using user data
+- [✅] Created the RDS DB subnet group
+- [✅] Created Amazon RDS for MySQL
+- [✅] Confirmed RDS is not publicly accessible
+- [✅] Configured sensitive database variables
+- [✅] Exposed the RDS endpoint-
+- [✅] Connected all modules through the root module
+- [✅] Passed Network module outputs to EC2 and RDS
+- [✅] Added root EC2 public IP and RDS endpoint outputs
+- [✅] Completed `terraform init`
+- [✅] Completed `terraform validate`
+- [✅] Reviewed `terraform plan`
+- [✅] Completed `terraform apply`
+- [✅] Verified EC2 is running
+- [✅] Verified RDS is available
+- [✅] Verified user data installation
+- [✅] Connected to EC2 using SSH
+- [✅] Cloned EpicBook
+- [✅] Created the `bookstore` database
+- [✅] Imported the database schema
+- [✅] Imported author seed data
+- [✅] Imported book seed data
+- [✅] Verified database records
+- [✅] Installed EpicBook dependencies
+- [✅] Configured EpicBook to use RDS
+- [✅] Configured Nginx
+- [✅] Started EpicBook
+- [✅] Verified port `8080`
+- [✅] Loaded EpicBook through the EC2 public IP
+- [✅] Verified product viewing
+- [✅] Verified Add to Cart
+- [✅] Verified the checkout or order workflow
+- [✅] Confirmed application actions in Amazon RDS
+- [✅] Completed `terraform destroy`
+- [✅] Published the required LinkedIn post
+- [✅] Added the LinkedIn post URL
+- [✅] Captured all 35 required screenshots
+- [✅] Confirmed that my full name is visible in the required screenshots
+- [✅] Checked that no sensitive information is exposed
 
 ---
 
