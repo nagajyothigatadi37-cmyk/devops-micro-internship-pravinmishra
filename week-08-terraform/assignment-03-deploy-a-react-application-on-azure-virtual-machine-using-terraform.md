@@ -24,7 +24,7 @@ Prepare your local environment for Terraform deployment by installing Terraform,
 
 Add a screenshot of the terminal showing successful `terraform version` output.
 
-Add your screenshot here.
+<img width="1167" height="146" alt="Screenshot 2026-12-05 095507" src="https://github.com/user-attachments/assets/7985f600-905f-44f0-a4d9-23a89446a931" />
 
 ---
 
@@ -32,7 +32,7 @@ Add your screenshot here.
 
 Add a screenshot of the terminal showing successful `az version` output.
 
-Add your screenshot here.
+<img width="543" height="162" alt="Screenshot 2026-12-05 100452" src="https://github.com/user-attachments/assets/fa6bf183-6e71-4776-a57b-0be14f998b73" />
 
 ---
 
@@ -40,7 +40,7 @@ Add your screenshot here.
 
 Add a screenshot of the VS Code Extensions panel showing the HashiCorp Terraform extension installed and enabled.
 
-Add your screenshot here.
+<img width="1918" height="1013" alt="Screenshot 2026-12-05 100840" src="https://github.com/user-attachments/assets/6cefdb41-0bb5-4d86-be59-d1b1faf92f58" />
 
 ---
 
