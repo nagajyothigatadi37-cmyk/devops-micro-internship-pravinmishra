@@ -223,7 +223,9 @@ Add a screenshot of VS Code showing `publicly_accessible = false`, the RDS Secur
 
 Ensure that the database password and other sensitive values are hidden.
 
-Add your screenshot here.
+<img width="652" height="536" alt="Screenshot 2026-12-06 123110" src="https://github.com/user-attachments/assets/e0f76d2b-d015-4148-97d0-0a18c9de44b7" />
+
+<img width="1438" height="1012" alt="Screenshot 2026-12-06 123121" src="https://github.com/user-attachments/assets/440c7099-781f-4e19-8377-f29467bc28d2" />
 
 ---
 
@@ -231,7 +233,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the RDS endpoint output.
 
-Add your screenshot here.
+<img width="1230" height="812" alt="Screenshot 2026-12-06 123219" src="https://github.com/user-attachments/assets/ce750863-27ae-4385-977c-37a7c49d6c1b" />
 
 ---
 
