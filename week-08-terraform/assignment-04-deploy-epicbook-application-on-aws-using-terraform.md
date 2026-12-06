@@ -167,7 +167,7 @@ The `user_data.sh` script must install the required software without storing dat
 
 Add a screenshot of VS Code showing the EC2 resource and `user_data` configuration.
 
-Add your screenshot here.
+<img width="1296" height="748" alt="Screenshot 2026-12-06 122259" src="https://github.com/user-attachments/assets/4f0f6650-9b4e-4ad8-be12-864de68fca1e" />
 
 ---
 
@@ -177,7 +177,7 @@ Add a screenshot of VS Code showing `user_data.sh`.
 
 Ensure that no credentials, passwords, private keys, access tokens, or application secrets are visible.
 
-Add your screenshot here.
+<img width="1555" height="811" alt="Screenshot 2026-12-06 122343" src="https://github.com/user-attachments/assets/f9b90635-643f-4b4c-b8a5-e7dbf0df2609" />
 
 ---
 
@@ -185,7 +185,9 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the EC2 module variables and outputs.
 
-Add your screenshot here.
+<img width="1312" height="837" alt="Screenshot 2026-12-06 122412" src="https://github.com/user-attachments/assets/d5064c47-d4b8-4a24-8d3a-4065aa6734a4" />
+
+<img width="1271" height="706" alt="Screenshot 2026-12-06 122420" src="https://github.com/user-attachments/assets/4706e502-c451-433b-a791-ea20a4dbc874" />
 
 ---
 
