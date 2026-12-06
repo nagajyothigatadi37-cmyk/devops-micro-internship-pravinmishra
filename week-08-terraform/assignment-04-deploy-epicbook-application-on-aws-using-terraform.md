@@ -32,7 +32,7 @@ Add a screenshot of the terminal showing successful `terraform version` output.
 
 Add a screenshot of the terminal showing successful `aws --version` output.
 
-Add your screenshot here.
+<img width="988" height="82" alt="Screenshot 2026-12-05 120803" src="https://github.com/user-attachments/assets/facb508d-ffba-4eaa-a027-e843f79ece3b" />
 
 ---
 
