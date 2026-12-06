@@ -41,7 +41,7 @@ Confirm that your Terraform configuration and deployed infrastructure are curren
 
 Add a screenshot of `terraform plan` showing no pending changes.
 
-Add your screenshot here.
+<img width="1406" height="227" alt="Screenshot 2026-12-06 193216" src="https://github.com/user-attachments/assets/aa4c7385-e8fd-4d13-ba4b-b2aa192deaca" />
 
 ---
 
@@ -49,7 +49,7 @@ Add your screenshot here.
 
 Add a screenshot of the folder structure showing `AI Assignment/`, `reports/`, and the Terraform project.
 
-Add your screenshot here.
+<img width="1570" height="992" alt="Screenshot 2026-12-06 193436" src="https://github.com/user-attachments/assets/b7a5e043-7569-48d6-b6cf-31aad2610ab8" />
 
 ## Questions
 
@@ -75,7 +75,8 @@ Provide Claude Code with clear project context, evidence requirements, and safet
 
 Add a screenshot of `CLAUDE.md` open in VS Code showing the Project Overview, Review Workflow, Safety Rules, and Output Rules.
 
-Add your screenshot here.
+<img width="1571" height="977" alt="Screenshot 2026-12-06 193805" src="https://github.com/user-attachments/assets/530ece1a-861e-458c-bee4-ec80a116e19f" />
+
 
 ## Questions
 
@@ -105,7 +106,7 @@ Create a Bash script that gathers Terraform plan evidence and checks it for dest
 
 Add a screenshot of the top section of `tf-drift-check.sh` showing the variables and `checks` array.
 
-Add your screenshot here.
+<img width="1558" height="1007" alt="Screenshot 2026-12-06 193944" src="https://github.com/user-attachments/assets/b8589041-f2a9-496a-8c5d-b7fbeb26e6c1" />
 
 ---
 
@@ -113,7 +114,7 @@ Add your screenshot here.
 
 Add a screenshot showing `check_destructive_actions` and `check_open_ingress`, including the `jq` checks.
 
-Add your screenshot here.
+<img width="1512" height="1013" alt="Screenshot 2026-12-06 194123" src="https://github.com/user-attachments/assets/0c1bf565-8908-4e2d-a81d-4cf221c8d9e1" />
 
 ---
 
@@ -121,7 +122,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful `bash -n` and `ls -l` output.
 
-Add your screenshot here.
+<img width="952" height="527" alt="Screenshot 2026-12-06 194446" src="https://github.com/user-attachments/assets/d864a6b0-8cd9-403c-bf34-19f243b184b6" />
 
 ## Questions
 
@@ -161,7 +162,7 @@ Verify that the review workflow reports a healthy result against your clean Terr
 
 Add a screenshot of the drift script output showing your full name and a `HEALTHY` result.
 
-Add your screenshot here.
+<img width="942" height="567" alt="Screenshot 2026-12-06 194642" src="https://github.com/user-attachments/assets/3cbb5a65-95bd-4e15-b881-7d82e860a41b" />
 
 ---
 
@@ -169,7 +170,7 @@ Add your screenshot here.
 
 Add a screenshot showing the captured script exit code `0`.
 
-Add your screenshot here.
+<img width="928" height="606" alt="Screenshot 2026-12-06 194739" src="https://github.com/user-attachments/assets/c05e849e-81a6-4915-8c99-9a21e9ea1521" />
 
 ## Questions
 
@@ -199,7 +200,7 @@ Turn the Bash evidence-gathering workflow into a reusable Agentic AI review proc
 
 Add a screenshot of `SKILL.md` showing the frontmatter, allowed tools, and safety rules.
 
-Add your screenshot here.
+<img width="1332" height="977" alt="Screenshot 2026-12-06 194946" src="https://github.com/user-attachments/assets/8f49202a-bb60-4311-8caa-8c97ce332fc8" />
 
 ---
 
@@ -207,7 +208,8 @@ Add your screenshot here.
 
 Add a screenshot of `/tf-drift-review` showing the clean `HEALTHY` result.
 
-Add your screenshot here.
+<img width="915" height="521" alt="Screenshot 2026-12-06 195050" src="https://github.com/user-attachments/assets/7fa4449d-f9af-4bd6-ab6d-2a279b7d2313" />
+
 
 ## Questions
 
@@ -245,7 +247,8 @@ Create a safe, intentional difference and confirm that Terraform and Claude dete
 
 Add a screenshot of the controlled change you introduced, with sensitive details hidden.
 
-Add your screenshot here.
+<img width="913" height="548" alt="Screenshot 2026-12-06 195150" src="https://github.com/user-attachments/assets/50f75bba-9062-45df-adb9-e46caaa88b68" />
+
 
 ---
 
@@ -253,7 +256,7 @@ Add your screenshot here.
 
 Add a screenshot of `/tf-drift-review` showing the detected difference and risk assessment.
 
-Add your screenshot here.
+<img width="940" height="545" alt="Screenshot 2026-12-06 195239" src="https://github.com/user-attachments/assets/821be98b-7745-4396-a10e-b51bfcd4101d" />
 
 ---
 
@@ -261,7 +264,8 @@ Add your screenshot here.
 
 Add a screenshot of `drift-detected-report.txt` showing your full name and the `WARN` or `FAIL` result.
 
-Add your screenshot here.
+<img width="942" height="577" alt="Screenshot 2026-12-06 195349" src="https://github.com/user-attachments/assets/f9361d9e-c4a4-403c-a103-9ab9254f679c" />
+
 
 ## Questions
 
@@ -307,7 +311,7 @@ Overall Status: FAIL
 
 Add a screenshot of `.claude/settings.json` showing the `PreToolUse` safety hook.
 
-Add your screenshot here.
+<img width="1402" height="983" alt="Screenshot 2026-12-06 195611" src="https://github.com/user-attachments/assets/8b25f9d3-0e34-43b9-a971-c73694ecb7f1" />
 
 ---
 
@@ -315,7 +319,8 @@ Add your screenshot here.
 
 Add a screenshot of Claude Code showing the blocked `terraform apply` attempt.
 
-Add your screenshot here.
+<img width="1917" height="1018" alt="Screenshot 2026-12-06 200327" src="https://github.com/user-attachments/assets/96ef795b-3691-4b7d-9b85-2946edda2f9d" />
+
 
 ## Questions
 
@@ -353,7 +358,7 @@ Resolve the detected difference intentionally, verify the infrastructure returns
 
 Add a screenshot of the human-reviewed resolution or `terraform apply` output where applicable.
 
-Add your screenshot here.
+<img width="978" height="492" alt="Screenshot 2026-12-06 200547" src="https://github.com/user-attachments/assets/5ee7b8da-2768-4e81-9ce1-f8d5a133e5dc" />
 
 ---
 
@@ -361,7 +366,7 @@ Add your screenshot here.
 
 Add a screenshot of the final `/tf-drift-review` showing `HEALTHY`.
 
-Add your screenshot here.
+<img width="932" height="521" alt="Screenshot 2026-12-06 200636" src="https://github.com/user-attachments/assets/b3b71715-9827-4862-b1db-31bea33c6726" />
 
 ---
 
@@ -372,7 +377,7 @@ Add a screenshot of `ls -lah reports` showing both:
 - `drift-detected-report.txt`
 - `resolved-report.txt`
 
-Add your screenshot here.
+<img width="1158" height="270" alt="Screenshot 2026-12-06 200912" src="https://github.com/user-attachments/assets/7c7611dc-d609-4cd2-a8a7-a14b7a0c8927" />
 
 ---
 
@@ -380,7 +385,8 @@ Add your screenshot here.
 
 Add a screenshot of `drift-review-summary.md` showing all required sections and your full name.
 
-Add your screenshot here.
+<img width="793" height="612" alt="Screenshot 2026-12-06 201018" src="https://github.com/user-attachments/assets/aca8f217-ec81-47f5-ba9c-fac5490ea835" />
+
 
 ## Terraform Drift Review Summary
 
