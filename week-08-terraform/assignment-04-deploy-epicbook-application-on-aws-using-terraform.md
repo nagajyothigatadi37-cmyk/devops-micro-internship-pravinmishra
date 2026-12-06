@@ -289,7 +289,7 @@ Add a screenshot of the terminal showing successful `terraform init` output.
 
 Add a screenshot of the terminal showing successful `terraform validate` output.
 
-<img width="763" height="55" alt="Screenshot 2026-12-06 124606" src="https://github.com/user-attachments/assets/44e492b2-3c93-4f9d-8684-ad9c2d282f82" />
+<img width="980" height="93" alt="Screenshot 2026-12-06 125222" src="https://github.com/user-attachments/assets/471bca59-0718-413f-86c4-e5b5532cdb68" />
 
 ---
 
@@ -297,7 +297,7 @@ Add a screenshot of the terminal showing successful `terraform validate` output.
 
 Add a screenshot showing the Terraform plan summary and proposed resources.
 
-<img width="1146" height="391" alt="Screenshot 2026-12-05 111426" src="https://github.com/user-attachments/assets/f069fa35-920c-46f1-a455-e21afb4fa32b" />
+<img width="980" height="93" alt="Screenshot 2026-12-06 125222" src="https://github.com/user-attachments/assets/80b62cac-2dc9-4581-91d8-ba63fa9f24df" />
 
 ---
 
@@ -305,7 +305,7 @@ Add a screenshot showing the Terraform plan summary and proposed resources.
 
 Add a screenshot showing successful `terraform apply` completion.
 
-<img width="1122" height="342" alt="Screenshot 2026-12-05 111446" src="https://github.com/user-attachments/assets/60db50d3-6cd8-4b9e-a437-1e9dd22e6ba7" />
+<img width="975" height="240" alt="Screenshot 2026-12-06 125243" src="https://github.com/user-attachments/assets/2b85477b-f8a0-45a5-9866-8e76f30f5d27" />
 
 ---
 
@@ -313,7 +313,7 @@ Add a screenshot showing successful `terraform apply` completion.
 
 Add a screenshot showing the EC2 public IP and RDS endpoint returned by `terraform output`.
 
-Add your screenshot here.
+<img width="963" height="97" alt="Screenshot 2026-12-06 125255" src="https://github.com/user-attachments/assets/4dcf6a65-9b5a-4412-8e5c-ef8e501669a2" />
 
 ---
 
