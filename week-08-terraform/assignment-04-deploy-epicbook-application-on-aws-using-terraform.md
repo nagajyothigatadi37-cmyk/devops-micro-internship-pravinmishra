@@ -109,7 +109,9 @@ The network module must include:
 
 Add a screenshot of VS Code showing the VPC, public subnet, and two private database subnet configurations.
 
-Add your screenshot here.
+<img width="1918" height="377" alt="Screenshot 2026-12-06 120737" src="https://github.com/user-attachments/assets/b2bacd98-c2eb-4c88-9b14-304c36ddb6aa" />
+
+<img width="996" height="592" alt="Screenshot 2026-12-06 120759" src="https://github.com/user-attachments/assets/074b54eb-725c-4352-abf9-ebed29cd3b3e" />
 
 ---
 
@@ -117,7 +119,9 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the Internet Gateway, public route table, and route table association.
 
-Add your screenshot here.
+<img width="1025" height="301" alt="Screenshot 2026-12-06 120946" src="https://github.com/user-attachments/assets/6ac516a8-76d7-4619-9c6f-b61848bd28e7" />
+
+<img width="857" height="562" alt="Screenshot 2026-12-06 121011" src="https://github.com/user-attachments/assets/4516d8f1-b11a-4b68-9f4a-785c894001fd" />
 
 ---
 
@@ -125,7 +129,9 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the EC2 and RDS Security Groups, including MySQL access from the EC2 Security Group only.
 
-Add your screenshot here.
+<img width="1286" height="971" alt="Screenshot 2026-12-06 121102" src="https://github.com/user-attachments/assets/f6937ad1-3edd-4836-9e91-0eb2e52efaca" />
+
+<img width="1227" height="792" alt="Screenshot 2026-12-06 121113" src="https://github.com/user-attachments/assets/0b1b3d27-688a-4448-8c3b-fa90f4705cd4" />
 
 ---
 
