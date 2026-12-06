@@ -249,7 +249,7 @@ Use the root Terraform configuration to call the Network, EC2, and RDS modules a
 
 Add a screenshot of VS Code showing the root `main.tf` with the Network, EC2, and RDS module blocks.
 
-Add your screenshot here.
+<img width="1247" height="1013" alt="Screenshot 2026-12-06 123538" src="https://github.com/user-attachments/assets/15554ffd-0c0c-4f4d-b576-a2ff4eb74019" />
 
 ---
 
@@ -257,7 +257,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing values passed from the Network module to the EC2 and RDS modules.
 
-Add your screenshot here.
+<img width="1918" height="1017" alt="Screenshot 2026-12-06 124137" src="https://github.com/user-attachments/assets/1b7028b6-8f8e-4751-9c88-b372f9a2fb15" />
 
 ---
 
@@ -265,7 +265,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the root EC2 public IP and RDS endpoint outputs.
 
-Add your screenshot here.
+<img width="1558" height="737" alt="Screenshot 2026-12-06 123808" src="https://github.com/user-attachments/assets/2b38ed86-e932-4192-8a5c-65ac8b49e062" />
 
 ---
 
