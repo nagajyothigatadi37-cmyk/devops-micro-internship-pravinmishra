@@ -297,7 +297,7 @@ Add a screenshot of the terminal showing successful `terraform validate` output.
 
 Add a screenshot showing the Terraform plan summary and proposed resources.
 
-<img width="980" height="93" alt="Screenshot 2026-12-06 125222" src="https://github.com/user-attachments/assets/80b62cac-2dc9-4581-91d8-ba63fa9f24df" />
+<img width="1146" height="391" alt="Screenshot 2026-12-05 111426" src="https://github.com/user-attachments/assets/c1e4e332-b936-445a-bd53-e219a0490c02" />
 
 ---
 
