@@ -281,8 +281,7 @@ Initialize the modular Terraform project, validate the configuration, review the
 
 Add a screenshot of the terminal showing successful `terraform init` output.
 
-
-
+<img width="763" height="215" alt="Screenshot 2026-12-06 124559" src="https://github.com/user-attachments/assets/6040ec2f-e990-4900-9fa3-9d6a286c942e" />
 
 ---
 
@@ -290,7 +289,7 @@ Add a screenshot of the terminal showing successful `terraform init` output.
 
 Add a screenshot of the terminal showing successful `terraform validate` output.
 
-Add your screenshot here.
+<img width="763" height="55" alt="Screenshot 2026-12-06 124606" src="https://github.com/user-attachments/assets/44e492b2-3c93-4f9d-8684-ad9c2d282f82" />
 
 ---
 
@@ -298,7 +297,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Terraform plan summary and proposed resources.
 
-Add your screenshot here.
+<img width="1146" height="391" alt="Screenshot 2026-12-05 111426" src="https://github.com/user-attachments/assets/f069fa35-920c-46f1-a455-e21afb4fa32b" />
 
 ---
 
@@ -306,7 +305,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful `terraform apply` completion.
 
-Add your screenshot here.
+<img width="1122" height="342" alt="Screenshot 2026-12-05 111446" src="https://github.com/user-attachments/assets/60db50d3-6cd8-4b9e-a437-1e9dd22e6ba7" />
 
 ---
 
