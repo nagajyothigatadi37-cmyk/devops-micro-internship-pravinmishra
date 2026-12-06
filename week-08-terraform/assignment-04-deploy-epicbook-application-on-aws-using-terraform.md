@@ -475,11 +475,11 @@ Write the post in your own words and include at least one deployment screenshot 
 
 Add a screenshot of the published LinkedIn post showing the post and at least one deployment image or other proof.
 
-Add your screenshot here.
+<img width="1896" height="962" alt="Screenshot 2026-12-06 181555" src="https://github.com/user-attachments/assets/08d19f6f-b228-43bf-949d-3d33a4375ee0" />
 
 ## LinkedIn Post URL
 
-**LinkedIn Post URL:** Add your LinkedIn post URL here
+**LinkedIn Post URL:** https://lnkd.in/p/dQ4u6P7q
 
 ---
 
