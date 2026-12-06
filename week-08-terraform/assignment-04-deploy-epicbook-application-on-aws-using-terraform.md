@@ -213,7 +213,7 @@ The RDS module must include:
 
 Add a screenshot of VS Code showing the DB subnet group and RDS MySQL configuration.
 
-Add your screenshot here.
+<img width="1245" height="838" alt="Screenshot 2026-12-06 122755" src="https://github.com/user-attachments/assets/548368a2-efa6-46ce-9568-f77e0946f7a3" />
 
 ---
 
