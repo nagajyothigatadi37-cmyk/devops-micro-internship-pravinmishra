@@ -36,7 +36,7 @@ Prepare the Book Review App project and configure the provided Claude Code Agent
 
 Add a screenshot of the project `CLAUDE.md` showing the three-tier architecture, security boundaries, Terraform requirements, and human-approval rules.
 
-Add your screenshot here.
+<img width="1416" height="1010" alt="Screenshot 2026-12-06 182544" src="https://github.com/user-attachments/assets/9b82fa83-4c3c-4ef6-9c8d-4c92f8d6dc73" />
 
 ---
 
@@ -44,7 +44,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Terraform Engineer subagent configuration.
 
-Add your screenshot here.
+<img width="1517" height="981" alt="Screenshot 2026-12-06 182737" src="https://github.com/user-attachments/assets/e386d67f-036e-4fe5-b452-0d9975abbab9" />
 
 ---
 
@@ -52,7 +52,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Architecture and Security Reviewer subagent configuration.
 
-Add your screenshot here.
+<img width="1492" height="985" alt="Screenshot 2026-12-06 182909" src="https://github.com/user-attachments/assets/4cda6883-3763-43ad-ab17-eb0c93f05310" />
 
 ---
 
@@ -60,7 +60,7 @@ Add your screenshot here.
 
 Add a screenshot showing Terraform MCP connected and available.
 
-Add your screenshot here.
+<img width="1330" height="940" alt="Screenshot 2026-12-06 183039" src="https://github.com/user-attachments/assets/bce318e6-fccd-4f53-bbae-d85950ff452e" />
 
 ---
 
@@ -68,7 +68,7 @@ Add your screenshot here.
 
 Add a screenshot showing the configured Claude Code validation hooks.
 
-Add your screenshot here.
+<img width="1446" height="1012" alt="Screenshot 2026-12-06 183202" src="https://github.com/user-attachments/assets/f3f519f5-cff8-42da-ac75-e9a5cf71d5e5" />
 
 ---
 
@@ -95,7 +95,9 @@ The diagram must show:
 
 ## Architecture Diagram
 
-Add the completed architecture diagram here.
+<img width="1918" height="1013" alt="Screenshot 2026-12-06 184153" src="https://github.com/user-attachments/assets/75e0f2f6-6226-49ed-93b1-4b8ea9262172" />
+
+<img width="1277" height="707" alt="Screenshot 2026-12-06 183758" src="https://github.com/user-attachments/assets/30066304-6004-47a9-85c6-139e1ddad4e1" />
 
 ---
 
@@ -111,7 +113,7 @@ Create the modular Terraform project and implement the network and security laye
 
 Add a screenshot showing the modular Terraform project structure.
 
-Add your screenshot here.
+<img width="1918" height="1015" alt="Screenshot 2026-12-06 184409" src="https://github.com/user-attachments/assets/cbd5f819-3bcf-40d8-baa8-a217c1f05ce7" />
 
 ---
 
@@ -119,7 +121,9 @@ Add your screenshot here.
 
 Add a screenshot showing the six-subnet architecture across two availability locations.
 
-Add your screenshot here.
+<img width="952" height="642" alt="Screenshot 2026-12-06 184526" src="https://github.com/user-attachments/assets/b20b23e3-a3e3-478d-8587-66b545f0273c" />
+
+<img width="1283" height="832" alt="Screenshot 2026-12-06 184635" src="https://github.com/user-attachments/assets/65119d6c-601b-4142-a97d-a62460483cbc" />
 
 ---
 
@@ -127,7 +131,7 @@ Add your screenshot here.
 
 Add a screenshot showing the public and private tier separation, including routing and security boundaries.
 
-Add your screenshot here.
+<img width="977" height="652" alt="Screenshot 2026-12-06 185033" src="https://github.com/user-attachments/assets/99576d21-b31d-40b5-889e-4cb33950725a" />
 
 ---
 
@@ -143,7 +147,7 @@ Deploy the public and internal load balancers and the Web and Application comput
 
 Add a screenshot showing the Web and Application compute resources in their required subnets.
 
-Add your screenshot here.
+<img width="963" height="647" alt="Screenshot 2026-12-06 185337" src="https://github.com/user-attachments/assets/64f9a24f-0f2a-40e1-806b-b1ec053d7878" />
 
 ---
 
@@ -151,7 +155,7 @@ Add your screenshot here.
 
 Add a screenshot showing the internet-facing public load balancer.
 
-Add your screenshot here.
+<img width="946" height="647" alt="Screenshot 2026-12-06 185449" src="https://github.com/user-attachments/assets/16f51bf1-beeb-4d72-9ff4-f020257ef6f2" />
 
 ---
 
@@ -159,7 +163,7 @@ Add your screenshot here.
 
 Add a screenshot showing the private internal load balancer.
 
-Add your screenshot here.
+<img width="966" height="647" alt="Screenshot 2026-12-06 185559" src="https://github.com/user-attachments/assets/9cb83ac5-8f77-4f4a-a30d-64a0dbde021d" />
 
 ---
 
@@ -167,7 +171,7 @@ Add your screenshot here.
 
 Add a screenshot showing healthy target groups or backend pools.
 
-Add your screenshot here.
+<img width="987" height="461" alt="Screenshot 2026-12-06 185831" src="https://github.com/user-attachments/assets/6021cf31-6627-4ce7-a418-2045abdc1afd" />
 
 ---
 
@@ -183,7 +187,7 @@ Deploy a private, highly available managed MySQL database with a read replica an
 
 Add a screenshot showing the managed MySQL database deployment.
 
-Add your screenshot here.
+<img width="957" height="582" alt="Screenshot 2026-12-06 190032" src="https://github.com/user-attachments/assets/3fe5ec2b-a393-4381-998f-01008f520b5d" />
 
 ---
 
@@ -191,7 +195,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Multi-AZ or high-availability configuration.
 
-Add your screenshot here.
+<img width="966" height="605" alt="Screenshot 2026-12-06 190230" src="https://github.com/user-attachments/assets/bdf2cfb8-934d-4b68-a212-62004cf8c8da" />
 
 ---
 
@@ -199,7 +203,7 @@ Add your screenshot here.
 
 Add a screenshot showing the read replica configuration.
 
-Add your screenshot here.
+<img width="922" height="562" alt="Screenshot 2026-12-06 190323" src="https://github.com/user-attachments/assets/a987c30b-6ca6-48a7-8936-3a81e28bd29d" />
 
 ---
 
@@ -207,7 +211,7 @@ Add your screenshot here.
 
 Add a screenshot showing that the database is private and accepts MySQL traffic only from the Application Tier.
 
-Add your screenshot here.
+<img width="920" height="527" alt="Screenshot 2026-12-06 190417" src="https://github.com/user-attachments/assets/dc3d5a06-94da-4d6e-baff-76024e245f73" />
 
 ---
 
@@ -223,7 +227,7 @@ Validate the Terraform configuration, review the execution plan using both Agent
 
 Add a screenshot showing successful `terraform validate` output.
 
-Add your screenshot here.
+<img width="980" height="93" alt="Screenshot 2026-12-06 125222" src="https://github.com/user-attachments/assets/7cfc9f16-5598-4220-9375-bedb824987ef" />
 
 ---
 
@@ -231,7 +235,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Terraform plan output.
 
-Add your screenshot here.
+<img width="966" height="166" alt="Screenshot 2026-12-06 125233" src="https://github.com/user-attachments/assets/74a9f97a-2c59-47ee-ada9-d77b35bbc6b7" />
 
 ---
 
@@ -239,7 +243,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful `terraform apply` completion.
 
-Add your screenshot here.
+<img width="975" height="240" alt="Screenshot 2026-12-06 125243" src="https://github.com/user-attachments/assets/217c128c-911e-4785-b8f3-57b1c52e7a5c" />
 
 ---
 
@@ -255,7 +259,7 @@ Deploy and configure the Book Review App across the Web, Application, and Databa
 
 Add a screenshot showing the Book Review App homepage through the public endpoint.
 
-Add your screenshot here.
+<img width="972" height="577" alt="Screenshot 2026-12-06 190633" src="https://github.com/user-attachments/assets/ddeae3a8-c96c-4769-811e-cc3c3ed587be" />
 
 ---
 
@@ -263,7 +267,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful login or authentication.
 
-Add your screenshot here.
+<img width="906" height="482" alt="Screenshot 2026-12-06 190712" src="https://github.com/user-attachments/assets/08c2e705-a118-46cf-9f0f-29bf0dc611be" />
 
 ---
 
@@ -271,7 +275,7 @@ Add your screenshot here.
 
 Add a screenshot showing the book listing or book details.
 
-Add your screenshot here.
+<img width="1115" height="640" alt="Screenshot 2026-12-06 190802" src="https://github.com/user-attachments/assets/27195d10-ff11-4d8f-b4d8-7a55addb96e5" />
 
 ---
 
@@ -279,7 +283,7 @@ Add your screenshot here.
 
 Add a screenshot showing the review functionality working successfully.
 
-Add your screenshot here.
+<img width="877" height="508" alt="Screenshot 2026-12-06 190854" src="https://github.com/user-attachments/assets/aa9853af-871b-4ca9-9b02-500e4f860906" />
 
 ---
 
@@ -287,7 +291,7 @@ Add your screenshot here.
 
 Add a screenshot showing that the backend or API is working successfully.
 
-Add your screenshot here.
+<img width="1027" height="552" alt="Screenshot 2026-12-06 190937" src="https://github.com/user-attachments/assets/cda21e20-7c23-4971-a66d-27f9cedf2ceb" />
 
 ---
 
@@ -295,11 +299,12 @@ Add your screenshot here.
 
 Add a screenshot showing successful database reads and writes.
 
-Add your screenshot here.
+<img width="936" height="525" alt="Screenshot 2026-12-06 191004" src="https://github.com/user-attachments/assets/b81327c5-80bf-443c-bb35-5049000b8c82" />
+
 
 ## Public Application URL
 
-**Public Application URL / DNS:** Add the working public application URL or load-balancer DNS here
+**Public Application URL / DNS:** http://54.252.208.227 
 
 ---
 
@@ -317,7 +322,7 @@ You do not need to submit your complete Claude Code conversation history. Includ
 
 Add a screenshot showing one useful example of AI-assisted Terraform generation or improvement.
 
-Add your screenshot here.
+<img width="928" height="490" alt="Screenshot 2026-12-06 191149" src="https://github.com/user-attachments/assets/d40394e7-dd40-4e9b-b66e-2878f9668916" />
 
 ---
 
@@ -325,7 +330,7 @@ Add your screenshot here.
 
 Add a screenshot showing one structured architecture or security review result.
 
-Add your screenshot here.
+<img width="1032" height="568" alt="Screenshot 2026-12-06 191220" src="https://github.com/user-attachments/assets/4e17ab61-cbb7-40b8-9e04-29c201f230ce" />
 
 ---
 
@@ -333,7 +338,7 @@ Add your screenshot here.
 
 Add a screenshot showing one AI-assisted troubleshooting interaction based on collected evidence.
 
-Add your screenshot here.
+<img width="926" height="417" alt="Screenshot 2026-12-06 191311" src="https://github.com/user-attachments/assets/ea912fbf-18ff-472e-9b31-03c17393b85b" />
 
 ---
 
@@ -360,6 +365,8 @@ Confirm that the final review covers:
 
 Use Screenshot 27 as the focused evidence for the structured architecture or security review.
 
+<img width="1267" height="722" alt="Screenshot 2026-12-06 191515" src="https://github.com/user-attachments/assets/d9818ed5-9854-497c-b1e8-aef3e43dd758" />
+
 ---
 
 # Task 9 — Answer the Reflection Questions
@@ -372,67 +379,77 @@ Reflect on the architecture, Terraform implementation, and Agentic AI workflow. 
 
 ### 1. Why did you separate the Web, Application, and Database tiers?
 
-Write your answer here.
+The three tiers are separated to improve security, scalability, and maintainability. The Web Tier handles incoming user requests, the Application Tier processes business logic, and the Database Tier stores application data. This separation ensures that each tier performs its own responsibility independently and makes the architecture easier to manage and scale.
 
 ### 2. Why is the Application Tier private?
 
-Write your answer here.
+The Application Tier is placed in private subnets to prevent direct access from the internet. It receives requests only from the Web Tier through controlled security group rules. This reduces the attack surface and protects application code and services from unauthorized access.
 
 ### 3. Why is MySQL private?
 
-Write your answer here.
+MySQL is placed in private subnets because databases contain sensitive application information. Keeping it private prevents direct public internet access. Only authorized application servers can connect to the database through restricted security group rules, improving data security.
 
 ### 4. Why are multiple Availability Zones used?
 
-Write your answer here.
+Multiple Availability Zones are used to achieve high availability and fault tolerance. If one Availability Zone experiences a failure, resources in another Availability Zone can continue serving users. This reduces downtime and improves application reliability.
 
 ### 5. What is the difference between Multi-AZ/high availability and a read replica?
 
-Write your answer here.
+Multi-AZ / High Availability:
+- Maintains a standby database in another Availability Zone.
+- Provides automatic failover if the primary database becomes unavailable.
+- Mainly improves availability and disaster recovery.
+- The standby database is not normally used for read traffic.
+Read Replica:
+- Creates a copy of the primary database for read operations.
+- Helps distribute read traffic and improve database performance.
+- Can be used to scale read-heavy applications.
+- Does not provide the same automatic failover functionality as a Multi-AZ standby by default.
+Conclusion: Multi-AZ is mainly used for high availability, while Read Replicas are mainly used to improve read performance and scalability.
 
 ## Terraform
 
 ### 6. How did you divide your Terraform into modules?
 
-Write your answer here.
+I divided the Terraform configuration into separate reusable modules based on infrastructure responsibilities. The modules included the VPC module for networking, Web Tier module for public-facing resources, Application Tier module for private application servers, and Database module for the private MySQL RDS instance. This modular structure makes the code organized, reusable, and easier to maintain.
 
 ### 7. How do the modules communicate through variables and outputs?
 
-Write your answer here.
+Terraform modules communicate using input variables and outputs. Variables pass required information such as VPC IDs, subnet IDs, security group IDs, and configuration values into modules. Outputs return important resource details from one module to another. This allows modules to work together without duplicating resource configurations.
 
 ### 8. What did you specifically check in `terraform plan`?
 
-Write your answer here.
+I checked the terraform plan output to verify which AWS resources would be created, modified, or destroyed. I also checked the VPC, public and private subnets, security groups, EC2 instances, and RDS configuration. I verified that the database was private, resources were deployed across multiple Availability Zones, and no unexpected changes or resource deletions were planned before applying.
 
 ## Agentic AI
 
 ### 9. What was the purpose of `CLAUDE.md`?
 
-Write your answer here.
+CLAUDE.md provided project-specific instructions and guidelines to Claude Code. It explained the project architecture, Terraform module structure, naming conventions, AWS requirements, security rules, and deployment workflow. It helped the AI understand the project context and generate consistent Terraform configurations while following the required guidelines.
 
 ### 10. What work did the Terraform Engineer subagent perform?
 
-Write your answer here.
+The Terraform Engineer subagent helped design and organize the Terraform infrastructure into reusable modules. It assisted in creating Terraform resources, defining input variables and outputs, configuring networking, EC2 instances, security groups, and the private MySQL RDS database. It also helped review the Terraform configuration and identify potential issues before deployment.
 
 ### 11. What did the Architecture and Security Reviewer identify?
 
-Write your answer here.
+The Architecture and Security Reviewer examined the Terraform configuration to identify security risks and architectural issues. It checked whether the Web, Application, and Database tiers were properly separated, whether private resources were protected from public internet access, whether security group rules were restrictive, and whether resources were distributed across multiple Availability Zones. It also suggested improvements to follow AWS security best practices.
 
 ### 12. Why did you use Terraform MCP instead of relying only on Claude's existing Terraform knowledge?
 
-Write your answer here.
+I used Terraform MCP to provide Claude with more accurate, structured, and up-to-date Terraform information. It helped validate Terraform configurations, understand resource arguments, identify deprecated or incorrect attributes, and follow official Terraform documentation. This reduced the chances of configuration errors compared with relying only on the AI model's existing knowledge.
 
 ### 13. What was the purpose of your validation hooks?
 
-Write your answer here.
+Validation hooks were used to automatically check Terraform files before execution. They helped identify formatting problems, syntax errors, and configuration issues early. They also encouraged consistent coding practices and prevented invalid configurations from progressing to deployment.
 
 ### 14. Describe one real issue Claude helped you troubleshoot.
 
-Write your answer here.
+One issue I faced was an incorrect reference to a subnet ID between Terraform modules. Claude helped me trace the issue by checking the module variables and outputs. I corrected the output reference and passed the correct subnet ID to the dependent module. After making the correction, I ran terraform validate and terraform plan again to confirm that the configuration was working correctly.
 
 ### 15. Describe one recommendation you reviewed, modified, or rejected instead of accepting blindly.
 
-Write your answer here.
+Claude recommended allowing broader inbound access to simplify connectivity between infrastructure components. Instead of accepting it blindly, I reviewed the security requirements and modified the security group rules to allow traffic only from the required source security groups and ports. This followed the principle of least privilege and improved the security of the infrastructure.
 
 ---
 
