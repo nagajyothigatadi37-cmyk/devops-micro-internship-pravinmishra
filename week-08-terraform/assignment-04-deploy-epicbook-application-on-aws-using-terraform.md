@@ -139,7 +139,7 @@ Add a screenshot of VS Code showing the EC2 and RDS Security Groups, including M
 
 Add a screenshot of VS Code showing the network module outputs.
 
-Add your screenshot here.
+<img width="1408" height="775" alt="Screenshot 2026-12-06 121415" src="https://github.com/user-attachments/assets/7ab4d1d3-ebf4-4ef7-b56d-af24ff7fd567" />
 
 ---
 
