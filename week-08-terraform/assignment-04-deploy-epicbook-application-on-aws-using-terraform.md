@@ -80,7 +80,7 @@ terraform-aws-epicbook/
 
 Add a screenshot of the VS Code Explorer showing the complete root project and the `network`, `ec2`, and `rds` module directory structure.
 
-Add your screenshot here.
+<img width="1581" height="1018" alt="Screenshot 2026-12-06 115007" src="https://github.com/user-attachments/assets/90bbcdf4-294e-4f90-a144-323f9daaf4b0" />
 
 ---
 
