@@ -24,7 +24,7 @@ Prepare your local environment by installing Terraform, AWS CLI, and the HashiCo
 
 Add a screenshot of the terminal showing successful `terraform version` output.
 
-Add your screenshot here.
+<img width="1167" height="146" alt="Screenshot 2026-12-05 095507" src="https://github.com/user-attachments/assets/648276fd-bb23-4b1d-9f2a-9481ea737af2" />
 
 ---
 
@@ -40,7 +40,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the HashiCorp Terraform extension installed and enabled.
 
-Add your screenshot here.
+<img width="1918" height="1013" alt="Screenshot 2026-12-05 100840" src="https://github.com/user-attachments/assets/d8b93019-2f7b-4eb4-821e-3d5d1e4d903e" />
 
 ---
 
