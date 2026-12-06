@@ -91,8 +91,8 @@ This is not a course. It is an internship-style program — real deployments, re
 -- Week 07 → Azure Cloud --
 -- [![Week 07 – Azure](./badges/week-07.svg)](./week-07-azure-cloud/) --
 
-<!-- Week 08 → Terraform -->
-<!-- [![Week 08 – Terraform](./badges/week-08.svg)](./week-08-terraform/) -->
+-- Week 08 → Terraform --
+-- [![Week 08 – Terraform](./badges/week-08.svg)](./week-08-terraform/) --
 
 <!-- Week 09 → Ansible -->
 <!-- [![Week 09 – Ansible](./badges/week-09.svg)](./week-09-ansible/) -->
@@ -138,7 +138,7 @@ This is not a course. It is an internship-style program — real deployments, re
 | 05 | DevOps Lifecycle & Agile | ✅completed | ✅solved | https://www.linkedin.com/posts/nagajyothi-gatadi-9a55aa411_dmibypravinmishra-agenticai-devops-share-7518682844286570496-Oem1/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGjqvw0B1Vc0ket2W9SV6G45BaPgrg4foR0 | https://medium.com/@nagajyothigatadi37/from-jira-to-ai-assisted-devops-week-05-48bb19e5db3a?sharedUserId=nagajyothigatadi37 |
 | 06 | AWS Cloud |✅completed |  ✅solved | https://www.linkedin.com/posts/nagajyothi-gatadi-9a55aa411_dmibypravinmishra-devops-aws-share-7533787899805503488-TMmR/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGjqvw0B1Vc0ket2W9SV6G45BaPgrg4foR0 |https://medium.com/@nagajyothigatadi37/week-06-from-aws-fundamentals-to-ai-assisted-devops-my-dmi-cohort-3-journey-bb28e49d7a39?sharedUserId=nagajyothigatadi37 |
 | 07 | Azure Cloud | ✅completed | ✅solved | https://www.linkedin.com/posts/nagajyothi-gatadi-9a55aa411_dmibypravinmishra-azure-devops-share-7533891960789565442-HNh7/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGjqvw0B1Vc0ket2W9SV6G45BaPgrg4foR0 | https://medium.com/@nagajyothigatadi37/week-07-my-azure-cloud-devops-learning-journey-dmi-cohort-3-4edcf38d907e?sharedUserId=nagajyothigatadi37 |
-| 08 | Terraform | ⬜ Not Started | ⏳ Pending | https://lnkd.in/p/dn9VTACW | — |
+| 08 | Terraform | ✅completed | ✅solved | https://www.linkedin.com/posts/nagajyothi-gatadi-9a55aa411_dmibypravinmishra-terraform-agenticai-share-7535354473267978240-mCW1/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGjqvw0B1Vc0ket2W9SV6G45BaPgrg4foR0 | — |
 | 09 | Ansible | ⬜ Not Started | ⏳ Pending | — | — |
 | 10 | Azure DevOps (CI/CD) | ⬜ Not Started | ⏳ Pending | — | — |
 | 11 | Docker | ⬜ Not Started | ⏳ Pending | — | — |
