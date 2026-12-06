@@ -508,11 +508,12 @@ Suggested tags:
 
 ### LinkedIn Post URL
 
-Add your LinkedIn post URL here.
+https://lnkd.in/p/dD_uneix
 
 ### Published LinkedIn Post Screenshot — Mandatory
 
-Add a screenshot of the published LinkedIn post here.
+![Uploading Screenshot 2026-12-06 201253.png…]()
+
 
 ---
 
