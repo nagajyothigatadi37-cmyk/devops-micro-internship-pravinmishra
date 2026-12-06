@@ -7,10 +7,13 @@ Part of the DevOps Micro Internship (DMI) Cohort 3 with Agentic AI
 ## Student Details
 
 **Full Name:** Gatadi Nagajyothi
+
 **Cloud Platform:** AWS 
+
 **GitHub Repository URL:** https://github.com/nagajyothigatadi37-cmyk/devops-micro-internship-pravinmishra
 
                            https://github.com/pravinmishraaws/theepicbook
+                           
 **Public Application URL / Load-Balancer DNS:**  http://54.252.208.227 
 
 ---
