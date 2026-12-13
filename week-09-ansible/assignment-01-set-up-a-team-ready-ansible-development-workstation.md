@@ -24,7 +24,7 @@ Create the assignment workspace, initialize a Git repository, prepare the requir
 
 #### Screenshot 1 — Terminal showing the `ansible-onboarding` path, `ls -la` output, and `git status` confirming the Git repository is on the `main` branch
 
-Add your screenshot here.
+<img width="807" height="707" alt="Screenshot 2026-12-13 201033" src="https://github.com/user-attachments/assets/a22900fd-c01f-4470-a032-b4e808411ae4" />
 
 ---
 
