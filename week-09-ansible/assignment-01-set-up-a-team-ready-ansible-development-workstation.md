@@ -38,7 +38,17 @@ Create an isolated Python virtual environment and install Ansible and the requir
 
 #### Screenshot 2 — Terminal showing the active `(.venv)` environment, `which ansible`, `ansible --version`, `ansible-lint --version`, `yamllint --version`, and `pre-commit --version`
 
-Add your screenshot here.
+<img width="927" height="56" alt="Screenshot 2026-12-20 183840" src="https://github.com/user-attachments/assets/8c7393a6-ba78-40e2-b287-219c2475b03f" />
+
+<img width="823" height="46" alt="Screenshot 2026-12-20 183905" src="https://github.com/user-attachments/assets/23f13ef4-1b0c-4719-8323-1b8ab8a77eab" />
+
+<img width="1667" height="292" alt="Screenshot 2026-12-20 183933" src="https://github.com/user-attachments/assets/f0713e59-d5ac-475e-8bfb-bdfb68c27c86" />
+
+<img width="963" height="53" alt="Screenshot 2026-12-20 183952" src="https://github.com/user-attachments/assets/a6fa051f-39a8-4f91-a073-aa1d4e921e97" />
+
+<img width="853" height="50" alt="Screenshot 2026-12-20 184005" src="https://github.com/user-attachments/assets/9de67d1a-2cff-4d7e-85e4-3a70fa37cd1a" />
+
+<img width="907" height="47" alt="Screenshot 2026-12-20 184012" src="https://github.com/user-attachments/assets/d2cf1f17-576a-4146-a027-9c6be43fea91" />
 
 ---
 
