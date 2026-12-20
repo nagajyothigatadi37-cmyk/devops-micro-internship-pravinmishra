@@ -62,13 +62,13 @@ Configure Visual Studio Code to use the project’s Python virtual environment a
 
 #### Screenshot 3 — VS Code Extensions panel showing the Ansible, YAML, and Python extensions installed
 
-Add your screenshot here.
+<img width="1797" height="1010" alt="Screenshot 2026-12-20 185521" src="https://github.com/user-attachments/assets/7d864547-5443-4e82-a474-0ea708cc2d8b" />
 
 ---
 
 #### Screenshot 4 — VS Code showing `.vscode/settings.json` and `.editorconfig` open side by side, with the required settings clearly visible
 
-Add your screenshot here.
+<img width="1780" height="755" alt="Screenshot 2026-12-20 185601" src="https://github.com/user-attachments/assets/bee680e4-8b40-4b3c-a9f5-d1cff9dd3d59" />
 
 ---
 
