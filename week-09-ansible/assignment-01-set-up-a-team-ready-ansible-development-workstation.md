@@ -116,7 +116,7 @@ Configure your Git identity and install pre-commit hooks that validate YAML and 
 
 #### Screenshot 8 — Terminal showing your Git full name, Git email, default branch, successful `pre-commit install` output, and `.git/hooks/pre-commit`
 
-Add your screenshot here.
+<img width="801" height="538" alt="Screenshot 2026-12-21 205156" src="https://github.com/user-attachments/assets/69034122-b913-4818-bf4a-7281c5095b2f" />
 
 ---
 
