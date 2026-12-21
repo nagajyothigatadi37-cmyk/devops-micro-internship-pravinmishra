@@ -82,13 +82,13 @@ Create a reusable `ansible.cfg` file containing the default settings that will b
 
 #### Screenshot 5 — `ansible.cfg` open in VS Code or another editor, showing the complete configuration
 
-Add your screenshot here.
+<img width="1797" height="997" alt="Screenshot 2026-12-21 203244" src="https://github.com/user-attachments/assets/3b335543-50e4-4ee6-be79-8551eb73a7e9" />
 
 ---
 
 #### Screenshot 6 — Terminal showing `ansible --version` with the `ansible.cfg` path and the output of `ansible-config dump --only-changed`
 
-Add your screenshot here.
+<img width="1712" height="866" alt="Screenshot 2026-12-21 203221" src="https://github.com/user-attachments/assets/c91572f8-21f8-4c3d-a5e9-a05fa2ade2d8" />
 
 ---
 
