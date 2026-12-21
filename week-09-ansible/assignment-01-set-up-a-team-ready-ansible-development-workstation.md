@@ -130,13 +130,15 @@ Verify that Ansible, the linting tools, Git hooks, SSH agent, and Git ignore rul
 
 #### Screenshot 9 — Terminal showing `pre-commit run --all-files` completing successfully
 
-Add your screenshot here.
+<img width="1131" height="270" alt="Screenshot 2026-12-21 205741" src="https://github.com/user-attachments/assets/2dc23ef9-5ee5-4c68-8408-06d7c5852167" />
 
 ---
 
 #### Screenshot 10 — Terminal showing `ansible --version` with the project configuration path and `ssh-add -l` with the ED25519 key loaded
 
-Add your screenshot here.
+<img width="1595" height="363" alt="Screenshot 2026-12-21 210736" src="https://github.com/user-attachments/assets/f71ea84c-4a7d-4aae-b831-759fde0d079f" />
+
+<img width="1181" height="537" alt="Screenshot 2026-12-21 204736" src="https://github.com/user-attachments/assets/538b3630-b6b8-47ef-855c-aace0adf7da3" />
 
 ---
 
@@ -150,13 +152,13 @@ Document the completed Ansible workstation setup and create a reusable checklist
 
 #### Screenshot 11 — Terminal showing the final `ansible-onboarding` project structure
 
-Add your screenshot here.
+<img width="1581" height="473" alt="Screenshot 2026-12-21 211726" src="https://github.com/user-attachments/assets/3482bfba-97dc-41c1-a439-1131ffa2b078" />
 
 ---
 
 #### Screenshot 12 — VS Code Markdown preview showing your full name, project summary, and part of the “New Machine? Do This” checklist
 
-Add your screenshot here.
+<img width="1787" height="982" alt="Screenshot 2026-12-21 211808" src="https://github.com/user-attachments/assets/19646581-3ef5-4d50-99d1-03b5bc2d3287" />
 
 ---
 
@@ -166,25 +168,25 @@ Answer the following in your own words:
 
 **1. What is one feature that makes your workstation setup team-friendly?**
 
-Add your answer here.
+Using shared configuration files such as ansible.cfg, requirements.txt, and .pre-commit-config.yaml helps every team member maintain a consistent environment and follow the same standards.
 
 ---
 
 **2. What is one pitfall you avoided while completing the setup?**
 
-Add your answer here.
+I avoided accidentally committing SSH private keys and .venv/ to GitHub by configuring .gitignore and checking Git staging before committing.
 
 ---
 
 **3. Why should Ansible be installed inside a Python virtual environment?**
 
-Add your answer here.
+A Python virtual environment isolates Ansible and its dependencies from system-wide Python packages. It prevents dependency conflicts and makes the project easier to maintain and reproduce.
 
 ---
 
 **4. Why must SSH private keys and `.venv/` remain outside version control?**
 
-Add your answer here.
+SSH private keys must remain private to prevent unauthorized access to servers. The .venv/ directory contains machine-specific dependencies and unnecessary files, so excluding it keeps the repository secure, lightweight, and portable.
 
 ---
 
@@ -192,15 +194,15 @@ Add your answer here.
 
 Confirm that the following files are included in your assignment workspace:
 
-- [ ] `README.md`
-- [ ] `requirements.txt`
-- [ ] `.gitignore`
-- [ ] `.editorconfig`
-- [ ] `.vscode/settings.json`
-- [ ] `ansible.cfg`
-- [ ] `.pre-commit-config.yaml`
-- [ ] `inventories/`
-- [ ] `roles/`
+- [✅] `README.md`
+- [✅] `requirements.txt`
+- [✅] `.gitignore`
+- [✅] `.editorconfig`
+- [✅] `.vscode/settings.json`
+- [✅] `ansible.cfg`
+- [✅] `.pre-commit-config.yaml`
+- [✅] `inventories/`
+- [✅] `roles/`
 
 ---
 
@@ -218,35 +220,35 @@ Confirm that the following files are included in your assignment workspace:
 
 # Completion Checklist
 
-- [ ] Task 1: `ansible-onboarding` workspace created
-- [ ] Task 1: Git initialized on the `main` branch
-- [ ] Task 1: `.gitignore` created
-- [ ] Task 2: Python virtual environment created
-- [ ] Task 2: Virtual environment activated
-- [ ] Task 2: Ansible installed inside `.venv`
-- [ ] Task 2: `ansible-lint`, `yamllint`, and `pre-commit` installed
-- [ ] Task 2: `requirements.txt` created
-- [ ] Task 3: Required VS Code extensions installed
-- [ ] Task 3: VS Code uses the Python interpreter from `.venv`
-- [ ] Task 3: `.vscode/settings.json` created
-- [ ] Task 3: `.editorconfig` created
-- [ ] Task 4: `ansible.cfg` created
-- [ ] Task 4: Ansible loads `ansible.cfg` from the project directory
-- [ ] Task 5: ED25519 SSH key exists
-- [ ] Task 5: SSH private key has not been exposed
-- [ ] Task 5: SSH key loaded into the SSH agent
-- [ ] Task 5: `~/.ssh/config` contains the required settings
-- [ ] Task 5: `~/.ssh/known_hosts` exists
-- [ ] Task 6: Git identity configured correctly
-- [ ] Task 6: Pre-commit hooks installed
-- [ ] Task 7: `pre-commit run --all-files` completes successfully
-- [ ] Task 8: `README.md` contains your full name and workstation details
-- [ ] Task 8: “New Machine? Do This” checklist contains 10–12 items
-- [ ] All 12 required screenshots are included
-- [ ] Assignment questions are answered
-- [ ] No sensitive information is exposed
-- [ ] Google Doc is accessible
-- [ ] Google Doc link tested in an incognito or private browser window
+- [✅] Task 1: `ansible-onboarding` workspace created
+- [✅] Task 1: Git initialized on the `main` branch
+- [✅] Task 1: `.gitignore` created
+- [✅] Task 2: Python virtual environment created
+- [✅] Task 2: Virtual environment activated
+- [✅] Task 2: Ansible installed inside `.venv`
+- [✅] Task 2: `ansible-lint`, `yamllint`, and `pre-commit` installed
+- [✅] Task 2: `requirements.txt` created
+- [✅] Task 3: Required VS Code extensions installed
+- [✅] Task 3: VS Code uses the Python interpreter from `.venv`
+- [✅] Task 3: `.vscode/settings.json` created
+- [✅] Task 3: `.editorconfig` created
+- [✅] Task 4: `ansible.cfg` created
+- [✅] Task 4: Ansible loads `ansible.cfg` from the project directory
+- [✅] Task 5: ED25519 SSH key exists
+- [✅] Task 5: SSH private key has not been exposed
+- [✅] Task 5: SSH key loaded into the SSH agent
+- [✅] Task 5: `~/.ssh/config` contains the required settings
+- [✅] Task 5: `~/.ssh/known_hosts` exists
+- [✅] Task 6: Git identity configured correctly
+- [✅] Task 6: Pre-commit hooks installed
+- [✅] Task 7: `pre-commit run --all-files` completes successfully
+- [✅] Task 8: `README.md` contains your full name and workstation details
+- [✅] Task 8: “New Machine? Do This” checklist contains 10–12 items
+- [✅] All 12 required screenshots are included
+- [✅] Assignment questions are answered
+- [✅] No sensitive information is exposed
+- [✅] Google Doc is accessible
+- [✅] Google Doc link tested in an incognito or private browser window
 
 ---
 
