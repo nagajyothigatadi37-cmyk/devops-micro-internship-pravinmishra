@@ -24,19 +24,27 @@ This project will use the Git repository and Ansible controller prepared in Assi
 
 #### Screenshot 1 — Terminal showing the complete `ansible-adhoc-lab` project structure
 
-Add your screenshot here.
+<img width="677" height="258" alt="Screenshot 2026-12-21 212721" src="https://github.com/user-attachments/assets/c94ab2d9-7580-44e4-b6a9-c701a969ecff" />
 
 ---
 
 #### Screenshot 2 — Terminal showing `git status --short` with the new project files and updated `.gitignore`
 
-Add your screenshot here.
+<img width="701" height="248" alt="Screenshot 2026-12-21 212733" src="https://github.com/user-attachments/assets/a23ac8be-c938-40ee-83d1-dc34aee995cd" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+Task Notes:
+- ✓ Activated the existing Python virtual environment.
+- ✓ Created the ansible-adhoc-lab project directory.
+- ✓ Created separate Terraform and Ansible directories.
+- ✓ Created all required Terraform files and Ansible inventory file.
+- ✓ Updated .gitignore with Terraform security rules.
+- ✓ Preserved the existing Git repository.
+- ✓ Verified the project structure and Git status.
+- ✓ Ensured Terraform state files and sensitive credentials are excluded from Git.
 
 ---
 
