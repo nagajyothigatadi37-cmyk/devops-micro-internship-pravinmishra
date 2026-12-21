@@ -102,7 +102,7 @@ Prepare SSH key authentication, load the key into the SSH agent, configure reusa
 
 #### Screenshot 7 — Terminal showing `ssh-add -l` with the ED25519 key loaded and the SSH configuration verification output
 
-Add your screenshot here.
+<img width="1181" height="537" alt="Screenshot 2026-12-21 204736" src="https://github.com/user-attachments/assets/248c10bc-17eb-4d8f-a784-5c02cc3f9bb6" />
 
 ---
 
