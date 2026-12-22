@@ -266,13 +266,15 @@ Learned to use privilege escalation (--become) for administrative operations.
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/dyajXxbk
 
 ---
 
 #### Screenshot — Published LinkedIn post
 
-Add your screenshot here.
+<img width="878" height="821" alt="image" src="https://github.com/user-attachments/assets/cac443ab-354d-4639-a616-60eb1a5d6a1c" />
+
+<img width="888" height="690" alt="Screenshot 2026-12-22 204152" src="https://github.com/user-attachments/assets/2066e818-6bf3-4401-a2bf-a939d3ec5b9d" />
 
 ---
 
