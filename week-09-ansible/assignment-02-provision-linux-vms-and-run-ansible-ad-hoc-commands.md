@@ -65,26 +65,41 @@ Do not configure both providers for this assignment.
 
 #### Screenshot 3 — Terraform configuration showing the three or four server roles and the `for_each` or `count` implementation
 
-Add your screenshot here.
+<img width="1576" height="395" alt="Screenshot 2026-12-22 195610" src="https://github.com/user-attachments/assets/7ee39e55-676c-462c-aa9f-4f66728dd990" />
+
+<img width="1541" height="976" alt="Screenshot 2026-12-22 195740" src="https://github.com/user-attachments/assets/6d69ed43-c94a-42f5-8964-1fa12d28040a" />
 
 ---
 
 #### Screenshot 4 — Terraform configuration showing SSH restricted to the controller IP and HTTP allowed only for web hosts
 
-Add your screenshot here.
+<img width="1556" height="426" alt="Screenshot 2026-12-22 195948" src="https://github.com/user-attachments/assets/0c962022-2fa9-4fa8-b3f9-15810051b25c" />
+
+<img width="1566" height="412" alt="Screenshot 2026-12-22 200012" src="https://github.com/user-attachments/assets/fc0f5ec5-c340-4055-ab0c-78a55b440e3c" />
+
+<img width="1541" height="858" alt="Screenshot 2026-12-22 200102" src="https://github.com/user-attachments/assets/76253c6f-c712-4380-b18c-fecbe5240a9e" />
 
 ---
 
 #### Screenshot 5 — Terraform output configuration showing how public IP addresses are associated with the server roles
 
-Add your screenshot here.
+<img width="1558" height="547" alt="Screenshot 2026-12-22 200246" src="https://github.com/user-attachments/assets/5919b534-1b95-4a8c-9ff8-bdd9f1052b34" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+Created the Terraform configuration using AWS as the selected cloud provider.
+Defined four Ubuntu server roles: web1, web2, app1, and db1.
+Used for_each to create multiple EC2 instances without repeating resource blocks.
+Configured VPC, public subnet, Internet Gateway, route table, and security groups.
+Restricted SSH access to the Ansible controller's public IP using /32.
+Allowed HTTP access only to the web servers.
+Configured SSH public-key authentication using the existing public key.
+Created a role-based public_ips output to identify each server's public IP address.
+Executed terraform fmt to format the configuration files.
 
+Did not run terraform apply, as instructed.
 ---
 
 # Task 3 — Provision the Infrastructure with Terraform
