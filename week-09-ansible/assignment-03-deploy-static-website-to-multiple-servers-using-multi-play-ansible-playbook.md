@@ -354,13 +354,14 @@ This project provided practical experience with Infrastructure as Code and confi
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/dbjAUdBv
 
 ---
 
 ### Screenshot — Published LinkedIn post
 
-Add your screenshot here.
+<img width="892" height="905" alt="Screenshot 2026-12-22 211301" src="https://github.com/user-attachments/assets/08c5729b-6458-4383-81e4-57d071f4c600" />
+
 
 ---
 
