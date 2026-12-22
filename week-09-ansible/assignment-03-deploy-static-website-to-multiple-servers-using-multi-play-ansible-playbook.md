@@ -221,10 +221,10 @@ Confirm that the static website is accessible from both public IP addresses.
 
 Add both deployed website URLs below:
 
-```text
+
 Server 1: http://192.0.2.10
 Server 2: http://192.0.2.20
-```
+
 
 ---
 
@@ -342,9 +342,9 @@ Through this project, I learned:
 This project provided practical experience with Infrastructure as Code and configuration management. By combining Terraform and Ansible, I learned how to provision cloud infrastructure and automate Linux server configuration efficiently.
 **Completed by:** Gatadi Nagajyothi  
 **Program:** DevOps Micro Internship (DMI) – Cohort 3 with Agentic AI
-```
 
----
+
+
 
 # LinkedIn Post Required
 
@@ -356,14 +356,14 @@ Paste your LinkedIn post URL here:
 
 https://lnkd.in/p/dbjAUdBv
 
----
 
-### Screenshot — Published LinkedIn post
+
+Screenshot — Published LinkedIn post :
 
 <img width="892" height="905" alt="Screenshot 2026-12-22 211301" src="https://github.com/user-attachments/assets/08c5729b-6458-4383-81e4-57d071f4c600" />
 
 
----
+
 
 # Assignment Questions
 
