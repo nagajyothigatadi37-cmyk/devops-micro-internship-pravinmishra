@@ -112,25 +112,32 @@ Initialize and validate the Terraform configuration, review the execution plan, 
 
 #### Screenshot 6 — Final `terraform apply` output showing `Apply complete`
 
-Add your screenshot here.
+<img width="888" height="367" alt="Screenshot 2026-12-22 201249" src="https://github.com/user-attachments/assets/982ec4e3-cb1f-48de-981b-4d05761864ef" />
 
 ---
 
 #### Screenshot 7 — `terraform output public_ips` showing the role-to-IP mapping for all three or four VMs
 
-Add your screenshot here.
+<img width="702" height="182" alt="Screenshot 2026-12-22 201257" src="https://github.com/user-attachments/assets/60f734e9-25bc-4dd1-9bf0-5e6c85da4fb1" />
 
 ---
 
 #### Screenshot 8 — Azure Portal or AWS Management Console showing all three or four VMs in the `Running` state, with their role-based names visible
 
-Add your screenshot here.
+<img width="1350" height="642" alt="Screenshot 2026-12-22 200910" src="https://github.com/user-attachments/assets/969ee7f0-3106-4b57-a863-0c55b7f40e03" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+Initialized Terraform and downloaded the required AWS provider.
+Validated the Terraform configuration successfully.
+Reviewed the execution plan before provisioning.
+Provisioned four Ubuntu EC2 instances using Terraform.
+Configured AWS networking, Internet Gateway, public subnet and security groups.
+Applied SSH restrictions using the controller's public IP.
+Retrieved the public IP addresses using terraform output public_ips.
+Verified the EC2 instances in the AWS Management Console.
 
 ---
 
@@ -144,13 +151,18 @@ Verify that each managed VM can be accessed from the Ansible controller using SS
 
 #### Screenshot 9 — Terminal showing successful SSH hostname output from all VMs
 
-Add your screenshot here.
+<img width="686" height="566" alt="image" src="https://github.com/user-attachments/assets/0e3e54fd-cbc5-4f44-8a81-dafaa1e4552a" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+Verified the SSH private key on the Ansible controller.
+Configured the required SSH key permissions.
+Connected to the Ubuntu EC2 instances using SSH key-based authentication.
+Successfully tested remote access to web1, web2, app1 and db1.
+Executed the hostname command on each VM to verify remote command execution.
+Confirmed that password-based SSH authentication was not required.
 
 ---
 
@@ -166,19 +178,25 @@ The inventory allows Ansible to run commands against all servers, or only specif
 
 #### Screenshot 10 — `inventory.ini` showing the `web`, `app`, and `db` groups
 
-Add your screenshot here.
+<img width="932" height="496" alt="image" src="https://github.com/user-attachments/assets/79ef573d-e055-4e32-9110-a58434c2e9df" />
 
 ---
 
 #### Screenshot 11 — Output of `ansible-inventory -i inventory.ini --graph`
 
-Add your screenshot here.
+<img width="367" height="265" alt="image" src="https://github.com/user-attachments/assets/718c13b9-d0cb-4182-8326-6f5074ef3938" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+Created a custom Ansible inventory file named inventory.ini.
+Organized the managed Ubuntu VMs into three groups: web, app and db.
+Added web1 and web2 to the web group.
+Added app1 to the app group.
+Added db1 to the db group.
+Configured the Ubuntu SSH username and private-key path.
+Verified the inventory structure using the ansible-inventory --graph command.
 
 ---
 
@@ -194,43 +212,49 @@ This task proves that the inventory is working and that Ansible can control mult
 
 #### Screenshot 12 — Output of `ansible all -i inventory.ini -m ping`
 
-Add your screenshot here.
+<img width="912" height="776" alt="image" src="https://github.com/user-attachments/assets/cc96c055-2f88-49c5-b0c6-b5289c217c8f" />
 
 ---
 
 #### Screenshot 13 — Output of `ansible all -i inventory.ini -m command -a "uptime"`
 
-Add your screenshot here.
+<img width="1341" height="396" alt="image" src="https://github.com/user-attachments/assets/062a26bd-56de-48b4-a31f-9e75a149a062" />
 
 ---
 
 #### Screenshot 14 — Output of `ansible web -i inventory.ini -m apt -a "name=nginx state=present update_cache=yes" --become`
 
-Add your screenshot here.
+<img width="1202" height="486" alt="image" src="https://github.com/user-attachments/assets/145f3ae3-0b0b-427d-9add-1d96b26c3d39" />
 
 ---
 
 #### Screenshot 15 — Output of `ansible web -i inventory.ini -m service -a "name=nginx state=started enabled=yes" --become`
 
-Add your screenshot here.
+<img width="1383" height="380" alt="image" src="https://github.com/user-attachments/assets/bba45824-1899-4260-9792-74be556bc632" />
 
 ---
 
 #### Screenshot 16 — Output of `ansible all -i inventory.ini -m apt -a "name=htop state=present update_cache=yes" --become`
 
-Add your screenshot here.
+<img width="1377" height="662" alt="image" src="https://github.com/user-attachments/assets/49a60a6c-50c1-41bd-9137-be4b633fb454" />
 
 ---
 
 #### Screenshot 17 — Output of `ansible web -i inventory.ini -m command -a "systemctl is-active nginx"`
 
-Add your screenshot here.
+<img width="1387" height="177" alt="image" src="https://github.com/user-attachments/assets/61785cd9-729d-4146-8fc3-37ca785aee1e" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+Created a custom Ansible inventory file named inventory.ini.
+Organized four Ubuntu servers into web, app, and db groups.
+Configured SSH key-based authentication for all managed servers.
+Verified the inventory structure using the Ansible inventory graph command.
+Used Ansible ad-hoc commands to check server connectivity and execute remote tasks.
+Verified communication between the Ansible controller and managed nodes.
+Learned to use privilege escalation (--become) for administrative operations.
 
 ---
 
@@ -258,51 +282,47 @@ Answer the following in your own words:
 
 **1. What is the purpose of an Ansible inventory file?**
 
-Add your answer here.
-
+An Ansible inventory file identifies and organizes managed servers. It stores their IP addresses, connection details, and group information so Ansible can manage them efficiently.
 ---
 
 **2. What is the difference between the `web`, `app`, and `db` groups in your inventory?**
 
-Add your answer here.
-
+- web: Contains web servers (web1, web2) that handle web requests.
+- app: Contains the application server (app1) that runs application logic.
+- db: Contains the database server (db1) that stores application data.
 ---
 
 **3. What does the Ansible `ping` module verify?**
 
-Add your answer here.
-
+The Ansible ping module verifies whether Ansible can connect to managed hosts through SSH and execute Python-based tasks successfully. It returns pong when successful.
 ---
 
 **4. Why do package installation commands require `--become`?**
 
-Add your answer here.
-
+Package installation requires administrator privileges. The --become option allows Ansible to execute commands with elevated privileges, usually using sudo, to install or manage system packages.
 ---
 
 **5. When would you use an ad-hoc command instead of a playbook?**
 
-Add your answer here.
-
+I would use an Ansible ad-hoc command for quick, one-time tasks such as checking server connectivity, verifying system status, or restarting a service. For complex and repetitive tasks, I would use a playbook.
 ---
 
 **6. What is one challenge you faced while setting up SSH or inventory, and how did you fix it?**
 
-Add your answer here.
-
+I faced difficulties configuring SSH access and organizing server IP addresses in the inventory file. I fixed them by verifying the SSH key path, setting the correct key permissions, and updating the inventory with the correct public IP addresses and server groups.
 ---
 
 # Required Files
 
 Confirm that the following files are included in your assignment workspace:
 
-- [ ] `ansible-adhoc-lab/README.md`
-- [ ] `ansible-adhoc-lab/terraform/providers.tf`
-- [ ] `ansible-adhoc-lab/terraform/main.tf`
-- [ ] `ansible-adhoc-lab/terraform/variables.tf`
-- [ ] `ansible-adhoc-lab/terraform/outputs.tf`
-- [ ] `ansible-adhoc-lab/ansible/inventory.ini`
-- [ ] Updated `.gitignore`
+- [✅] `ansible-adhoc-lab/README.md`
+- [✅] `ansible-adhoc-lab/terraform/providers.tf`
+- [✅] `ansible-adhoc-lab/terraform/main.tf`
+- [✅] `ansible-adhoc-lab/terraform/variables.tf`
+- [✅] `ansible-adhoc-lab/terraform/outputs.tf`
+- [✅] `ansible-adhoc-lab/ansible/inventory.ini`
+- [✅] Updated `.gitignore`
 
 ---
 
@@ -324,31 +344,31 @@ Confirm that the following files are included in your assignment workspace:
 
 # Completion Checklist
 
-- [ ] Task 1: `ansible-adhoc-lab` project structure created
-- [ ] Task 1: `.gitignore` updated for Terraform files
-- [ ] Task 2: Terraform configuration created
-- [ ] Task 2: Server roles defined for either three or four VMs
-- [ ] Task 2: `count` or `for_each` used
-- [ ] Task 2: SSH restricted to the controller public IP
-- [ ] Task 2: HTTP allowed only for web hosts
-- [ ] Task 2: Terraform output maps roles to public IPs
-- [ ] Task 3: Terraform initialized successfully
-- [ ] Task 3: Terraform configuration validated
-- [ ] Task 3: Terraform apply completed successfully
-- [ ] Task 3: All selected VMs are running
-- [ ] Task 4: SSH key-based access works for every VM
-- [ ] Task 5: `inventory.ini` contains `web`, `app`, and `db` groups
-- [ ] Task 5: `ansible-inventory -i inventory.ini --graph` shows the correct groups
-- [ ] Task 6: `ansible all -i inventory.ini -m ping` returns `SUCCESS`
-- [ ] Task 6: Ad-hoc commands run successfully
-- [ ] Task 6: `--become` was used for package and service tasks
-- [ ] Task 6: Nginx is active on the `web` group
-- [ ] Screenshots 1–17 are included
-- [ ] Assignment questions are answered
-- [ ] LinkedIn post published
-- [ ] LinkedIn post URL added
-- [ ] No sensitive information is exposed
-- [ ] Google Doc is accessible
+- [✅] Task 1: `ansible-adhoc-lab` project structure created
+- [✅] Task 1: `.gitignore` updated for Terraform files
+- [✅] Task 2: Terraform configuration created
+- [✅] Task 2: Server roles defined for either three or four VMs
+- [✅] Task 2: `count` or `for_each` used
+- [✅] Task 2: SSH restricted to the controller public IP
+- [✅] Task 2: HTTP allowed only for web hosts
+- [✅] Task 2: Terraform output maps roles to public IPs
+- [✅] Task 3: Terraform initialized successfully
+- [✅] Task 3: Terraform configuration validated
+- [✅] Task 3: Terraform apply completed successfully
+- [✅] Task 3: All selected VMs are running
+- [✅] Task 4: SSH key-based access works for every VM
+- [✅] Task 5: `inventory.ini` contains `web`, `app`, and `db` groups
+- [✅] Task 5: `ansible-inventory -i inventory.ini --graph` shows the correct groups
+- [✅] Task 6: `ansible all -i inventory.ini -m ping` returns `SUCCESS`
+- [✅] Task 6: Ad-hoc commands run successfully
+- [✅] Task 6: `--become` was used for package and service tasks
+- [✅] Task 6: Nginx is active on the `web` group
+- [✅] Screenshots 1–17 are included
+- [✅] Assignment questions are answered
+- [✅] LinkedIn post published
+- [✅] LinkedIn post URL added
+- [✅] No sensitive information is exposed
+- [✅] Google Doc is accessible
 
 ---
 
