@@ -22,13 +22,17 @@ Create separate directories and files for the Terraform infrastructure and Ansib
 
 #### Screenshot 1 — Terminal or VS Code showing the complete `mini-finance` project structure
 
-Add your screenshot here.
+<img width="1562" height="901" alt="image" src="https://github.com/user-attachments/assets/412860cc-bb0e-43c5-ac96-33fc78abf0f1" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+- Created the complete mini-finance project directory structure.
+- Organized the project files and folders in a clear and systematic manner.
+- Verified that all required files and directories are present.
+- Maintained a clean and organized structure to make the project easier to understand, manage, and maintain.
+- This structure provides a foundation for implementing and testing the mini-finance application.
 
 ---
 
