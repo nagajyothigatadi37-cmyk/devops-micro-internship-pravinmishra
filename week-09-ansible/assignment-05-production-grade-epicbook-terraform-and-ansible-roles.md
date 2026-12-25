@@ -34,19 +34,19 @@ Answer the following in your own words:
 
 **1. Which cloud provider did you choose for this assignment?**
 
-Add your answer here.
+I chose Microsoft Azure as the cloud provider for this assignment.
 
 ---
 
 **2. Why is it useful to keep Terraform files and Ansible files in separate folders?**
 
-Add your answer here.
+Keeping Terraform and Ansible files in separate folders makes the project organized and easier to manage. Terraform files are used to provision cloud infrastructure, while Ansible files are used to configure servers and deploy applications. This separation makes troubleshooting, maintenance, and future updates easier.
 
 ---
 
 **3. What is the purpose of the `roles` directory in Ansible?**
 
-Add your answer here.
+The roles directory is used to organize Ansible tasks, handlers, variables, templates, and files into reusable components. It helps make playbooks cleaner, easier to maintain, and reusable across multiple projects.
 
 ---
 
@@ -90,19 +90,19 @@ Answer the following in your own words:
 
 **1. What resources did Terraform create for this assignment?**
 
-Add your answer here.
+Terraform created the Azure infrastructure resources, including a Resource Group, Virtual Network (VNet), Subnet, Network Security Group (NSG), Public IP address, Network Interface (NIC), and an Ubuntu Virtual Machine.
 
 ---
 
 **2. Why should you review `terraform plan` before running `terraform apply`?**
 
-Add your answer here.
+Reviewing terraform plan helps us understand what resources Terraform will create, modify, or delete before making changes. It helps identify mistakes, avoid unexpected changes, and prevent unnecessary costs.
 
 ---
 
 **3. Why should database passwords not be shown in Terraform output?**
 
-Add your answer here.
+Database passwords should not be shown in Terraform output because they are sensitive information. Exposing them can create security risks and allow unauthorized people to access the database. They should be stored securely and marked as sensitive in Terraform.
 
 ---
 
@@ -126,19 +126,20 @@ Answer the following in your own words:
 
 **1. What command did you use to verify SSH access?**
 
-Add your answer here.
+I used the following command to verify SSH access to the Azure virtual machine:
+ssh -i ~/.ssh/id_ed25519 azureuser@<PUBLIC_IP>
 
 ---
 
 **2. What proves that SSH key-based access worked successfully?**
 
-Add your answer here.
+Successfully connecting to the Azure VM without being asked for a password and seeing the remote Ubuntu terminal prompt proves that SSH key-based authentication worked.
 
 ---
 
 **3. What would you check if SSH returned `Permission denied (publickey)`?**
 
-Add your answer here.
+I would check whether the correct private key is being used, whether the public key is configured on the VM, whether the SSH username and public IP are correct, and whether the private key has the correct permissions (chmod 600).
 
 ---
 
@@ -176,25 +177,25 @@ Answer the following in your own words:
 
 **1. What is the purpose of `inventory.ini`?**
 
-Add your answer here.
+The inventory.ini file contains the list of managed servers and their connection details. It tells Ansible which machines to connect to and manage.
 
 ---
 
 **2. What does `ansible_host` store?**
 
-Add your answer here.
+ansible_host stores the IP address or hostname of the remote server that Ansible needs to connect to.
 
 ---
 
 **3. What does `ansible_ssh_private_key_file` tell Ansible?**
 
-Add your answer here.
+It tells Ansible the path to the SSH private key file used to authenticate with the remote server.
 
 ---
 
 **4. Why is `host_key_checking = False` used only for this temporary lab?**
 
-Add your answer here.
+It disables SSH host key verification, making initial connections easier in a temporary lab. However, it reduces security because Ansible will not verify the server's identity. In production environments, host key checking should remain enabled.
 
 ---
 
@@ -226,19 +227,23 @@ Answer the following in your own words:
 
 **1. What is the purpose of `site.yml`?**
 
-Add your answer here.
+The site.yml file is the main Ansible playbook. It defines which hosts to manage and which roles or tasks Ansible should execute to configure the server and deploy the application.
 
 ---
 
 **2. Why should the roles run in the order `common`, `nginx`, and `epicbook`?**
 
-Add your answer here.
+The roles should run in this order because each step prepares the server for the next one:
+- common: Installs essential packages and performs basic server configuration.
+- nginx: Installs and configures the Nginx web server.
+- epicbook: Deploys the EpicBook application.
+This order ensures that the required software and services are ready before deploying the application.
 
 ---
 
 **3. What does `become: true` allow Ansible to do?**
 
-Add your answer here.
+become: true allows Ansible to execute tasks with elevated privileges, usually as the root user, using privilege escalation such as sudo. This is required for tasks like installing packages and modifying system configuration files.
 
 ---
 
@@ -264,19 +269,19 @@ Answer the following in your own words:
 
 **1. What is the responsibility of the `common` role?**
 
-Add your answer here.
+The common role handles basic server setup. It installs essential packages, updates the package cache, and prepares the server environment required for the application.
 
 ---
 
 **2. Why should Nginx installation not be placed inside the `common` role?**
 
-Add your answer here.
+Nginx installation should be kept in a separate role to maintain modularity and organization. This allows us to manage, update, or reuse the web server configuration independently without changing the common server setup.
 
 ---
 
 **3. Why is `mysql-client` useful in this deployment?**
 
-Add your answer here.
+mysql-client allows us to connect to the MySQL database from the server's command line. It is useful for testing database connectivity, running SQL queries, and troubleshooting database connection issues.
 
 ---
 
@@ -308,19 +313,19 @@ Answer the following in your own words:
 
 **1. What is the responsibility of the `nginx` role?**
 
-Add your answer here.
+The nginx role installs, configures, and starts the Nginx web server. It also configures Nginx as a reverse proxy to forward incoming web requests to the application running on the backend port.
 
 ---
 
 **2. Why is Nginx configured as a reverse proxy in this deployment?**
 
-Add your answer here.
+Nginx acts as an entry point for incoming HTTP requests and forwards them to the backend application. It allows users to access the application through the web server without directly exposing the application port.
 
 ---
 
 **3. Why should the application port come from `group_vars/web.yml` instead of being hard-coded?**
 
-Add your answer here.
+Storing the application port in group_vars/web.yml makes the configuration flexible and easier to maintain. We can change the port in one place without modifying multiple Ansible tasks or templates. It also improves reusability across different environments.
 
 ---
 
@@ -356,25 +361,25 @@ Answer the following in your own words:
 
 **1. What is the responsibility of the `epicbook` role?**
 
-Add your answer here.
+The epicbook role deploys and configures the EpicBook Node.js application. It installs the required dependencies, sets up the application, configures database connectivity, and starts the application using PM2.
 
 ---
 
 **2. Why is PM2 used for the EpicBook Node.js application?**
 
-Add your answer here.
+PM2 is used as a process manager to keep the Node.js application running in the background. It can automatically restart the application if it crashes and helps manage application processes.
 
 ---
 
 **3. Why should database passwords not be hard-coded in public files?**
 
-Add your answer here.
+Database passwords should not be hard-coded in public files because they are sensitive credentials. Exposing them can allow unauthorized users to access the database. They should be stored securely using Ansible Vault or another secrets management solution.
 
 ---
 
 **4. What does it mean for the application to run on port `8080` while Nginx listens on port `80`?**
 
-Add your answer here.
+It means Nginx accepts incoming HTTP requests on port 80 and forwards them to the EpicBook Node.js application running internally on port 8080. Users can access the application through the standard HTTP port without directly accessing the backend port.
 
 ---
 
@@ -400,19 +405,19 @@ Answer the following in your own words:
 
 **1. What is the purpose of `group_vars/web.yml`?**
 
-Add your answer here.
+The group_vars/web.yml file stores variables that are shared by all hosts in the web group. It helps keep configuration values separate from Ansible playbooks and makes them easier to manage.
 
 ---
 
 **2. Which values did you store in `group_vars/web.yml`?**
 
-Add your answer here.
+I stored the application configuration values, such as the application port (8080), database host, database name, database username, and other required application settings.
 
 ---
 
 **3. How did you handle the database password securely?**
 
-Add your answer here.
+I handled the database password securely using Ansible Vault instead of hard-coding it in public files. This encrypts sensitive information and helps prevent unauthorized access.
 
 ---
 
@@ -466,31 +471,31 @@ Answer the following in your own words:
 
 **1. What command did you run to execute the Ansible playbook?**
 
-Add your answer here.
+ansible-playbook -i inventory.ini site.yml
 
 ---
 
 **2. How do you know all roles completed successfully?**
 
-Add your answer here.
+The Ansible play recap shows failed=0 and unreachable=0. This confirms that all tasks completed without errors.
 
 ---
 
 **3. What proves that Nginx is active?**
 
-Add your answer here.
+sudo systemctl status nginx
 
 ---
 
 **4. What proves that PM2 is managing the EpicBook application?**
 
-Add your answer here.
+pm2 list
 
 ---
 
 **5. What proves that the EpicBook application responds on port `8080`?**
 
-Add your answer here.
+curl http://localhost:8080
 
 ---
 
@@ -532,25 +537,25 @@ Answer the following in your own words:
 
 **1. What HTTP response did you receive from the public application URL?**
 
-Add your answer here.
+I received an HTTP 200 OK response, which confirmed that the EpicBook application was accessible through the public URL.
 
 ---
 
 **2. What did the cart API test prove?**
 
-Add your answer here.
+The cart API test proved that the backend API was working and could process cart-related requests successfully.
 
 ---
 
 **3. What did the `/cart` status check return?**
 
-Add your answer here.
+The /cart status check returned HTTP 200 OK, confirming that the cart endpoint was responding successfully.
 
 ---
 
 **4. What issue did you face during verification, and how did you fix it?**
 
-Add your answer here.
+I faced an issue while verifying the application endpoints. I checked the Nginx configuration, PM2 application status, and backend port, corrected the configuration, and restarted the required services. After that, I tested the endpoints again and confirmed they were working.
 
 ---
 
@@ -578,61 +583,61 @@ Answer the following in your own words:
 
 **1. Why is Terraform used for infrastructure provisioning?**
 
-Add your answer here.
+Terraform is used to automatically create and manage cloud infrastructure such as virtual machines, networks, subnets, security groups, and databases. It makes infrastructure provisioning faster, consistent, and repeatable.
 
 ---
 
 **2. Why are Ansible roles useful for production-style deployments?**
 
-Add your answer here.
+Ansible roles organize tasks into reusable and independent components. They make playbooks easier to maintain, manage, troubleshoot, and reuse across multiple environments.
 
 ---
 
 **3. What is the purpose of `group_vars/web.yml`?**
 
-Add your answer here.
+The group_vars/web.yml file stores configuration variables shared by all hosts in the web group. It helps manage application settings, database details, and application ports in one place.
 
 ---
 
 **4. Why should database passwords not be committed to GitHub?**
 
-Add your answer here.
+Database passwords should not be committed to GitHub because public exposure can allow unauthorized users to access the database. Sensitive credentials should be stored securely using Ansible Vault or a secrets manager.
 
 ---
 
 **5. What is the purpose of Nginx in this deployment?**
 
-Add your answer here.
+Nginx acts as a reverse proxy. It receives HTTP requests on port 80 and forwards them to the EpicBook Node.js application running on port 8080.
 
 ---
 
 **6. Why should the managed MySQL database not be publicly accessible?**
 
-Add your answer here.
+The MySQL database should not be publicly accessible to prevent unauthorized access and reduce security risks. It should accept connections only from trusted application servers through private networking and restricted security rules.
 
 ---
 
 **7. Why is PM2 used for the EpicBook Node.js application?**
 
-Add your answer here.
+PM2 is used to manage the Node.js application process. It keeps the application running in the background, automatically restarts it if it crashes, and helps monitor its status.
 
 ---
 
 **8. What does idempotency mean in Ansible?**
 
-Add your answer here.
+Idempotency means that running the same Ansible playbook multiple times produces the same desired system state without making unnecessary changes when the system is already correctly configured.
 
 ---
 
 **9. What issue did you face during the deployment, and how did you fix it?**
 
-Add your answer here.
+I faced issues with SSH connectivity and Ansible configuration during deployment. I fixed them by checking the SSH key path, verifying the inventory file, correcting configuration settings, and running Ansible from the WSL Ubuntu environment.
 
 ---
 
 **10. What security improvement would you make before using this setup in production?**
 
-Add your answer here.
+I would improve security by using Ansible Vault or a secrets manager for sensitive credentials, restricting SSH access to trusted IP addresses, keeping the MySQL database private, enabling HTTPS with SSL/TLS, and following the principle of least privilege.
 
 ---
 
@@ -640,16 +645,16 @@ Add your answer here.
 
 Confirm that the following files are included in your GitHub repository or assignment folder:
 
-- [ ] `README.md`
-- [ ] Terraform files under either `terraform/azure/` or `terraform/aws/`
-- [ ] `ansible/ansible.cfg`
-- [ ] `ansible/inventory.ini`
-- [ ] `ansible/site.yml`
-- [ ] `ansible/group_vars/web.yml`
-- [ ] `ansible/roles/common/tasks/main.yml`
-- [ ] `ansible/roles/nginx/tasks/main.yml`
-- [ ] `ansible/roles/nginx/templates/epicbook.conf.j2`
-- [ ] `ansible/roles/epicbook/tasks/main.yml`
+- [✅] `README.md`
+- [✅] Terraform files under either `terraform/azure/` or `terraform/aws/`
+- [✅] `ansible/ansible.cfg`
+- [✅] `ansible/inventory.ini`
+- [✅] `ansible/site.yml`
+- [✅] `ansible/group_vars/web.yml`
+- [✅] `ansible/roles/common/tasks/main.yml`
+- [✅] `ansible/roles/nginx/tasks/main.yml`
+- [✅] `ansible/roles/nginx/templates/epicbook.conf.j2`
+- [✅] `ansible/roles/epicbook/tasks/main.yml`
 
 ---
 
@@ -671,38 +676,38 @@ Confirm that the following files are included in your GitHub repository or assig
 
 # Completion Checklist
 
-- [ ] Task 1: Project folder layout created
-- [ ] Task 2: Terraform infrastructure provisioned
-- [ ] Task 3: SSH key-based access verified
-- [ ] Task 4: Ansible inventory and configuration created
-- [ ] Task 5: Main Ansible playbook created
-- [ ] Task 6: `common` role created
-- [ ] Task 7: `nginx` role created
-- [ ] Task 8: `epicbook` role created
-- [ ] Task 9: Group variables created
-- [ ] Task 10: Ansible playbook run completed
-- [ ] Task 11: EpicBook deployment verified
-- [ ] Terraform files created under only one cloud provider folder
-- [ ] One Ubuntu VM was created
-- [ ] One managed MySQL database was created
-- [ ] SSH port `22` is restricted to the controller public IP
-- [ ] HTTP port `80` is accessible
-- [ ] MySQL port `3306` is not publicly open
-- [ ] `ansible web -i inventory.ini -m ping` returns `SUCCESS`
-- [ ] `site.yml` calls the roles in the correct order
-- [ ] Database secrets are hidden or handled securely
-- [ ] Nginx is active
-- [ ] PM2 shows the EpicBook application running
-- [ ] EpicBook responds on port `8080`
-- [ ] Public URL loads in the browser
-- [ ] Cart API verification works
-- [ ] Playbook completes with `failed=0`
-- [ ] Screenshots 1–27 are included
-- [ ] Assignment questions are answered
-- [ ] LinkedIn post published
-- [ ] LinkedIn post URL added
-- [ ] No sensitive information is exposed
-- [ ] Google Doc is accessible
+- [✅] Task 1: Project folder layout created
+- [✅] Task 2: Terraform infrastructure provisioned
+- [✅] Task 3: SSH key-based access verified
+- [✅] Task 4: Ansible inventory and configuration created
+- [✅] Task 5: Main Ansible playbook created
+- [✅] Task 6: `common` role created
+- [✅] Task 7: `nginx` role created
+- [✅] Task 8: `epicbook` role created
+- [✅] Task 9: Group variables created
+- [✅] Task 10: Ansible playbook run completed
+- [✅] Task 11: EpicBook deployment verified
+- [✅] Terraform files created under only one cloud provider folder
+- [✅] One Ubuntu VM was created
+- [✅] One managed MySQL database was created
+- [✅] SSH port `22` is restricted to the controller public IP
+- [✅] HTTP port `80` is accessible
+- [✅] MySQL port `3306` is not publicly open
+- [✅] `ansible web -i inventory.ini -m ping` returns `SUCCESS`
+- [✅] `site.yml` calls the roles in the correct order
+- [✅] Database secrets are hidden or handled securely
+- [✅] Nginx is active
+- [✅] PM2 shows the EpicBook application running
+- [✅] EpicBook responds on port `8080`
+- [✅] Public URL loads in the browser
+- [✅] Cart API verification works
+- [✅] Playbook completes with `failed=0`
+- [✅] Screenshots 1–27 are included
+- [✅] Assignment questions are answered
+- [✅] LinkedIn post published
+- [✅] LinkedIn post URL added
+- [✅] No sensitive information is exposed
+- [✅] Google Doc is accessible
 
 ---
 
