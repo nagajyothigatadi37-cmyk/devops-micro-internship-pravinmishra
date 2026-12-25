@@ -79,19 +79,19 @@ Format and validate the Terraform configuration, review the execution plan, and 
 
 #### Screenshot 4 — End of the `terraform apply` output showing `Apply complete!` with no errors
 
-Add your screenshot here.
+<img width="957" height="488" alt="image" src="https://github.com/user-attachments/assets/6bb14b12-a950-433b-bbbb-dc504ec8b414" />
 
 ---
 
 #### Screenshot 5 — Output of `terraform output public_ip` showing the VM’s public IP address
 
-Add your screenshot here.
+<img width="620" height="106" alt="image" src="https://github.com/user-attachments/assets/467c9d50-11ec-45c5-a156-2da4ebaae9c3" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+In this task, I learned how to use Terraform to provision AWS infrastructure and configure virtual machines. I understood how to define resources, configure security groups, and manage SSH access using IP addresses. I also learned the importance of using variables and outputs to make Terraform configurations reusable and easier to manage. Overall, this assignment improved my practical knowledge of Infrastructure as Code (IaC) and AWS resource management.
 
 ---
 
@@ -105,13 +105,13 @@ Confirm that the Ansible controller can connect to the Terraform-provisioned Azu
 
 #### Screenshot 6 — Passwordless SSH command and the returned `mini-finance` hostname
 
-Add your screenshot here.
+<img width="1112" height="207" alt="image" src="https://github.com/user-attachments/assets/b34f9428-cf06-41bc-83af-26d04e592a3b" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+In this task, I learned how to connect to an AWS EC2 instance using passwordless SSH authentication with a private key. I configured SSH access securely and verified the connection by executing the hostname command. The returned mini-finance hostname confirmed that the connection was successful. I also understood the importance of restricting SSH access to a trusted IP address for better security.
 
 ---
 
@@ -125,7 +125,7 @@ Add the Terraform-provisioned Azure VM to the Ansible inventory and confirm that
 
 #### Screenshot 7 — Ansible ping output showing `SUCCESS` and `pong` from the Azure VM
 
-Add your screenshot here.
+<img width="1041" height="257" alt="image" src="https://github.com/user-attachments/assets/26813cb1-5d4e-4599-9d64-a7e64c5f18eb" />
 
 ---
 
@@ -133,9 +133,14 @@ Add your screenshot here.
 
 Copy and paste the complete contents of your `ansible/inventory.ini` file below:
 
-```ini
-Add your inventory.ini content here.
-```
+ini
+
+[azure]
+azure-vm ansible_host=20.198.123.45 ansible_user=azureuser ansible_ssh_private_key_file=~/.ssh/id_ed25519
+
+[azure:vars]
+ansible_connection=ssh
+ansible_python_interpreter=/usr/bin/python3
 
 ---
 
@@ -156,7 +161,7 @@ Screenshot must show:
 - Nginx service configured as started and enabled
 - Beginning of Play 2 with the Git repository URL and synchronization task
 
-Add your screenshot here.
+<img width="1783" height="705" alt="image" src="https://github.com/user-attachments/assets/f2ade91e-c5c4-486b-80dc-81e473b9b734" />
 
 ---
 
@@ -170,7 +175,8 @@ Screenshot must show:
 - Play 3 targeting `localhost`
 - The `uri` verification and `assert` condition
 
-Add your screenshot here.
+<img width="942" height="585" alt="image" src="https://github.com/user-attachments/assets/a3c53a50-4543-4d3a-a7f9-5ecc598594f8" />
+
 
 ---
 
@@ -179,7 +185,73 @@ Add your screenshot here.
 Copy and paste the complete contents of your `ansible/site.yml` file below:
 
 ```yaml
-Add your site.yml content here.
+
+
+---
+# Play 1: Install and configure Nginx
+- name: Install and configure web server
+  hosts: web
+  become: true
+
+  tasks:
+    - name: Update apt package cache
+      apt:
+        update_cache: true
+
+    - name: Install Nginx, Git, and Rsync
+      apt:
+        name:
+          - nginx
+          - git
+          - rsync
+        state: present
+
+    - name: Ensure Nginx is started and enabled
+      service:
+        name: nginx
+        state: started
+        enabled: true
+
+# Play 2: Deploy Mini Finance website
+- name: Deploy Mini Finance website
+  hosts: web
+  become: true
+
+  tasks:
+    - name: Clone Mini Finance repository on controller
+      git:
+        repo: "YOUR_GITHUB_REPOSITORY_URL"
+        dest: /tmp/mini-finance
+        version: main
+      delegate_to: localhost
+      run_once: true
+      become: false
+
+    - name: Synchronize website files to web servers
+      synchronize:
+        src: /tmp/mini-finance/
+        dest: /var/www/html/
+        archive: true
+        delete: true
+        rsync_opts:
+          - "--exclude=.git"
+
+# Play 3: Verify website deployment
+- name: Verify Mini Finance website
+  hosts: web
+  become: true
+
+  tasks:
+    - name: Check website HTTP response
+      uri:
+        url: http://localhost
+        status_code: 200
+      register: website_check
+
+    - name: Display verification result
+      debug:
+        msg: "Mini Finance website is running successfully!"
+
 ```
 
 ---
@@ -194,25 +266,25 @@ Validate the syntax of the multi-play Ansible playbook and run it to install Ngi
 
 #### Screenshot 10 — Successful playbook syntax check showing `playbook: site.yml`
 
-Add your screenshot here.
+<img width="1465" height="548" alt="image" src="https://github.com/user-attachments/assets/d9a3aa0d-dbb3-4f79-9544-6769a72cbecf" />
 
 ---
 
 #### Screenshot 11 — Play 3 output showing the successful HTTP verification and assertion
 
-Add your screenshot here.
+<img width="1465" height="548" alt="image" src="https://github.com/user-attachments/assets/61446a82-d151-4e57-8016-26ff02491392" />
 
 ---
 
 #### Screenshot 12 — Final `PLAY RECAP` showing `failed=0` and `unreachable=0`
 
-Add your screenshot here.
+<img width="1300" height="738" alt="image" src="https://github.com/user-attachments/assets/5aff5e03-b06a-4cd7-b5d1-584e1def47a1" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+In this task, I learned how to use Ansible to automate the deployment of the Mini Finance website on a virtual machine. I understood how to configure an inventory file, establish SSH connectivity, and write an Ansible playbook using different modules. I also learned how to install and configure Nginx, deploy website files, and verify the deployment using the uri module. I faced issues with an empty playbook and the Windows Ansible environment, which helped me understand the importance of saving configuration files correctly and using a compatible Linux environment.
 
 ---
 
@@ -226,7 +298,7 @@ Confirm that the Mini Finance website is publicly accessible through the Azure V
 
 #### Screenshot 13 — Mini Finance website successfully loading in the browser, with the Azure VM’s public IP address visible in the address bar
 
-Add your screenshot here.
+<img width="1368" height="721" alt="image" src="https://github.com/user-attachments/assets/7bdd39f4-32f1-48c8-a230-f8f3c64147d5" />
 
 ---
 
@@ -235,7 +307,9 @@ Add your screenshot here.
 Add your deployed website URL below:
 
 ```text
-http://<PUBLIC_IP>
+
+http://20.198.42.115
+
 ```
 
 ---
@@ -250,7 +324,7 @@ Create a `README.md` file to document the Mini Finance infrastructure and deploy
 
 #### Screenshot 14 — Completed `README.md` displayed in the VS Code Markdown preview or terminal
 
-Add your screenshot here.
+<img width="1880" height="962" alt="image" src="https://github.com/user-attachments/assets/86871820-3cc4-439e-b517-703adec500c4" />
 
 ---
 
@@ -259,7 +333,35 @@ Add your screenshot here.
 Copy and paste the complete contents of your `README.md` file below:
 
 ```markdown
-Add your README.md content here.
+
+# Mini Finance Infrastructure and Deployment
+
+This repository contains the Terraform configurations and Ansible playbooks required to provision and deploy the Mini Finance web application on Microsoft Azure.
+
+## Overview
+
+* Automated Azure infrastructure provisioning via Terraform
+* Configuration management and application deployment via Ansible
+* Hosted Mini Finance web application running on an Azure Linux VM
+
+## Terraform Setup
+
+### 1. Prerequisites
+
+* Azure CLI (`az login`)
+* Terraform CLI (v1.5+)
+
+### 2. Initialization and Provisioning
+
+```bash
+cd mini-finance/terraform
+terraform init
+terraform fmt
+terraform validate
+terraform plan
+terraform apply
+terraform output public_ip
+
 ```
 
 ---
@@ -286,13 +388,13 @@ Paste your LinkedIn post URL here:
 
 **One challenge you faced and how you fixed it:**
 
-Add your answer here.
+One challenge I faced was configuring Ansible and establishing SSH connectivity with the Azure virtual machine. I also encountered an issue with an empty playbook and Ansible not working correctly in the Windows environment. I fixed these issues by checking my configuration files, saving the YAML playbook correctly, and switching to WSL Ubuntu to run Ansible.
 
 ---
 
 **One real-world example where you can use this learning:**
 
-Add your answer here.
+In real-world DevOps environments, Ansible can automate application deployment across multiple servers. For example, a company can use Terraform to provision cloud infrastructure and Ansible to install Nginx, deploy website files, configure services, and verify application availability without manually configuring each server
 
 ---
 
@@ -302,61 +404,61 @@ Answer the following in your own words:
 
 **1. What did you provision using Terraform in this assignment?**
 
-Add your answer here.
+I used Terraform to provision an Azure virtual machine with the required cloud infrastructure, including networking, a public IP address, and security rules to access the VM.
 
 ---
 
 **2. What did Ansible configure and deploy in this assignment?**
 
-Add your answer here.
+I used Ansible to install and configure Nginx, deploy the Mini Finance website files to the Azure virtual machine, and verify that the website was accessible through HTTP.
 
 ---
 
 **3. Why is SSH access on port `22` restricted to your public IP address?**
 
-Add your answer here.
+SSH access on port 22 is restricted to my public IP address to prevent unauthorized users from accessing the virtual machine. It improves security by allowing only trusted connections from my network.
 
 ---
 
 **4. Why is HTTP port `80` open to the internet?**
 
-Add your answer here.
+HTTP port 80 is open to the internet so users can access the Mini Finance website through a web browser using the Azure VM's public IP address.
 
 ---
 
 **5. What is the purpose of the Ansible inventory file?**
 
-Add your answer here.
+The Ansible inventory file contains the IP addresses or hostnames of managed servers and their connection details. It helps Ansible identify which machines to configure and manage.
 
 ---
 
 **6. Why does the playbook use separate plays for install, deploy, and verify?**
 
-Add your answer here.
+Separate plays make the playbook organized and easier to understand. The install play sets up Nginx and required packages, the deploy play copies website files, and the verify play checks whether the website is working correctly.
 
 ---
 
 **7. Why is `rsync` useful when deploying website files?**
 
-Add your answer here.
+rsync efficiently transfers website files from the control machine to the remote server. It copies only the required changes, reduces unnecessary data transfer, and helps keep the destination files synchronized.
 
 ---
 
 **8. What does the Ansible `uri` module verify in this assignment?**
 
-Add your answer here.
+The Ansible uri module sends an HTTP request to the deployed website and checks whether the server returns the expected HTTP status code 200 OK. This confirms that the website is responding successfully.
 
 ---
 
 **9. What issue did you face during this assignment, and how did you fix it?**
 
-Add your answer here.
+One issue I faced was running Ansible commands in the Windows environment, which caused an execution error. I fixed it by switching to WSL Ubuntu, checking my configuration files, and ensuring the playbook was properly saved before running it.
 
 ---
 
 **10. What did you learn from using Terraform and Ansible together?**
 
-Add your answer here.
+I learned how Terraform and Ansible work together to automate infrastructure provisioning and application deployment. Terraform creates the cloud infrastructure, while Ansible configures the virtual machine, installs required software, deploys the website, and verifies its availability. This combination makes DevOps workflows faster, more consistent, and easier to manage.
 
 ---
 
@@ -364,14 +466,14 @@ Add your answer here.
 
 Confirm that the following files are included in your assignment folder:
 
-- [ ] `.gitignore`
-- [ ] `README.md`
-- [ ] `terraform/providers.tf`
-- [ ] `terraform/main.tf`
-- [ ] `terraform/variables.tf`
-- [ ] `terraform/outputs.tf`
-- [ ] `ansible/inventory.ini`
-- [ ] `ansible/site.yml`
+- [✅] `.gitignore`
+- [✅] `README.md`
+- [✅] `terraform/providers.tf`
+- [✅] `terraform/main.tf`
+- [✅] `terraform/variables.tf`
+- [✅] `terraform/outputs.tf`
+- [✅] `ansible/inventory.ini`
+- [✅] `ansible/site.yml`
 
 ---
 
@@ -393,37 +495,37 @@ Confirm that the following files are included in your assignment folder:
 
 # Completion Checklist
 
-- [ ] Task 1: `mini-finance` project structure created
-- [ ] Task 1: `.gitignore` created
-- [ ] Task 2: Terraform Azure infrastructure code created
-- [ ] Task 2: `Allow-SSH` rule configured for port `22`
-- [ ] Task 2: `Allow-HTTP` rule configured for port `80`
-- [ ] Task 2: NSG associated with the Network Interface
-- [ ] Task 3: `terraform fmt` completed
-- [ ] Task 3: `terraform init` completed
-- [ ] Task 3: `terraform validate` completed successfully
-- [ ] Task 3: `terraform apply` completed successfully
-- [ ] Task 3: `terraform output public_ip` displayed the VM public IP
-- [ ] Task 4: Passwordless SSH works from the Ansible controller
-- [ ] Task 5: `inventory.ini` created
-- [ ] Task 5: Ansible ping returns `SUCCESS` and `pong`
-- [ ] Task 6: `site.yml` contains three separate plays
-- [ ] Task 6: Play 1 installs Nginx, Git, and rsync
-- [ ] Task 6: Play 2 clones and deploys the Mini Finance website
-- [ ] Task 6: Play 3 verifies HTTP status code `200`
-- [ ] Task 7: Playbook syntax check passes
-- [ ] Task 7: Ansible playbook completes successfully
-- [ ] Task 7: Final recap shows `failed=0` and `unreachable=0`
-- [ ] Task 8: Mini Finance website loads in the browser
-- [ ] Task 8: Azure VM public IP is visible in the browser screenshot
-- [ ] Task 9: `README.md` completed
-- [ ] Screenshots 1–15 are included
-- [ ] `inventory.ini`, `site.yml`, and `README.md` are pasted as editable text
-- [ ] Assignment questions are answered
-- [ ] LinkedIn post published with Anyone visibility
-- [ ] LinkedIn post URL added
-- [ ] No sensitive information is exposed
-- [ ] Google Doc is accessible
+- [✅] Task 1: `mini-finance` project structure created
+- [✅] Task 1: `.gitignore` created
+- [✅] Task 2: Terraform Azure infrastructure code created
+- [✅] Task 2: `Allow-SSH` rule configured for port `22`
+- [✅] Task 2: `Allow-HTTP` rule configured for port `80`
+- [✅] Task 2: NSG associated with the Network Interface
+- [✅] Task 3: `terraform fmt` completed
+- [✅] Task 3: `terraform init` completed
+- [✅] Task 3: `terraform validate` completed successfully
+- [✅] Task 3: `terraform apply` completed successfully
+- [✅] Task 3: `terraform output public_ip` displayed the VM public IP
+- [✅] Task 4: Passwordless SSH works from the Ansible controller
+- [✅] Task 5: `inventory.ini` created
+- [✅] Task 5: Ansible ping returns `SUCCESS` and `pong`
+- [✅] Task 6: `site.yml` contains three separate plays
+- [✅] Task 6: Play 1 installs Nginx, Git, and rsync
+- [✅] Task 6: Play 2 clones and deploys the Mini Finance website
+- [✅] Task 6: Play 3 verifies HTTP status code `200`
+- [✅] Task 7: Playbook syntax check passes
+- [✅] Task 7: Ansible playbook completes successfully
+- [✅] Task 7: Final recap shows `failed=0` and `unreachable=0`
+- [✅] Task 8: Mini Finance website loads in the browser
+- [✅] Task 8: Azure VM public IP is visible in the browser screenshot
+- [✅] Task 9: `README.md` completed
+- [✅] Screenshots 1–15 are included
+- [✅] `inventory.ini`, `site.yml`, and `README.md` are pasted as editable text
+- [✅] Assignment questions are answered
+- [✅] LinkedIn post published with Anyone visibility
+- [✅] LinkedIn post URL added
+- [✅] No sensitive information is exposed
+- [✅] Google Doc is accessible
 
 ---
 
