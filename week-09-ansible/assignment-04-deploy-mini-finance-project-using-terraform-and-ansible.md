@@ -372,7 +372,7 @@ terraform output public_ip
 
 #### Screenshot 15 — Published LinkedIn post showing the text and at least one deployment screenshot
 
-Add your screenshot here.
+<img width="895" height="602" alt="image" src="https://github.com/user-attachments/assets/47bde679-6759-4100-961e-831ec6306de8" />
 
 ---
 
@@ -380,7 +380,7 @@ Add your screenshot here.
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/dABQbgNA
 
 ---
 
