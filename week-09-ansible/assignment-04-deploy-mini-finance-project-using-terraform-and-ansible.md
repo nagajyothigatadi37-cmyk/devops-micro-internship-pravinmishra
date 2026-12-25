@@ -46,19 +46,26 @@ Use Terraform to provision an Ubuntu Virtual Machine with the required Azure net
 
 #### Screenshot 2 — Terraform code showing the `Allow-SSH` rule for port `22` and the `Allow-HTTP` rule for port `80`
 
-Add your screenshot here.
+<img width="1802" height="932" alt="Screenshot 2026-12-25 173301" src="https://github.com/user-attachments/assets/2b4ee64d-9b9f-4918-8b1f-d65070ed345b" />
 
 ---
 
 #### Screenshot 3 — Terraform code showing the association between `nsg-mini-finance` and `nic-mini-finance`
 
-Add your screenshot here.
+<img width="1797" height="965" alt="Screenshot 2026-12-25 173519" src="https://github.com/user-attachments/assets/62b9fe32-6f3c-4c3a-9a69-b7a9d6dd1daa" />
 
 ---
 
 ### Notes
 
-Add your task notes here.
+- Configured the Azure provider using Terraform.
+- Created an Azure Resource Group, Virtual Network, and Subnet.
+- Configured a Network Security Group (NSG) with SSH (Port 22) and HTTP (Port 80) inbound rules.
+- Restricted SSH access to my public IP address for better security.
+- Created a Static Standard Public IP address.
+- Configured a Network Interface (NIC) and associated it with the NSG.
+- Prepared an Ubuntu 22.04 LTS virtual machine configuration with SSH key-based authentication.
+- Added a Terraform output to display the VM's public IP address.
 
 ---
 
