@@ -24,7 +24,8 @@ Terraform will be used to provision the cloud infrastructure. Ansible roles will
 
 #### Screenshot 1 — Terminal showing the completed `epicbook-prod` project structure
 
-Add your screenshot here.
+<img width="1870" height="1003" alt="image" src="https://github.com/user-attachments/assets/912244ed-8126-49fa-811b-863c80f79542" />
+
 
 ---
 
@@ -62,13 +63,14 @@ Terraform will create the VM, managed MySQL database, networking, security rules
 
 #### Screenshot 2 — `terraform apply` completed successfully
 
-Add your screenshot here.
+<img width="957" height="488" alt="Screenshot 2026-12-25 181513" src="https://github.com/user-attachments/assets/a61f0e9d-5a20-4823-ae54-98e1ccdb0548" />
+
 
 ---
 
 #### Screenshot 3 — Output of `terraform output`
 
-Add your screenshot here.
+
 
 ---
 
