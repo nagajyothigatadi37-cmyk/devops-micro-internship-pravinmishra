@@ -22,19 +22,19 @@ Confirm that your previous EpicBook Ansible project is working before creating t
 
 #### Screenshot 1 — Output of `ansible web -i inventory.ini -m ping`
 
-Add your screenshot here.
+<img width="1520" height="551" alt="image" src="https://github.com/user-attachments/assets/83f34ae6-0051-4e28-a7e6-8675a787356b" />
 
 ---
 
 #### Screenshot 2 — Output of `ansible-playbook -i inventory.ini site.yml --syntax-check`
 
-Add your screenshot here.
+<img width="1548" height="212" alt="image" src="https://github.com/user-attachments/assets/fc08036b-80d8-4aa9-ba1a-e5b8abdf1e98" />
 
 ---
 
 #### Screenshot 3 — Output of `pwd` and `find . -maxdepth 4 -type d | sort`
 
-Add your screenshot here.
+<img width="700" height="797" alt="image" src="https://github.com/user-attachments/assets/9126b908-8d02-4004-a723-403a7e5d8a16" />
 
 ---
 
@@ -66,7 +66,7 @@ Create a `CLAUDE.md` file that tells Claude Code how this project must behave.
 
 #### Screenshot 4 — `CLAUDE.md` open in VS Code or terminal showing the safety rules
 
-Add your screenshot here.
+<img width="1555" height="861" alt="image" src="https://github.com/user-attachments/assets/bcb8135f-c841-47a5-bdeb-d98a91c2da0e" />
 
 ---
 
@@ -102,7 +102,7 @@ Use Claude Code to produce a read-only plan before writing the Bash script.
 
 #### Screenshot 5 — Claude Code showing the four-category risk-classification plan
 
-Add your screenshot here.
+<img width="1348" height="610" alt="image" src="https://github.com/user-attachments/assets/9bc0eb49-4b76-4b33-9e59-e2d90d35b01d" />
 
 ---
 
@@ -139,25 +139,25 @@ Create a Bash script that runs an Ansible dry run and classifies risky changes.
 
 #### Screenshot 6 — Top section of `ansible-check-review.sh` showing `full_name`, `playbook_path`, `inventory_path`, and the `checks` array
 
-Add your screenshot here.
+<img width="1058" height="617" alt="image" src="https://github.com/user-attachments/assets/80b81ffb-510f-4bb7-91de-93efee5c945c" />
 
 ---
 
 #### Screenshot 7 — Middle section showing `extract_changed_tasks` and `check_tasks_matching_pattern`
 
-Add your screenshot here.
+<img width="1186" height="641" alt="image" src="https://github.com/user-attachments/assets/402f7aa8-14d1-4a58-b6b7-a0dc8c36f6c2" />
 
 ---
 
 #### Screenshot 8 — Bottom section showing the loop, summary, and exit behavior
 
-Add your screenshot here.
+<img width="1277" height="728" alt="image" src="https://github.com/user-attachments/assets/610b39cd-bc2d-4dcf-91fc-9568f37528ce" />
 
 ---
 
 #### Screenshot 9 — Output of `bash -n ansible-check-review.sh` and `ls -l ansible-check-review.sh`
 
-Add your screenshot here.
+<img width="1422" height="262" alt="image" src="https://github.com/user-attachments/assets/4a10c0c2-fa5c-4024-8181-c4726f40f580" />
 
 ---
 
@@ -199,13 +199,13 @@ Run the script against your current EpicBook playbook and confirm the baseline r
 
 #### Screenshot 10 — Output of `./ansible-check-review.sh`
 
-Add your screenshot here.
+<img width="1407" height="252" alt="image" src="https://github.com/user-attachments/assets/29e4f66f-56c7-4740-a1c6-97989de23100" />
 
 ---
 
 #### Screenshot 11 — Output of `echo "Captured Exit Code: $script_exit_code"` and `cat reports/ansible-risk-report.txt`
 
-Add your screenshot here.
+<img width="1366" height="270" alt="image" src="https://github.com/user-attachments/assets/192f1dad-4567-4132-bd45-93f72cadab7a" />
 
 ---
 
@@ -247,13 +247,13 @@ Turn the Bash script into a reusable Claude Code skill called `/ansible-risk-rev
 
 #### Screenshot 12 — `SKILL.md` showing the frontmatter, allowed tools, and safety rules
 
-Add your screenshot here.
+<img width="950" height="817" alt="image" src="https://github.com/user-attachments/assets/b1a42867-f467-41fb-b4a8-bb8e9fe5ed40" />
 
 ---
 
 #### Screenshot 13 — Claude Code output after running `/ansible-risk-review`
 
-Add your screenshot here.
+<img width="957" height="577" alt="image" src="https://github.com/user-attachments/assets/c1c322c0-0e61-4537-9627-e971d8bf7fe9" />
 
 ---
 
@@ -301,25 +301,25 @@ Add a small controlled risky change in your lab playbook and confirm the script 
 
 #### Screenshot 14 — The added risky task inside the role file
 
-Add your screenshot here.
+<img width="847" height="532" alt="image" src="https://github.com/user-attachments/assets/7e5d88c6-51bc-44a8-88a2-bb5702dd7b0f" />
 
 ---
 
 #### Screenshot 15 — Output of `./ansible-check-review.sh`
 
-Add your screenshot here.
+<img width="1426" height="447" alt="image" src="https://github.com/user-attachments/assets/00c74fb7-5839-4697-8b6d-7094a619dd31" />
 
 ---
 
 #### Screenshot 16 — Claude Code `/ansible-risk-review` output showing the risky finding
 
-Add your screenshot here.
+<img width="713" height="668" alt="image" src="https://github.com/user-attachments/assets/8083f92f-47ed-4384-a251-21d854343ebe" />
 
 ---
 
 #### Screenshot 17 — Output of `cat reports/risky-change-report.txt`
 
-Add your screenshot here.
+<img width="1413" height="406" alt="image" src="https://github.com/user-attachments/assets/a6656744-fcaf-43f6-9e4a-277d04b9425c" />
 
 ---
 
@@ -367,31 +367,31 @@ Review the risky-change report, apply the playbook manually as the human operato
 
 #### Screenshot 18 — Output of the real playbook run showing the final recap with `failed=0`
 
-Add your screenshot here.
+<img width="1427" height="636" alt="image" src="https://github.com/user-attachments/assets/e9b9b222-0088-4e33-98ba-275f95907740" />
 
 ---
 
 #### Screenshot 19 — Output of `ansible web -i inventory.ini -m ping`
 
-Add your screenshot here.
+<img width="1357" height="367" alt="image" src="https://github.com/user-attachments/assets/dbdff9f0-5466-4de7-b0b3-84da70810d1d" />
 
 ---
 
 #### Screenshot 20 — Second `/ansible-risk-review` output after applying the change
 
-Add your screenshot here.
+<img width="916" height="622" alt="image" src="https://github.com/user-attachments/assets/722e4464-c77d-493f-829b-41ababaaf8b1" />
 
 ---
 
 #### Screenshot 21 — Output of `ls -lah reports`
 
-Add your screenshot here.
+<img width="1436" height="377" alt="image" src="https://github.com/user-attachments/assets/c6a71f58-ccd2-4a1a-8db3-3720bd5467e8" />
 
 ---
 
 #### Screenshot 22 — `change-summary.md` showing all required sections and your Full Name
 
-Add your screenshot here.
+<img width="1391" height="803" alt="image" src="https://github.com/user-attachments/assets/8a1d4d53-0807-470e-892e-35b8b6b0d42e" />
 
 ---
 
