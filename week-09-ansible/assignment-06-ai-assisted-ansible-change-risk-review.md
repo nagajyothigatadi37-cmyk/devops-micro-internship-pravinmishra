@@ -438,13 +438,13 @@ An AI agent could apply incorrect configurations, modify important files, stop s
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/dtB-Tfq5
 
 ---
 
 #### Screenshot — Published LinkedIn post
 
-Add your screenshot here.
+<img width="911" height="910" alt="Screenshot 2026-12-27 141619" src="https://github.com/user-attachments/assets/f43a11bf-39d1-4625-9b4b-339c765b1496" />
 
 ---
 
