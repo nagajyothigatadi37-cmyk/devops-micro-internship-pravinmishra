@@ -569,13 +569,14 @@ I faced an issue while verifying the application endpoints. I checked the Nginx 
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/dcxQzZ5w
 
 ---
 
 #### Screenshot — Published LinkedIn post
 
-Add your screenshot here.
+<img width="908" height="562" alt="Screenshot 2026-12-27 134132" src="https://github.com/user-attachments/assets/f93e43bb-bc5d-4c18-a163-54f0d811e0b2" />
+
 
 ---
 
