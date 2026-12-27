@@ -70,19 +70,19 @@ Terraform will create the VM, managed MySQL database, networking, security rules
 
 #### Screenshot 3 — Output of `terraform output`
 
-
+<img width="1065" height="363" alt="Screenshot 2026-12-27 131954" src="https://github.com/user-attachments/assets/e2f1e64e-d14a-4deb-adac-36841c099f3e" />
 
 ---
 
 #### Screenshot 4 — Azure Portal or AWS Console showing the VM running
 
-Add your screenshot here.
+<img width="1131" height="587" alt="image" src="https://github.com/user-attachments/assets/d9b4adb1-a21f-4dfa-8615-42adcaca96c4" />
 
 ---
 
 #### Screenshot 5 — Azure Portal or AWS Console showing the managed MySQL database created
 
-Add your screenshot here.
+<img width="1148" height="593" alt="image" src="https://github.com/user-attachments/assets/7a4565b2-c74a-480d-90f7-b6642ee37880" />
 
 ---
 
@@ -118,7 +118,7 @@ Verify that the cloud VM can be accessed from the Ansible controller using SSH k
 
 #### Screenshot 6 — Successful SSH hostname check from the Ansible controller
 
-Add your screenshot here.
+<img width="1026" height="272" alt="image" src="https://github.com/user-attachments/assets/1866412c-e402-4894-a032-159b74439f2f" />
 
 ---
 
@@ -157,19 +157,19 @@ The inventory tells Ansible which VM to manage and which SSH user to use.
 
 #### Screenshot 7 — `inventory.ini` showing the VM under the `web` group
 
-Add your screenshot here.
+<img width="881" height="333" alt="image" src="https://github.com/user-attachments/assets/74fa1f96-47f9-4fce-b244-0757a3ea1b37" />
 
 ---
 
 #### Screenshot 8 — Output of `ansible-inventory -i inventory.ini --graph`
 
-Add your screenshot here.
+<img width="1370" height="290" alt="image" src="https://github.com/user-attachments/assets/4be36617-3321-4150-9018-d4a15f10fb65" />
 
 ---
 
 #### Screenshot 9 — Output of `ansible web -i inventory.ini -m ping`
 
-Add your screenshot here.
+<img width="1337" height="552" alt="image" src="https://github.com/user-attachments/assets/38e74db1-831c-4d5c-843f-a0cff9338bca" />
 
 ---
 
@@ -213,13 +213,13 @@ The `site.yml` file will call the `common`, `nginx`, and `epicbook` roles.
 
 #### Screenshot 10 — `site.yml` showing the roles in the correct order
 
-Add your screenshot here.
+<img width="1137" height="473" alt="image" src="https://github.com/user-attachments/assets/626569aa-9263-4a82-8d9b-eb074a08d228" />
 
 ---
 
 #### Screenshot 11 — Output of `ansible-playbook -i inventory.ini site.yml --syntax-check`
 
-Add your screenshot here.
+<img width="1240" height="86" alt="image" src="https://github.com/user-attachments/assets/540c6131-01b5-4eb4-8a6b-c040155fecee" />
 
 ---
 
@@ -261,7 +261,7 @@ This role handles the common server setup before Nginx and the application are c
 
 #### Screenshot 12 — `roles/common/tasks/main.yml` showing the common setup tasks
 
-Add your screenshot here.
+<img width="851" height="732" alt="image" src="https://github.com/user-attachments/assets/b861a2ea-2b3f-483f-a80b-97ba123635c1" />
 
 ---
 
@@ -299,13 +299,13 @@ Nginx will receive browser traffic on port `80` and forward it to the EpicBook N
 
 #### Screenshot 13 — `roles/nginx/tasks/main.yml` showing Nginx installation and site configuration tasks
 
-Add your screenshot here.
+<img width="763" height="727" alt="image" src="https://github.com/user-attachments/assets/3723f50e-0af8-4051-b139-2be161e312e0" />
 
 ---
 
 #### Screenshot 14 — `roles/nginx/templates/epicbook.conf.j2` showing the reverse proxy configuration
 
-Add your screenshot here.
+<img width="1172" height="721" alt="image" src="https://github.com/user-attachments/assets/6f2930d5-b327-4363-a679-bc146f78c317" />
 
 ---
 
@@ -341,19 +341,19 @@ Create the `epicbook` role to deploy the EpicBook application, connect it to the
 
 #### Screenshot 15 — `roles/epicbook/tasks/main.yml` showing application deployment tasks
 
-Add your screenshot here.
+<img width="548" height="757" alt="image" src="https://github.com/user-attachments/assets/5fc28f39-2969-44d8-b5e2-f67bdde87dc9" />
 
 ---
 
 #### Screenshot 16 — Task or file showing how the database connection is configured, with secrets hidden
 
-Add your screenshot here.
+<img width="1157" height="752" alt="image" src="https://github.com/user-attachments/assets/5f20b887-5433-4610-a92d-791835b7b162" />
 
 ---
 
 #### Screenshot 17 — Task or output showing the EpicBook application managed by PM2
 
-Add your screenshot here.
+<img width="1387" height="248" alt="image" src="https://github.com/user-attachments/assets/f370f0a7-18a7-4143-94c6-6400e1c87a2a" />
 
 ---
 
@@ -397,7 +397,7 @@ The `group_vars/web.yml` file stores values that can be reused across the Ansibl
 
 #### Screenshot 18 — `group_vars/web.yml` showing the application, PM2, and database variables, with passwords hidden or masked
 
-Add your screenshot here.
+<img width="1012" height="728" alt="image" src="https://github.com/user-attachments/assets/1250dc49-1c65-44ad-8f5c-df0dbb774764" />
 
 ---
 
@@ -439,31 +439,31 @@ The playbook should run the roles in this order:
 
 #### Screenshot 19 — Ansible playbook output showing the roles running
 
-Add your screenshot here.
+<img width="1212" height="881" alt="image" src="https://github.com/user-attachments/assets/f1e3e9b5-8572-4523-8265-52ff0301a1d1" />
 
 ---
 
 #### Screenshot 20 — Final Ansible recap showing `failed=0`
 
-Add your screenshot here.
+<img width="1670" height="750" alt="image" src="https://github.com/user-attachments/assets/89c8a489-cdc2-44fd-9687-951f0ad565bc" />
 
 ---
 
 #### Screenshot 21 — Output of `ansible web -i inventory.ini -m command -a "systemctl is-active nginx" --become`
 
-Add your screenshot here.
+<img width="1457" height="182" alt="image" src="https://github.com/user-attachments/assets/6b5394c7-549f-4a43-82c1-31d908210168" />
 
 ---
 
 #### Screenshot 22 — Output of `ansible web -i inventory.ini -m command -a "pm2 status"`
 
-Add your screenshot here.
+<img width="1505" height="736" alt="image" src="https://github.com/user-attachments/assets/2891fed8-88c0-4a88-b18a-aaf2e6aa400b" />
 
 ---
 
 #### Screenshot 23 — Output of `ansible web -i inventory.ini -m command -a "curl -I http://localhost:8080"`
 
-Add your screenshot here.
+<img width="1632" height="775" alt="image" src="https://github.com/user-attachments/assets/8b675339-dc16-47aa-8873-5e45c5ed2d60" />
 
 ---
 
@@ -511,25 +511,25 @@ Verify that the EpicBook application is running, accessible in the browser, and 
 
 #### Screenshot 24 — Output of `curl -I http://<public_ip>`
 
-Add your screenshot here.
+<img width="981" height="435" alt="image" src="https://github.com/user-attachments/assets/4b988603-8378-4028-9905-a9f6863e83e6" />
 
 ---
 
 #### Screenshot 25 — Output of the cart API test command
 
-Add your screenshot here.
+<img width="697" height="547" alt="image" src="https://github.com/user-attachments/assets/ac30fd95-b208-45f2-bdcb-49706cf3ecfc" />
 
 ---
 
 #### Screenshot 26 — Output of the `/cart` HTTP status check
 
-Add your screenshot here.
+<img width="1090" height="786" alt="image" src="https://github.com/user-attachments/assets/54899da8-654d-4683-b7fd-08d784d71882" />
 
 ---
 
 #### Screenshot 27 — Browser showing the EpicBook application loaded from `http://<public_ip>`
 
-Add your screenshot here.
+<img width="1581" height="695" alt="image" src="https://github.com/user-attachments/assets/42dd5072-a3c9-4207-856b-5b12b9b71fca" />
 
 ---
 
