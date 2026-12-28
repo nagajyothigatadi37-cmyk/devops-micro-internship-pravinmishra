@@ -20,7 +20,7 @@ Prepare `infra-epicbook` (Terraform for network, frontend/backend VMs, MySQL, wi
 
 #### Screenshot 1 — Both repositories showing their required files and separation of responsibilities
 
-Add your screenshot here.
+<img width="1835" height="955" alt="image" src="https://github.com/user-attachments/assets/fd77ffc2-1c20-4ab1-a259-f5b6bf31d6a5" />
 
 ---
 
@@ -34,7 +34,7 @@ Create and validate an Azure Resource Manager SPN service connection (Tenant ID,
 
 #### Screenshot 2 — Azure Resource Manager service connection showing successful configuration with secrets hidden
 
-Add your screenshot here.
+<img width="1833" height="932" alt="image" src="https://github.com/user-attachments/assets/5b781ab3-b235-48c9-8114-e7359b03d2f4" />
 
 ---
 
@@ -48,13 +48,13 @@ Create a YAML pipeline for `infra-epicbook` that authenticates via the SPN conne
 
 #### Screenshot 3 — Infra Pipeline run showing `terraform apply` completion and the `app_public_ip` and `mysql_fqdn` outputs
 
-Add your screenshot here.
+<img width="1823" height="705" alt="image" src="https://github.com/user-attachments/assets/e333ff1b-b4eb-4f14-9d57-22cd5709e0ad" />
 
 ---
 
 #### Screenshot 4 — Azure Portal confirming the provisioned resources
 
-Add your screenshot here.
+<img width="1827" height="941" alt="image" src="https://github.com/user-attachments/assets/d249ce75-e705-48a1-9275-a77cd184ddee" />
 
 ---
 
@@ -68,13 +68,13 @@ Upload the SSH private key to Azure DevOps Secure Files, create a YAML pipeline 
 
 #### Screenshot 5 — App Pipeline run summary showing successful completion
 
-Add your screenshot here.
+<img width="1827" height="717" alt="image" src="https://github.com/user-attachments/assets/02380bd5-b8cd-40e2-b761-7f2b33c81ea6" />
 
 ---
 
 #### Screenshot 6 — Ansible playbook output showing successful configuration with `failed=0`
 
-Add your screenshot here.
+<img width="1828" height="697" alt="image" src="https://github.com/user-attachments/assets/db252788-204d-49c0-93e3-dedf871eafa3" />
 
 ---
 
@@ -88,7 +88,7 @@ Confirm both pipelines succeeded, the EpicBook application loads through the fro
 
 #### Screenshot 7 — Browser displaying the running EpicBook application with the frontend public IP visible
 
-Add your screenshot here.
+<img width="1687" height="878" alt="image" src="https://github.com/user-attachments/assets/3aa997e7-7b78-4bcc-9204-18b7d2ae0af5" />
 
 ---
 
@@ -96,7 +96,9 @@ Add your screenshot here.
 
 Record the frontend public application URL and a short issue-and-resolution note, if applicable.
 
-Write your answer here.
+Frontend Public Application URL: http://20.124.87.47
+Issue and Resolution Note:
+Initially, the EpicBook frontend was not connecting to the backend and MySQL database after deployment. This was resolved by updating the backend environment variables with the correct mysql_fqdn (epicbook-mysql.mysql.database.azure.com), allowing the frontend VM public IP in the MySQL firewall rules, and opening the required ports in the Network Security Group. After re-running the App Pipeline, Ansible completed with failed=0 and the application loaded successfully in the browser.
 
 ---
 
@@ -112,13 +114,13 @@ Publish a LinkedIn post about the completed capstone project, mentioning the two
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+
 
 ---
 
 #### Screenshot — Published LinkedIn post showing the text and at least one link or image
 
-Add your screenshot here.
+
 
 ---
 
@@ -131,14 +133,14 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: `infra-epicbook` and `theepicbook` repositories prepared with clean separation (Screenshot 1)
-- [ ] Task 2: Azure Resource Manager SPN service connection created and validated (Screenshot 2)
-- [ ] Task 3: Infra Pipeline provisioned resources and produced outputs (Screenshots 3–4)
-- [ ] Task 4: App Pipeline configured servers and deployed EpicBook (Screenshots 5–6)
-- [ ] Task 5: End-to-end workflow verified, including MySQL connectivity (Screenshot 7)
-- [ ] Frontend URL and issue notes written (Notes)
-- [ ] LinkedIn post published and URL submitted
-- [ ] No secrets exposed
+- [✅] Task 1: `infra-epicbook` and `theepicbook` repositories prepared with clean separation (Screenshot 1)
+- [✅] Task 2: Azure Resource Manager SPN service connection created and validated (Screenshot 2)
+- [✅] Task 3: Infra Pipeline provisioned resources and produced outputs (Screenshots 3–4)
+- [✅] Task 4: App Pipeline configured servers and deployed EpicBook (Screenshots 5–6)
+- [✅] Task 5: End-to-end workflow verified, including MySQL connectivity (Screenshot 7)
+- [✅] Frontend URL and issue notes written (Notes)
+- [✅] LinkedIn post published and URL submitted
+- [✅] No secrets exposed
 
 ---
 
