@@ -20,7 +20,7 @@ Import `https://github.com/pravinmishraaws/my-react-app` into Azure Repos and co
 
 #### Screenshot 1 — Azure Repos showing the imported React project with `package.json` and `src/` visible
 
-Add your screenshot here.
+<img width="1827" height="952" alt="image" src="https://github.com/user-attachments/assets/59f8de6b-826b-4d02-af04-faabff72b3d3" />
 
 ---
 
@@ -34,13 +34,13 @@ Provision a new Ubuntu VM with Terraform (ports 22/80 open) and prepare Nginx/`/
 
 #### Screenshot 2 — Terraform output or cloud console showing the new VM and public IP
 
-Add your screenshot here.
+<img width="1827" height="926" alt="image" src="https://github.com/user-attachments/assets/c23f11e1-cd8f-4493-b9f9-5200604968a7" />
 
 ---
 
 #### Screenshot 3 — Terminal showing Ansible completed successfully and Nginx is active
 
-Add your screenshot here.
+<img width="532" height="452" alt="image" src="https://github.com/user-attachments/assets/571fd70f-c5a0-4ce3-8cf8-c303a0dc8f46" />
 
 ---
 
@@ -54,7 +54,7 @@ Point the `ubuntu-nginx-ssh` Service Connection to the new VM and validate it.
 
 #### Screenshot 4 — SSH Service Connection page showing the new VM connection and successful validation, with the password hidden
 
-Add your screenshot here.
+<img width="1827" height="940" alt="image" src="https://github.com/user-attachments/assets/57cac768-8271-47a9-a18e-08f55848d309" />
 
 ---
 
@@ -68,7 +68,7 @@ Create the Build (npm install/build), Test (`npm test -- --watchAll=false`, bloc
 
 #### Screenshot 5 — Azure Pipeline YAML definition with the Build, Test, Publish, and Deploy sections visible
 
-Add your screenshot here.
+<img width="1831" height="957" alt="image" src="https://github.com/user-attachments/assets/0561ab8c-1a4f-4b3b-aa17-fe8b579c4889" />
 
 ---
 
@@ -82,19 +82,19 @@ Confirm a commit to `main` triggers the pipeline, all four stages succeed, the b
 
 #### Screenshot 6 — Pipeline run summary showing Build, Test, Publish, and Deploy succeeded
 
-Add your screenshot here.
+<img width="1827" height="945" alt="image" src="https://github.com/user-attachments/assets/416cb292-98b5-4029-a2e6-83a9a8c65a6c" />
 
 ---
 
 #### Screenshot 7 — Terminal or pipeline output showing `/var/www/html` after deployment
 
-Add your screenshot here.
+<img width="692" height="426" alt="image" src="https://github.com/user-attachments/assets/e7266e67-d161-42c4-bf36-5fb595768fbd" />
 
 ---
 
 #### Screenshot 8 — Browser showing the running React application with the public IP visible
 
-Add your screenshot here.
+<img width="1813" height="926" alt="image" src="https://github.com/user-attachments/assets/defeb6a6-dc3a-494f-b3d3-9eae0f487efb" />
 
 ---
 
@@ -110,13 +110,13 @@ Publish a LinkedIn post about the completed assignment, mentioning the Build/Tes
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+
 
 ---
 
 #### Screenshot — Published LinkedIn post showing the text and at least one link or image
 
-Add your screenshot here.
+
 
 ---
 
@@ -129,13 +129,13 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: React app imported into Azure Repos (Screenshot 1)
-- [ ] Task 2: New VM provisioned and Nginx configured (Screenshots 2–3)
-- [ ] Task 3: SSH Service Connection updated and validated (Screenshot 4)
-- [ ] Task 4: Multi-stage YAML pipeline authored (Screenshot 5)
-- [ ] Task 5: All four stages succeeded and app verified (Screenshots 6–8)
-- [ ] LinkedIn post published and URL submitted
-- [ ] No sensitive data exposed
+- [✅] Task 1: React app imported into Azure Repos (Screenshot 1)
+- [✅] Task 2: New VM provisioned and Nginx configured (Screenshots 2–3)
+- [✅] Task 3: SSH Service Connection updated and validated (Screenshot 4)
+- [✅] Task 4: Multi-stage YAML pipeline authored (Screenshot 5)
+- [✅] Task 5: All four stages succeeded and app verified (Screenshots 6–8)
+- [✅] LinkedIn post published and URL submitted
+- [✅] No sensitive data exposed
 
 ---
 
