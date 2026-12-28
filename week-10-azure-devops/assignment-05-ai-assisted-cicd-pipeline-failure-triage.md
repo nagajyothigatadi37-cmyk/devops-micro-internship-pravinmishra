@@ -20,7 +20,7 @@ Confirm the latest run on both Azure DevOps and GitHub Actions currently succeed
 
 #### Screenshot 1 — Latest run status on Azure DevOps and/or GitHub Actions showing a successful run
 
-Add your screenshot here.
+<img width="1830" height="610" alt="image" src="https://github.com/user-attachments/assets/47919c03-0c85-45e4-af24-fcc6f3767fa6" />
 
 ---
 
@@ -34,7 +34,7 @@ Create `CLAUDE.md` describing the pipeline-triage workflow (gather → analyze �
 
 #### Screenshot 2 — `CLAUDE.md` showing the workflow and safety rules
 
-Add your screenshot here.
+<img width="1670" height="982" alt="image" src="https://github.com/user-attachments/assets/3b7f2e26-4e1f-428e-aed5-029aeff9982c" />
 
 ---
 
@@ -48,7 +48,7 @@ Build `pipeline-triage.sh`, a read-only Bash script that fetches the latest run'
 
 #### Screenshot 3 — `pipeline-triage.sh` showing the check functions and their pattern-matching conditionals
 
-Add your screenshot here.
+<img width="1641" height="982" alt="image" src="https://github.com/user-attachments/assets/8bef2287-19f0-464e-8539-5a3fee39a5dd" />
 
 ---
 
@@ -62,7 +62,7 @@ Run the script against your current, passing pipeline and confirm it produces a 
 
 #### Screenshot 4 — Script output and report showing a healthy result with no failure category triggered
 
-Add your screenshot here.
+<img width="1637" height="960" alt="image" src="https://github.com/user-attachments/assets/814774b5-c46a-46ed-869f-8fe39d5cdb08" />
 
 ---
 
@@ -76,13 +76,13 @@ Create a Claude Code skill restricted to read-only tools (no `Write`) that runs 
 
 #### Screenshot 5 — `SKILL.md` frontmatter showing the tool restrictions and safety rules
 
-Add your screenshot here.
+<img width="1653" height="1010" alt="image" src="https://github.com/user-attachments/assets/960afb92-45e0-4f2c-877f-365d45808799" />
 
 ---
 
 #### Screenshot 6 — `/pipeline-triage` output for the healthy pipeline
 
-Add your screenshot here.
+<img width="1193" height="950" alt="image" src="https://github.com/user-attachments/assets/cf6d2e47-de93-4dc4-8114-ae06fb302850" />
 
 ---
 
@@ -96,13 +96,13 @@ Introduce one safe, obvious, and easily reversible failure (for example, an inte
 
 #### Screenshot 7 — The failed pipeline run showing the red/failed status
 
-Add your screenshot here.
+<img width="1833" height="950" alt="image" src="https://github.com/user-attachments/assets/05ccac8b-007d-471a-82e9-4e90843e7a91" />
 
 ---
 
 #### Screenshot 8 — `/pipeline-triage` output showing the diagnosed failure category, the quoted log evidence, and the recommended fix
 
-Add your screenshot here.
+<img width="1213" height="415" alt="image" src="https://github.com/user-attachments/assets/df942144-f251-428d-874f-2e7175abdc65" />
 
 ---
 
@@ -116,13 +116,13 @@ Apply the recommended fix yourself, push it, confirm the pipeline succeeds again
 
 #### Screenshot 9 — The pipeline run succeeding after your fix
 
-Add your screenshot here.
+<img width="1817" height="950" alt="image" src="https://github.com/user-attachments/assets/26880f16-25bb-4851-a614-af0c07f39ce4" />
 
 ---
 
 #### Screenshot 10 — Second `/pipeline-triage` output confirming the pipeline is healthy again
 
-Add your screenshot here.
+<img width="720" height="258" alt="image" src="https://github.com/user-attachments/assets/6ddb567e-ccd2-4b2e-adc1-3d02c3fc385c" />
 
 ---
 
@@ -130,7 +130,10 @@ Add your screenshot here.
 
 Explain, in your own words, why the skill was allowed to gather evidence and diagnose the failure but was never allowed to re-trigger the pipeline or apply the fix itself.
 
-Add your answer here
+The skill was allowed to gather evidence and diagnose the failure because those are read-only actions. 
+Checking pipeline logs, reading error messages, and matching them against known failure patterns does not change anything in the system, so it is safe to automate and helps identify the root cause quickly.
+It was never allowed to re-trigger the pipeline or apply the fix itself because those are write actions with real impact. 
+Re-running a pipeline or changing configuration could deploy broken code, affect production resources, overwrite a correct setup, or hide the original problem. Keeping a human in control for the fix ensures the diagnosis is reviewed first, the change is intentional and approved, and someone is accountable for what gets deployed.
 
 ---
 
@@ -146,15 +149,15 @@ Your submission must include:
 
 # Completion Checklist
 
-- [ ] Task 1: Healthy baseline confirmed on both providers before starting (Screenshot 1)
-- [ ] Task 2: `CLAUDE.md` created with the workflow and safety rules (Screenshot 2)
-- [ ] Task 3: `pipeline-triage.sh` built with all five failure-category checks (Screenshot 3)
-- [ ] Task 4: Script run against the healthy pipeline showing a clean result (Screenshot 4)
-- [ ] Task 5: `/pipeline-triage` skill created and run successfully (Screenshots 5–6)
-- [ ] Task 6: Pipeline deliberately broken and correctly diagnosed (Screenshots 7–8)
-- [ ] Task 7: Fix applied, pushed, and recovery verified (Screenshots 9–10)
-- [ ] Reflection answer written (Notes)
-- [ ] No secrets or tokens exposed
+- [✅] Task 1: Healthy baseline confirmed on both providers before starting (Screenshot 1)
+- [✅] Task 2: `CLAUDE.md` created with the workflow and safety rules (Screenshot 2)
+- [✅] Task 3: `pipeline-triage.sh` built with all five failure-category checks (Screenshot 3)
+- [✅] Task 4: Script run against the healthy pipeline showing a clean result (Screenshot 4)
+- [✅] Task 5: `/pipeline-triage` skill created and run successfully (Screenshots 5–6)
+- [✅] Task 6: Pipeline deliberately broken and correctly diagnosed (Screenshots 7–8)
+- [✅] Task 7: Fix applied, pushed, and recovery verified (Screenshots 9–10)
+- [✅] Reflection answer written (Notes)
+- [✅] No secrets or tokens exposed
 
 ---
 
