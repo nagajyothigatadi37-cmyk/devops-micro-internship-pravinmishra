@@ -110,13 +110,13 @@ Publish a LinkedIn post about the completed assignment, mentioning the Build/Tes
 
 Paste your LinkedIn post URL here:
 
-
+https://lnkd.in/p/d4gDvvpT
 
 ---
 
 #### Screenshot — Published LinkedIn post showing the text and at least one link or image
 
-
+<img width="1247" height="727" alt="Screenshot 2026-12-28 184236" src="https://github.com/user-attachments/assets/61575a76-43e2-40cd-a38c-0c3f68244f56" />
 
 ---
 
