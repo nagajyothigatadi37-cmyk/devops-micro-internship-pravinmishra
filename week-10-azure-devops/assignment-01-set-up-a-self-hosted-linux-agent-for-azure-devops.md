@@ -30,7 +30,7 @@ Create a self-hosted agent pool (e.g. `SelfHostedPool`) in Azure DevOps Organiza
 
 #### Screenshot 1 — Azure DevOps Agent Pools page showing the newly created pool
 
-Add your screenshot here.
+<img width="1152" height="586" alt="Screenshot 2026-12-28 175218" src="https://github.com/user-attachments/assets/85c035ae-eea7-499f-a8fe-e8a7b9ebe324" />
 
 ---
 
@@ -44,13 +44,13 @@ Create an Ubuntu 22.04 (or latest) VM in AWS or Azure with SSH access, and confi
 
 #### Screenshot 2 — Cloud console showing the running Ubuntu VM and its public IP or DNS name
 
-Add your screenshot here.
+<img width="1147" height="592" alt="image" src="https://github.com/user-attachments/assets/fae3aab4-98a6-4587-a4fc-c4a5762b6a9f" />
 
 ---
 
 #### Screenshot 3 — Terminal showing a successful SSH login and Ubuntu version details
 
-Add your screenshot here.
+<img width="906" height="555" alt="image" src="https://github.com/user-attachments/assets/5ac25d77-4c36-4c5d-a284-4484d6024a4b" />
 
 ---
 
@@ -64,13 +64,14 @@ Download the Linux agent package, register it with your organization/pool/PAT vi
 
 #### Screenshot 4 — Terminal showing successful agent configuration without exposing the PAT
 
-Add your screenshot here.
+<img width="1065" height="747" alt="image" src="https://github.com/user-attachments/assets/7927d2ae-84ab-40ef-b368-7099d0d7f7c8" />
 
 ---
 
 #### Screenshot 5 — Terminal showing the agent service running successfully
 
-Add your screenshot here.
+<img width="1212" height="705" alt="image" src="https://github.com/user-attachments/assets/d3298199-bd1f-4d18-b609-11f848a8403e" />
+
 
 ---
 
@@ -84,7 +85,7 @@ Confirm the agent service is running and the agent shows as Online in the Azure 
 
 #### Screenshot 6 — Agent Pool listing showing the registered agent online
 
-Add your screenshot here.
+<img width="1832" height="936" alt="image" src="https://github.com/user-attachments/assets/53c1e097-7c6c-42b0-8ae8-39b51416194c" />
 
 ---
 
@@ -98,7 +99,7 @@ Create and run a YAML pipeline targeting the self-hosted pool, running `uname -a
 
 #### Screenshot 7 — Successful test pipeline run output in Azure DevOps showing the Linux commands
 
-Add your screenshot here.
+<img width="1826" height="947" alt="image" src="https://github.com/user-attachments/assets/dff6ec72-9f82-4a58-9cf4-84afa294fe23" />
 
 ---
 
@@ -106,7 +107,17 @@ Add your screenshot here.
 
 Note the cloud platform used, your Azure DevOps organization/project name, and the agent pool name. Describe any issue you faced and how you resolved it.
 
-Write your answer here.
+Cloud Platform: Microsoft Azure
+Azure DevOps Organization: nagajyothigatadi37-cmyk
+Azure DevOps Project: [Enter your actual project name]
+Agent Pool Name: DMI-Ubuntu-Pool
+
+Issues Faced and Resolution:
+Initially, I faced difficulty understanding the difference between the Azure Portal and Azure DevOps. I learned that Azure Portal is used to manage cloud resources, while Azure DevOps is used to manage projects, pipelines, and self-hosted agents.
+I also understood the importance of creating a Personal Access Token (PAT) with the correct permissions, including Agent Pools (Read & Manage) and Build (Read & Execute). I made sure to keep the PAT secure and avoid exposing it in screenshots or configuration files.
+
+Learning Outcome:
+I learned how Azure DevOps agent pools work, why self-hosted Linux agents are useful, and how Ubuntu VMs can be connected to Azure DevOps for pipeline execution.
 
 ---
 
@@ -119,14 +130,14 @@ Write your answer here.
 
 # Completion Checklist
 
-- [ ] Task 1: PAT created with required scopes and stored securely
-- [ ] Task 2: Self-hosted agent pool created (Screenshot 1)
-- [ ] Task 3: Ubuntu VM provisioned and SSH verified (Screenshots 2–3)
-- [ ] Task 4: Agent installed, registered, and running as a service (Screenshots 4–5)
-- [ ] Task 5: Agent verified Online (Screenshot 6)
-- [ ] Task 6: Test pipeline run successfully (Screenshot 7)
-- [ ] Platform/org/pool details and issue notes written (Notes)
-- [ ] No secrets exposed
+- [✅] Task 1: PAT created with required scopes and stored securely
+- [✅] Task 2: Self-hosted agent pool created (Screenshot 1)
+- [✅] Task 3: Ubuntu VM provisioned and SSH verified (Screenshots 2–3)
+- [✅] Task 4: Agent installed, registered, and running as a service (Screenshots 4–5)
+- [✅] Task 5: Agent verified Online (Screenshot 6)
+- [✅] Task 6: Test pipeline run successfully (Screenshot 7)
+- [✅] Platform/org/pool details and issue notes written (Notes)
+- [✅] No secrets exposed
 
 ---
 
