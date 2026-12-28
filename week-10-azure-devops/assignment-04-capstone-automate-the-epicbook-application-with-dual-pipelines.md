@@ -114,13 +114,13 @@ Publish a LinkedIn post about the completed capstone project, mentioning the two
 
 Paste your LinkedIn post URL here:
 
-
+https://lnkd.in/p/d5N8cjyA
 
 ---
 
 #### Screenshot — Published LinkedIn post showing the text and at least one link or image
 
-
+![Uploading Screenshot 2026-12-28 185726.png…]()
 
 ---
 
